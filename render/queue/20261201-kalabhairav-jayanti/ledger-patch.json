@@ -1,0 +1,48 @@
+{
+ "_note": "Pending ledger changes, 29 Nov 2026 21:43 run. Apply AFTER the 20261129, 20261201, 20261203 and 20261205 ledger-patch.json files, same method (insert adds after add_after, update fields in set, updated to 2026-11-29), run tools/check_universe.py (checked here on all five applied: OK, 130 items, next fact 020), then empty all five files. universe.json on main is still not updated: the connector can only push the whole 88 KB file.",
+ "adds": [
+  {
+   "add_after": "tl-fact-019-piprahwa-casket",
+   "item": {
+    "id": "tl-kalabhairav-2026",
+    "brand": "talaash",
+    "series": null,
+    "number": null,
+    "field": "sanskrit",
+    "title": "Kalabhairav Jayanti: the Shiva Purana names the day Bhairava appeared (Trikala Bhairava, Cleveland 1958.208)",
+    "status": "scheduled",
+    "slot": "2026-12-01T08:00",
+    "platforms": [
+     "instagram",
+     "facebook",
+     "linkedin"
+    ],
+    "page": null,
+    "topic_lock": [
+     "kalabhairav"
+    ],
+    "sources": "render/queue/20261201-kalabhairav-jayanti/checks.md",
+    "notes": "Special Day carousel, 4 slides (1, 2, 5, 4; slide 3 replaced by 5 because its heading overlapped the credit). Slides built 28 Nov; caption, three checks and queue 29 Nov 2026 21:43 run. Drik New Delhi read 29 Nov: Tue 1 Dec, Ashtami 00:11-23:13. Image Cleveland Museum of Art 1958.208, CC0. Queued as sheet row 92.",
+    "queue_row": 92
+   }
+  }
+ ],
+ "set": {
+  "tl-fact-word-jungle": {
+   "status": "live"
+  },
+  "tl-week-2026-11-29": {
+   "status": "live"
+  },
+  "tl-jaisa-tha-03-linguistics": {
+   "status": "scheduled",
+   "queue_row": 93,
+   "notes": "built 2026-11-28; caption in render/jaisatha/03-varnamala.md (## Caption; ## LinkedIn text has no pages.dev); media site/media/ig/jaisatha-03-varnamala.mp4 (51.5 s, 1080x1920, 3.63 MB, sha256 b91c89c71e1f); tools/reel_qc.py --3d PASS (render/jaisatha/score/jaisatha-03-varnamala.qc.json: -14.6 LUFS, both logos on all 52 sampled frames); edgecheck 0 of 1,545 frames; frames read back per segment against the checked text; three checks passed 28 Nov (claims changed or dropped listed in the .md). Silent of voice, no synthetic voice, non-photorealistic plain shapes: column N can be Not needed. Fields: Thursday 3 Dec Fact 018 is Aihole (history/epigraphy), so no clash. | 29 Nov 2026 21:43 run: caption and LinkedIn text confirmed (Follow block exact, no link in bio, M = caption minus pages.dev lines, identical to ## LinkedIn text), mp4 served as video/mp4; repo file sha256 b91c89c71e1f as in these notes; queued as sheet row 93, Fri 4 Dec 19:30."
+  },
+  "tl-durlabh-02-teaser": {
+   "status": "hold",
+   "notes": "Built 27 Nov 2026 by the lecture studio from Part 1 of the checked lecture. Media for Instagram, Facebook and LinkedIn: site/media/ig/durlabh-02-teaser-meta.mp4 (40 s, silent text-only Meta cut, no cloned voice: column N = Not needed). Caption and LinkedIn text: render/lectures/02-ajanta-copies/teaser.md. HELD 27 Nov 21:43 run: caption says 'Watch the full lecture on YouTube' but parts -BRVzxB64Yo and DxzBVHOjTwk are private (video_public false), and 30 Nov 19:30 is taken by row 87 Bower Manuscript. Queue it only once both parts are public; then it may take 30 Nov 19:30 and row 87 moves to Fri 4 Dec 19:30 (free) in the same helper batch. | 29 Nov 2026: held. Both YouTube parts still private (video_public false) and the 4 Dec 19:30 fallback slot went to Jaisa Tha #3 (row 93); row 87 Bower stays on 30 Nov 19:30. Needs a new free 19:30 slot once the lecture is public."
+  }
+ },
+ "updated": "2026-11-29"
+}
