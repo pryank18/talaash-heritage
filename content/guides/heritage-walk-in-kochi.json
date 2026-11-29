@@ -20,8 +20,8 @@
     {
       "h2": "Historical places in Kochi by period",
       "paras": [
-        "The older layer lies at Muziris, the Roman-era port known from Greek and Tamil sources. Excavations at Pattanam, about 30 km north, have found Roman amphorae and Mediterranean glass alongside local pottery; whether Pattanam is Muziris itself is still debated, though many scholars think so. Kodungallur nearby has the Cheraman Juma Masjid, linked by tradition to the arrival of Islam in Kerala, and old Jewish and Christian traditions.",
-        "In Kochi itself, the Portuguese built St Francis Church (first in timber around 1503, rebuilt in stone in the 16th century), where Vasco da Gama was buried in 1524 before his remains were taken to Portugal. The Portuguese also built the Mattancherry Palace for the Kochi raja around 1555; it was renovated by the Dutch, hence its other name. The Paradesi Synagogue was built in 1568. The Dutch and then the British left houses, warehouses and the Santa Cruz Basilica (rebuilt 1905)."
+        "The older layer lies at Muziris, the Roman-era port known from Greek and Tamil sources. Excavations at Pattanam, about 30 km north, have found Roman amphora sherds and other imported finds alongside local pottery; whether Pattanam is Muziris itself is still debated, though many scholars think so. Kodungallur nearby has the Cheraman Juma Masjid, linked by tradition to the arrival of Islam in Kerala, and old Jewish and Christian traditions.",
+        "In Kochi itself, the Portuguese built St Francis Church (first in timber and mud around 1503, rebuilt in the 16th century), where Vasco da Gama was buried in 1524 before his remains were taken to Portugal. The Portuguese also built the Mattancherry Palace for the Kochi raja around 1555; it was renovated by the Dutch, hence its other name. The Paradesi Synagogue was built in 1568. The Dutch and then the British left houses, warehouses and the Santa Cruz Basilica (rebuilt 1905)."
       ],
       "table": {
         "head": ["Period", "Examples"],
@@ -36,8 +36,8 @@
     {
       "h2": "What you see on a heritage walk in Kochi",
       "paras": [
-        "In Fort Kochi the walk starts by the Chinese fishing nets, a cantilevered system probably introduced in the Portuguese period or earlier through Chinese or other traders. It passes the Vasco da Gama Square, St Francis Church with da Gama's original gravestone, the Dutch Cemetery, the Santa Cruz Basilica and colonial bungalows. The [cemeteries, epitaphs and public memory lecture](cemeteries-epitaphs-and-public-memory.html) prepares students to read the Dutch and British gravestones.",
-        "In Mattancherry the Dutch Palace holds 16th and 17th century murals of scenes from the Ramayana and Puranas, among the best Kerala murals anywhere. Jew Town's lane leads to the Paradesi Synagogue, with Chinese hand-painted floor tiles and Belgian chandeliers. Spice warehouses still line the waterfront."
+        "In Fort Kochi the walk starts by the Chinese fishing nets, a cantilevered system probably introduced in the Portuguese period or earlier through Chinese or other traders. It passes the Vasco da Gama Square, St Francis Church with da Gama's first burial place marked inside, the Dutch Cemetery, the Santa Cruz Basilica and colonial bungalows. The [cemeteries, epitaphs and public memory lecture](cemeteries-epitaphs-and-public-memory.html) prepares students to read the Dutch and British gravestones.",
+        "In Mattancherry the Dutch Palace holds 17th and 18th century murals of scenes from the Ramayana and Puranas, among the best Kerala murals anywhere. Jew Town's lane leads to the Paradesi Synagogue, with Chinese hand-painted floor tiles and Belgian chandeliers. Spice warehouses still line the waterfront."
       ]
     },
     {
@@ -62,7 +62,7 @@
   ],
   "stops": [
     {"name": "Chinese fishing nets", "period": "Probably 15th or 16th century tradition", "note": "Cantilevered shore nets still in use on the Fort Kochi waterfront. Watch how the counterweights work."},
-    {"name": "St Francis Church", "period": "1503, rebuilt in stone 16th century", "note": "One of the oldest European churches in India. Vasco da Gama's original gravestone is inside."},
+    {"name": "St Francis Church", "period": "1503, rebuilt 16th century", "note": "One of the oldest European churches in India. Vasco da Gama's first burial place is marked inside."},
     {"name": "Dutch Cemetery", "period": "1724", "note": "Walled cemetery with Dutch and British graves. Usually seen through the gate."},
     {"name": "Santa Cruz Basilica", "period": "Rebuilt 1905", "note": "Gothic-style cathedral on the site of an earlier Portuguese church."},
     {"name": "Bastion Bungalow", "period": "1667", "note": "Dutch-period bungalow on the site of a fort bastion, now a museum."},
@@ -87,7 +87,7 @@
   "faq": [
     {"q": "What are the main historical places in Kochi?", "a": "St Francis Church, the Chinese fishing nets, the Dutch Cemetery and Santa Cruz Basilica in Fort Kochi, and the Mattancherry Palace, Paradesi Synagogue and Jew Town in Mattancherry. Pattanam and the Muziris sites are a drive away."},
     {"q": "How old is the Paradesi Synagogue in Kochi?", "a": "It was built in 1568 and is among the oldest active synagogues in the Commonwealth. Its floor tiles were brought from China in the 18th century."},
-    {"q": "Was Vasco da Gama buried in Kochi?", "a": "Yes. He died in Kochi in 1524 and was buried in St Francis Church. His remains were moved to Portugal in 1539, but the original gravestone is still inside."},
+    {"q": "Was Vasco da Gama buried in Kochi?", "a": "Yes. He died in Kochi in 1524 and was buried in St Francis Church. His remains were moved to Portugal in 1539, but his first burial place is still marked inside."},
     {"q": "Is a Kochi heritage walk suitable for schools?", "a": "Yes. Fort Kochi and Mattancherry are compact and calm, and the walk ties to European trade and religious diversity in the syllabus. Check the synagogue and palace closing days before you plan."}
   ],
   "related_programmes": ["foods-as-historical-evidence-coconut-spice-and-exchange.html", "sacred-architecture-across-communities.html", "cemeteries-epitaphs-and-public-memory.html", "excavation-headlines-evidence-or-exaggeration.html", "a-study-tour-built-for-your-group.html", "heritage-photography-evidence-led-photo-walk.html"],
@@ -103,7 +103,7 @@
   },
   "social": {
     "posts": [
-      {"angle": "fact", "hook": "Vasco da Gama's gravestone is still in Kochi.", "caption": "He died here in 1524 and was buried in St Francis Church. His body went back to Portugal, but the original stone stayed."},
+      {"angle": "fact", "hook": "Vasco da Gama was first buried in Kochi.", "caption": "He died here in 1524 and was buried in St Francis Church. His body went back to Portugal, but the spot is still marked in the church."},
       {"angle": "tip", "hook": "Look down in the Paradesi Synagogue.", "caption": "The floor is laid with hand-painted Chinese tiles, each a little different. Photography is not allowed inside, so take your time and look."},
       {"angle": "offer", "hook": "Fort Kochi and Mattancherry with a historian.", "caption": "We arrange Kochi heritage walks for schools, colleges and private groups, in English or Hindi, and can add the Muziris sites."}
     ],

@@ -13,7 +13,7 @@
     {
       "h2": "Why Jodhpur matters for heritage",
       "paras": [
-        "Jodhpur was the capital of Marwar, the largest of the Rajput states in the Thar desert, ruled by the Rathores for nearly five centuries. Its fort, Mehrangarh, rises about 120 metres above the city on a sandstone ridge, and the walled town spreads below it with gates, stepwells, temples and markets. Few cities in India show so clearly how a desert capital organised water, trade and defence.",
+        "Jodhpur was the capital of Marwar, the largest of the Rajput states in the Thar desert, ruled by the Rathores for nearly five centuries. Its fort, Mehrangarh, rises about 120 metres above the surrounding plain on a sandstone ridge, and the walled town spreads below it with gates, stepwells, temples and markets. Few cities in India show so clearly how a desert capital organised water, trade and defence.",
         "The museum inside Mehrangarh is also one of the best managed in the country, with galleries of palanquins, howdahs, arms, textiles and Marwar painting. For school groups it is an excellent first museum visit, because objects are shown in the rooms where they were once used."
       ]
     },
@@ -21,14 +21,14 @@
       "h2": "Layers of history in Jodhpur",
       "paras": [
         "Before Jodhpur, the region's capital was Mandore, a few kilometres north, held by the Pratiharas in the early medieval period and later by the Rathores. The temples at Osian, about 65 kilometres north, date from roughly the 8th to 12th centuries and are among the best early Nagara temples in Rajasthan; our explainer on [Nagara temple architecture](nagara-temple-architecture.html) helps when you visit them.",
-        "Rao Jodha founded Mehrangarh and the new city in 1459. Marwar rulers fought and later served the Mughals; Raja Jaswant Singh and Ajit Singh were central figures in the late 17th and early 18th centuries. In 1818 Marwar entered a treaty with the British. The 20th century brought the Umaid Bhawan Palace (completed in the 1940s), a late Art Deco palace built partly as famine relief work, and in 1949 the state joined Rajasthan.",
+        "Rao Jodha founded Mehrangarh and the new city in 1459. Marwar rulers fought and later served the Mughals; Raja Jaswant Singh and Ajit Singh were central figures in the late 17th and early 18th centuries. In 1818 Marwar came under British paramountcy. The 20th century brought the Umaid Bhawan Palace (completed in the 1940s), a late Art Deco palace built partly as famine relief work, and in 1949 the state joined Rajasthan.",
         "Much of the walled city dates from the 18th and 19th centuries. The blue colour of houses in the Brahmpuri area below the fort is a much-repeated story with several explanations (lime wash with indigo, caste, insect repellent, coolness) and no single proven answer; on a walk it is better to present it as a question than a fact."
       ]
     },
     {
       "h2": "What you see on a Jodhpur heritage walk",
       "paras": [
-        "The usual route starts at the Clock Tower (Ghanta Ghar) and Sardar Market, built under Maharaja Sardar Singh around 1910, then moves to Toorji ka Jhalra, an 18th century stepwell built by a queen and cleaned and restored in the 2010s. From there the lanes climb through Brahmpuri's blue houses to the fort gates.",
+        "The usual route starts at the Clock Tower (Ghanta Ghar) and Sardar Market, built under Maharaja Sardar Singh, then moves to Toorji ka Jhalra, an 18th century stepwell built by a queen and cleaned and restored in recent years. From there the lanes climb through Brahmpuri's blue houses to the fort gates.",
         "Inside Mehrangarh you pass through seven gates, including Jai Pol and Loha Pol with its handprints of royal widows (sati marks), then the palace courtyards: Moti Mahal, Phool Mahal and Sheesh Mahal. Jaswant Thada, the white marble cenotaph of Maharaja Jaswant Singh II (built 1899), lies just below the fort and gives the best view back. Our guide to [stepwells of India](stepwells-of-india.html) and the wider [forts of India](forts-of-india.html) explainer add context."
       ]
     },
@@ -47,16 +47,16 @@
     }
   ],
   "stops": [
-    {"name": "Mehrangarh Fort", "period": "Founded 1459, palaces 17th to 19th century", "note": "Seven gates, palace courtyards and a fine museum on a high ridge above the city."},
+    {"name": "Mehrangarh Fort", "period": "Founded 1459, palaces late 16th to 19th century", "note": "Seven gates, palace courtyards and a fine museum on a high ridge above the city."},
     {"name": "Jaswant Thada", "period": "1899", "note": "Marble cenotaph of Maharaja Jaswant Singh II with thin, translucent marble panels."},
     {"name": "Brahmpuri blue lanes", "period": "18th to 20th century houses", "note": "Lanes of blue-washed houses below the fort; good for a discussion of colour and caste stories."},
-    {"name": "Toorji ka Jhalra", "period": "1740s", "note": "Red sandstone stepwell built by a queen of Maharaja Abhay Singh, restored in the 2010s."},
-    {"name": "Clock Tower and Sardar Market", "period": "About 1910", "note": "Market square built under Maharaja Sardar Singh, with spice, textile and silver shops."},
-    {"name": "Padamsar and Ranisar tanks", "period": "15th century", "note": "Tanks near the fort that stored water for the citadel."},
-    {"name": "Rao Jodha Desert Rock Park", "period": "Created 2006", "note": "Restored native desert vegetation on the volcanic rock around the fort; good for natural heritage."},
-    {"name": "Umaid Bhawan Palace", "period": "1929 to 1943", "note": "Late Art Deco palace, part museum, part hotel, part royal residence; vehicle needed."},
+    {"name": "Toorji ka Jhalra", "period": "1740s", "note": "Red sandstone stepwell built by a queen of Maharaja Abhay Singh, restored in recent years."},
+    {"name": "Clock Tower and Sardar Market", "period": "Late 19th or early 20th century", "note": "Market square built under Maharaja Sardar Singh, with spice, textile and silver shops."},
+    {"name": "Padamsar and Ranisar tanks", "period": "15th and 16th century", "note": "Tanks near the fort that stored water for the citadel."},
+    {"name": "Rao Jodha Desert Rock Park", "period": "Created 2006", "note": "Restored native desert vegetation on the rocky ground around the fort; good for natural heritage."},
+    {"name": "Umaid Bhawan Palace", "period": "Late 1920s to 1943", "note": "Late Art Deco palace, part museum, part hotel, part royal residence; vehicle needed."},
     {"name": "Mandore Gardens", "period": "Older capital; cenotaphs 17th to 18th century", "note": "Red sandstone cenotaphs of Marwar rulers and the remains of the earlier capital; vehicle needed."},
-    {"name": "Ghanshyam Ji Temple", "period": "18th century", "note": "Old city Krishna temple with a carved facade, near the market."},
+    {"name": "Ghanshyam Ji Temple", "period": "Old city", "note": "Old city Krishna temple with a carved facade, near the market."},
     {"name": "Osian temples", "period": "About 8th to 12th century", "note": "Early Hindu and Jain temples including the Sachiya Mata and Mahavira temples; vehicle needed."}
   ],
   "routes": [
@@ -73,7 +73,7 @@
   "faq": [
     {"q": "What are the main historical places in Jodhpur?", "a": "Mehrangarh Fort, Jaswant Thada, Toorji ka Jhalra, the Clock Tower and Sardar Market, the Brahmpuri lanes, Umaid Bhawan Palace and Mandore. The Osian temples are a day trip."},
     {"q": "Why is Jodhpur called the blue city?", "a": "Because of blue-washed houses in Brahmpuri and nearby lanes below the fort. Explanations include indigo in lime wash, caste custom, keeping houses cool and repelling insects. None is proven, so it is best treated as a question to discuss."},
-    {"q": "When was Mehrangarh Fort built?", "a": "Rao Jodha founded it in 1459 when he moved the Rathore capital from Mandore. Most of the palaces inside were added between the 17th and 19th centuries."},
+    {"q": "When was Mehrangarh Fort built?", "a": "Rao Jodha founded it in 1459 when he moved the Rathore capital from Mandore. Most of the palaces inside were added between the late 16th and 19th centuries."},
     {"q": "Is Jodhpur suitable for a school heritage trip?", "a": "Yes. Take a vehicle up to the fort, spend two hours inside, then walk down through the lanes to Toorji ka Jhalra and the Clock Tower. A day trip to Mandore or Osian suits older students."},
     {"q": "Which museums in Jodhpur are worth visiting?", "a": "Mehrangarh Museum is the main one. The Umaid Bhawan Palace Museum adds the 20th century, and the Government Museum covers local archaeology."}
   ],
