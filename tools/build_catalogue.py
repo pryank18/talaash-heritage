@@ -531,9 +531,9 @@ for i, b in enumerate(BANK["programmes"]):
         # The flagship day, written by hand from the Rakhigarhi operations plan.
         p.update({
             "slug": "rakhigarhi", "id": "req-rakhigarhi", "page": "rakhigarhi.html", "image_url": HARAPPA_IMG,
-            "title": "Rakhigarhi: a Harappan city and a living village",
+            "title": "Rakhigarhi: a Harappan city and a living village", "venue": "Rakhigarhi, Haryana",
             "subtitle": "A day trip from Delhi to one of the largest Harappan sites, with an archaeologist",
-            "description": "Rakhigarhi, in Hisar district of Haryana, is one of the largest settlements of the Harappan civilisation. "
+            "description": "Rakhigarhi, in Haryana, is one of the largest settlements of the Harappan civilisation. "
                            "An archaeologist walks you through the mounds and the published evidence for its streets, crafts, drains and burials, "
                            "and a local host shows you the village that stands beside them today.\n\n"
                            "The day is designed to be worth the journey even when no trench is open and the museum is closed. "
@@ -662,6 +662,25 @@ JOURNEYS = [
       ("Day 6: Departure", "A session on recording what you saw, then departure.")],
      ["mamallapuram-rock-cut-and-structural-temples", "dravida-temple-architecture", "understanding-indian-temple-architecture"], ["travel"]),
 ]
+# Kolhapur (29 Nov 2026): built on a Kolhapur-based scholar's itineraries; his one-page plan approved on 28 Nov.
+# Facts checked twice on 28 Nov (project doc claude/kolhapur-journeys.md). He is not named or called "lead" on public pages.
+JOURNEYS.append(
+    ("kolhapur-heritage-journeys", "Kolhapur heritage journeys: from Brahmapuri to Khidrapur",
+     "Three to six days in and around Kolhapur with a temple-architecture scholar. Each day can also be booked alone.",
+     "Kolhapur, Maharashtra", "3 days",
+     "Kolhapur holds two thousand years within a short drive. The Town Hall Museum keeps finds from the Brahmapuri mound, among them a hoard "
+     "found in 1944–45 that included a Roman bronze of Poseidon. Out of town stand the Kopeshwar temple at Khidrapur, a centrally protected monument, "
+     "the Buddhist caves at Pohale and the hill fort of Panhala. In the city are the Mahalakshmi temple, the Jain temples and the New Palace, "
+     "built between 1877 and 1884.\n\n"
+     "The journeys are built on the itineraries of a Kolhapur-based temple-architecture scholar, who guides at every site and sets the route and "
+     "timing on the day. Guests arrive the evening before the first day, and evenings are free, with time for a walk by Rankala lake.",
+     [("Day 1: Town Hall Museum and Brahmapuri", "The museum's Brahmapuri finds, then the mound they came from. A daytime visit in the city."),
+      ("Day 2: The city temples", "The Mahalakshmi temple and Kolhapur's Jain temples, planned where possible away from Fridays and festival days."),
+      ("Day 3: The Kopeshwar temple, Khidrapur", "Leave at 7 am and start back between 4 and 5 pm. Not run from July to September, when the area floods. We keep clear of the part of the temple under repair."),
+      ("Day 4 (four days or more): Palsambe", "Early architecture at Palsambe. Leave between 7 and 9 am, back by 8 pm."),
+      ("Day 5 (five days or more): Pohale and Panhala", "The Buddhist caves at Pohale, then Panhala. Leave at 8 am, back by 6 or 7 pm."),
+      ("Day 6 (six days): The New Palace and Siddhagiri museums", "The New Palace museum, in a palace where the family still lives, and the Siddhagiri museum.")],
+     ["understanding-indian-temple-architecture", "deccan-temple-forms-vesara-debates", "a-study-tour-built-for-your-group"], ["travel"]))
 known = {p["slug"] for p in catalogue["programmes"]}
 for i, (slug, title, sub, venue, days, desc, plan, related, places) in enumerate(JOURNEYS):
     missing = [r for r in related if r not in known]
@@ -681,6 +700,20 @@ for i, (slug, title, sub, venue, days, desc, plan, related, places) in enumerate
         "sort_order": BASE["journey"] * 10 + i,
     })
 
+for p in catalogue["programmes"]:
+    if p["slug"] == "kolhapur-heritage-journeys":
+        p["details"].update({
+            "For": "Open groups, families, schools (as an IKS activity) and colleges",
+            "Length": "3 to 6 days, or any single day as a day trip",
+            "When": "Best from October to February. Where possible, no museums or Khidrapur on Mondays. Khidrapur is not run from July to September.",
+            "Led by": "A Kolhapur-based temple-architecture scholar, with a local assistant",
+            "Group size": "Up to 20 people. Families and smaller groups are welcome.",
+            "Starting point": "Kolhapur. Guests make their own way to Kolhapur.",
+            "What to bring": "Closed shoes, water and modest dress for the temples. Each site's photography and dress rules are followed.",
+            "Travel, meals and entry fees": "Entry fees and personal expenses are paid by guests. The quotation states exactly what else is included."})
+        p["audience"] = ["school", "college", "public"]
+        p["highlights"] = ["Brahmapuri finds at the Town Hall Museum", "The Kopeshwar temple at Khidrapur", "Pohale caves and Panhala", "Kolhapur's city temples and New Palace"]
+        p["tags"] = ["on-request", "journey", "trip"]
 slugs = [p["slug"] for p in catalogue["programmes"]]
 assert len(slugs) == len(set(slugs)), [x for x in slugs if slugs.count(x) > 1]
 for p in catalogue["programmes"]:

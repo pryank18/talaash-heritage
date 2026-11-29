@@ -6329,7 +6329,7 @@
    "page": "rakhigarhi.html",
    "title": "Rakhigarhi: a Harappan city and a living village",
    "subtitle": "A day trip from Delhi to one of the largest Harappan sites, with an archaeologist",
-   "description": "Rakhigarhi, in Hisar district of Haryana, is one of the largest settlements of the Harappan civilisation. An archaeologist walks you through the mounds and the published evidence for its streets, crafts, drains and burials, and a local host shows you the village that stands beside them today.\n\nThe day is designed to be worth the journey even when no trench is open and the museum is closed. A visit to a live excavation or a gallery can be added only when it is confirmed for your date.\n\nTransport from Delhi, the start time, meals and pace are arranged with you, and the quotation states exactly what is included.",
+   "description": "Rakhigarhi, in Haryana, is one of the largest settlements of the Harappan civilisation. An archaeologist walks you through the mounds and the published evidence for its streets, crafts, drains and burials, and a local host shows you the village that stands beside them today.\n\nThe day is designed to be worth the journey even when no trench is open and the museum is closed. A visit to a live excavation or a gallery can be added only when it is confirmed for your date.\n\nTransport from Delhi, the start time, meals and pace are arranged with you, and the quotation states exactly what is included.",
    "type": "walk",
    "kind": "Day trip",
    "price_paise": 0,
@@ -6341,7 +6341,7 @@
    "starts_at": null,
    "duration_minutes": null,
    "speaker": null,
-   "venue": "Rakhigarhi, Hisar district, Haryana",
+   "venue": "Rakhigarhi, Haryana",
    "details": {
     "For": "Schools, colleges, families, researchers and private groups, including visitors from abroad",
     "Length": "A full day at the site, plus travel from Delhi",
@@ -6464,7 +6464,7 @@
     "We do not claim that the people of the village today descend directly from the Harappans. The two histories are told separately."
    ],
    "image_small": "assets/img/photos/rakhigarhi-500.webp",
-   "image_alt": "Scrub-covered mounds of the Harappan site at Rakhigarhi, Hisar district, Haryana.",
+   "image_alt": "Scrub-covered mounds of the Harappan site at Rakhigarhi, Haryana.",
    "image_credit": {
     "by": "Durgeshkushvaha",
     "license": "CC BY-SA 4.0",
@@ -16519,6 +16519,103 @@
     "Discuss temple plans, patrons and inscriptions, and record what you saw on the journey."
    ],
    "takeaway": "Your own notes and observations from each site"
+  },
+  {
+   "id": "req-kolhapur-heritage-journeys",
+   "slug": "kolhapur-heritage-journeys",
+   "page": "kolhapur-heritage-journeys.html",
+   "title": "Kolhapur heritage journeys: from Brahmapuri to Khidrapur",
+   "subtitle": "Three to six days in and around Kolhapur with a temple-architecture scholar. Each day can also be booked alone.",
+   "description": "Kolhapur holds two thousand years within a short drive. The Town Hall Museum keeps finds from the Brahmapuri mound, among them a hoard found in 1944–45 that included a Roman bronze of Poseidon. Out of town stand the Kopeshwar temple at Khidrapur, a centrally protected monument, the Buddhist caves at Pohale and the hill fort of Panhala. In the city are the Mahalakshmi temple, the Jain temples and the New Palace, built between 1877 and 1884.\n\nThe journeys are built on the itineraries of a Kolhapur-based temple-architecture scholar, who guides at every site and sets the route and timing on the day. Guests arrive the evening before the first day, and evenings are free, with time for a walk by Rankala lake.\n\nEverything is arranged privately for you: dates, pace, hotels, transport and the language you are guided in. You receive a day-by-day itinerary and an itemised quotation before you commit.",
+   "type": "walk",
+   "kind": "Private journey",
+   "price_paise": 0,
+   "compare_at_paise": null,
+   "currency": "INR",
+   "stock": null,
+   "requires_shipping": false,
+   "image_url": null,
+   "starts_at": null,
+   "duration_minutes": null,
+   "speaker": null,
+   "venue": "Kolhapur, Maharashtra",
+   "details": {
+    "For": "Open groups, families, schools (as an IKS activity) and colleges",
+    "Length": "3 to 6 days, or any single day as a day trip",
+    "Led by": "A Kolhapur-based temple-architecture scholar, with a local assistant",
+    "Language": "English, Hindi or both. Other languages on request, through our partners.",
+    "Group size": "Up to 20 people. Families and smaller groups are welcome.",
+    "When": "Best from October to February. Where possible, no museums or Khidrapur on Mondays. Khidrapur is not run from July to September.",
+    "Itinerary": "A day-by-day plan is shared before you commit.",
+    "Hotels, transport and meals": "The quotation states exactly what is included.",
+    "Starting point": "Kolhapur. Guests make their own way to Kolhapur.",
+    "What to bring": "Closed shoes, water and modest dress for the temples. Each site's photography and dress rules are followed.",
+    "Travel, meals and entry fees": "Entry fees and personal expenses are paid by guests. The quotation states exactly what else is included."
+   },
+   "highlights": [
+    "Brahmapuri finds at the Town Hall Museum",
+    "The Kopeshwar temple at Khidrapur",
+    "Pohale caves and Panhala",
+    "Kolhapur's city temples and New Palace"
+   ],
+   "plan": [
+    {
+     "title": "Day 1: Town Hall Museum and Brahmapuri",
+     "detail": "The museum's Brahmapuri finds, then the mound they came from. A daytime visit in the city."
+    },
+    {
+     "title": "Day 2: The city temples",
+     "detail": "The Mahalakshmi temple and Kolhapur's Jain temples, planned where possible away from Fridays and festival days."
+    },
+    {
+     "title": "Day 3: The Kopeshwar temple, Khidrapur",
+     "detail": "Leave at 7 am and start back between 4 and 5 pm. Not run from July to September, when the area floods. We keep clear of the part of the temple under repair."
+    },
+    {
+     "title": "Day 4 (four days or more): Palsambe",
+     "detail": "Early architecture at Palsambe. Leave between 7 and 9 am, back by 8 pm."
+    },
+    {
+     "title": "Day 5 (five days or more): Pohale and Panhala",
+     "detail": "The Buddhist caves at Pohale, then Panhala. Leave at 8 am, back by 6 or 7 pm."
+    },
+    {
+     "title": "Day 6 (six days): The New Palace and Siddhagiri museums",
+     "detail": "The New Palace museum, in a palace where the family still lives, and the Siddhagiri museum."
+    }
+   ],
+   "plan_kind": "days",
+   "related": [
+    "understanding-indian-temple-architecture",
+    "deccan-temple-forms-vesara-debates",
+    "a-study-tour-built-for-your-group"
+   ],
+   "audience": [
+    "school",
+    "college",
+    "public"
+   ],
+   "find": {
+    "topics": [
+     "monuments",
+     "heritage"
+    ],
+    "places": [
+     "travel"
+    ],
+    "lengths": [
+     "long"
+    ]
+   },
+   "region": "india",
+   "tags": [
+    "on-request",
+    "journey",
+    "trip"
+   ],
+   "is_active": true,
+   "is_featured": false,
+   "sort_order": 5508
   }
  ]
 }

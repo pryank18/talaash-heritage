@@ -187,3 +187,8 @@ def pricing(p):
     notes = [CUSTOM] + notes
     return {"card": card, "from_paise": frm * 100, "tiers": tiers, "notes": notes,
             "gst": "All prices include GST. A GST invoice is issued on request."}
+
+# Fixed-date public departures sold online (price per person, GST included). The Supabase products row must match.
+# 29 Nov 2026, Pryank: Rakhigarhi public day trip from Delhi NCR, all-inclusive (transport, food, site and village, craft visits).
+# Partner's share and the date are confirmed by Pryank before the row is switched on. School groups are quoted separately.
+FIXED_DEPARTURES = {"rakhigarhi-public-day-trip": 2899}
