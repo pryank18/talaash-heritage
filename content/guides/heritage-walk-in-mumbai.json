@@ -54,7 +54,7 @@
     {
       "h2": "Planning a heritage walk in Mumbai for schools and groups",
       "paras": [
-        "Fort and the Art Deco stretch are flat and compact, so they suit school groups of any age; start early on a weekday or on a Sunday morning when traffic is light. Elephanta needs a ferry from the Gateway of India and a climb of a few hundred steps, so it is a half day for older students. Kanheri is inside a national park and needs a vehicle and a separate park entry.",
+        "Fort and the Art Deco stretch are flat and compact, so they suit school groups of any age; start early on a weekday or on a Sunday morning when traffic is light. Elephanta needs a ferry from the Gateway of India and a climb of about 120 steps, so it is a half day for older students. Kanheri is inside a national park and needs a vehicle and a separate park entry.",
         "Monsoon (June to September) brings heavy rain and rough sea crossings; ferry services to Elephanta may be suspended. For interiors such as the High Court, the University or CSMT's heritage gallery, permission or a booked slot is often needed, so check before you go. Talaash Heritage can pair a classroom lecture with the walk and send a short reading list in advance.",
         "For a longer programme, the [Mumbai caves, city and living traditions journey](mumbai-caves-city-and-living-traditions.html) combines Fort, Elephanta, Kanheri and the neighbourhood walks over several days with an archaeologist."
       ]
@@ -63,12 +63,12 @@
   "stops": [
     {
       "name": "Gateway of India",
-      "period": "1911 to 1924",
+      "period": "1913 to 1924",
       "note": "Indo-Saracenic arch on the Apollo Bunder waterfront, built to mark the royal visit of 1911. Look at the Gujarati-style jali work in basalt."
     },
     {
       "name": "Elphinstone College and David Sassoon Library",
-      "period": "1870s",
+      "period": "Late 19th century",
       "note": "Two Gothic Revival buildings on Kala Ghoda; the library facade has carved portraits and a quiet reading garden behind."
     },
     {
@@ -98,7 +98,7 @@
     },
     {
       "name": "Eros and Regal cinemas",
-      "period": "1933 and 1938",
+      "period": "1938 and 1933",
       "note": "Two Art Deco cinemas that show how the style reached ordinary entertainment."
     },
     {
@@ -108,13 +108,13 @@
     },
     {
       "name": "Flora Fountain and Hutatma Chowk",
-      "period": "1864",
+      "period": "1860s",
       "note": "The fountain marks the site of the old Church Gate of the fort; the memorial honours those killed in the Samyukta Maharashtra movement."
     },
     {
       "name": "St Thomas Cathedral",
       "period": "Opened 1718",
-      "note": "Oldest Anglican church in the city, with memorial tablets that read like a social history of colonial Bombay."
+      "note": "First Anglican church in Bombay, with memorial tablets that read like a social history of colonial Bombay."
     },
     {
       "name": "Banganga Tank",

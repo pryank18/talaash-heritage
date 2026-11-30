@@ -1126,6 +1126,70 @@
         "Santiniketan 'a few hours' by road"
       ],
       "held": []
+    },
+    {
+      "slug": "heritage-walk-in-leh",
+      "date": "2026-12-01",
+      "claims_checked": 15,
+      "changed": [
+        "Alchi murals dated about 11th to early 13th century (Sumtsek c. 1200-1220)",
+        "Hemis 45-50 km, Alchi 65-70 km (Incredible India)",
+        "Leh Palace in stone, mud and timber"
+      ],
+      "held": [
+        "Sankar Gompa '19th century' date dropped: sources give 19th or 20th century"
+      ]
+    },
+    {
+      "slug": "heritage-walk-in-lucknow",
+      "date": "2026-12-01",
+      "claims_checked": 10,
+      "changed": [
+        "Shah Najaf dated 1810s, not 1816 to 1827 (1827 = Ghazi-ud-din Haidar's death)",
+        "Chhota Imambara 1837 to 1838",
+        "Sikandar Bagh '19th century' (lucknow.nic.in: completed 1853 under Wajid Ali Shah)"
+      ],
+      "held": []
+    },
+    {
+      "slug": "heritage-walk-in-madurai",
+      "date": "2026-12-01",
+      "claims_checked": 13,
+      "changed": [
+        "Fort wall line follows the Veli streets, not the Masi streets; walls pulled down mid-19th century (1837/1841 in sources)",
+        "Keeladi excavation from the 2014-15 season",
+        "Phones banned in temple, photography restricted (not 'cameras banned')",
+        "Madurai Sultanate about four decades, not 'briefly'"
+      ],
+      "held": []
+    },
+    {
+      "slug": "heritage-walk-in-mahabalipuram",
+      "date": "2026-12-01",
+      "claims_checked": 10,
+      "changed": [
+        "Arjuna's Penance nearly 30 m (TN Tourism 29 x 13 m)",
+        "Lighthouse 1900 (DGLL; 1887 light was on the Olakkannesvara roof)",
+        "Shore Temple: two towered shrines plus a small Vishnu shrine (ASI)",
+        "DakshinaChitra distance replaced with 'on the East Coast Road towards Chennai'"
+      ],
+      "held": [
+        "'Earlier brick temple near the Shore Temple' and 'early centuries CE' for Saluvankuppam dropped: no reputable source; ASI dating debated"
+      ]
+    },
+    {
+      "slug": "heritage-walk-in-mumbai",
+      "date": "2026-12-01",
+      "claims_checked": 15,
+      "changed": [
+        "Eros 1938 and Regal 1933 (order fixed)",
+        "Elephanta climb about 120 steps",
+        "Gateway of India 1913 to 1924",
+        "Elphinstone College and Sassoon Library 'late 19th century' (1870 and 1888-89)",
+        "Flora Fountain 1860s (1864 v 1869)",
+        "St Thomas Cathedral: first Anglican church in Bombay"
+      ],
+      "held": []
     }
   ]
 }

@@ -21,7 +21,7 @@
       "h2": "Historical places in Mahabalipuram by period",
       "paras": [
         "The monuments fall into four groups. The cave mandapas, such as the Varaha and Mahishasuramardini caves, are pillared halls cut into the hill with large sculpted panels. The rathas are monolithic shrines modelled on different building types. The open-air reliefs, especially Arjuna's Penance (also read as the Descent of the Ganga), are carved on boulder faces. The structural temples, chiefly the Shore Temple, are built of stone blocks.",
-        "Dating within the Pallava period is debated, and some monuments were left unfinished. The 2004 Indian Ocean tsunami briefly exposed structures and sculpture offshore and on the beach, and excavations since then have found remains of an earlier brick temple near the Shore Temple and a Subrahmanya temple at Saluvankuppam, with brick phases thought to go back to the early centuries CE."
+        "Dating within the Pallava period is debated, and some monuments were left unfinished. The 2004 Indian Ocean tsunami briefly exposed structures and sculpture offshore and on the beach, and excavations since then have found a brick Subrahmanya temple beneath a later Pallava shrine at Saluvankuppam, whose dating is still debated."
       ],
       "table": {
         "head": ["Type", "Examples"],
@@ -36,8 +36,8 @@
     {
       "h2": "What you see on a heritage walk in Mahabalipuram",
       "paras": [
-        "Begin at Arjuna's Penance, a relief about 27 metres long with gods, sages, animals and a central cleft where water may once have flowed. Look for the life-sized elephants and the small cat imitating an ascetic. Walk up the hill past the Krishna Mandapa to the Varaha and Mahishasuramardini caves, where the panels are among the finest Pallava sculpture, then past the balanced boulder known as Krishna's Butter Ball to the Olakkannesvara Temple on the summit and the old lighthouse beside it.",
-        "The Five Rathas are about a kilometre south. Each ratha copies a different roof form: a hut for Draupadi's, a multi-storey vimana for Dharmaraja's, a barrel vault for Bhima's. The Shore Temple, by the sea, has two shrines and a later enclosure wall lined with Nandi figures. The [Dravida temple architecture lecture](dravida-temple-architecture.html) shows how these forms lead to the great Chola temples."
+        "Begin at Arjuna's Penance, a relief nearly 30 metres long with gods, sages, animals and a central cleft where water may once have flowed. Look for the life-sized elephants and the small cat imitating an ascetic. Walk up the hill past the Krishna Mandapa to the Varaha and Mahishasuramardini caves, where the panels are among the finest Pallava sculpture, then past the balanced boulder known as Krishna's Butter Ball to the Olakkannesvara Temple on the summit and the old lighthouse beside it.",
+        "The Five Rathas are about a kilometre south. Each ratha copies a different roof form: a hut for Draupadi's, a multi-storey vimana for Dharmaraja's, a barrel vault for Bhima's. The Shore Temple, by the sea, has two towered shrines, a small shrine of reclining Vishnu between them and a later enclosure wall lined with Nandi figures. The [Dravida temple architecture lecture](dravida-temple-architecture.html) shows how these forms lead to the great Chola temples."
       ]
     },
     {
@@ -67,9 +67,9 @@
     {"name": "Mahishasuramardini Cave", "period": "7th century", "note": "Cave with the goddess fighting the buffalo demon on one wall and reclining Vishnu on the other."},
     {"name": "Krishna's Butter Ball", "period": "Natural boulder", "note": "A balanced granite boulder on the hill slope, useful for talking about the local rock the sculptors used."},
     {"name": "Olakkannesvara Temple", "period": "About 8th century", "note": "Small structural temple on the summit above the caves, once used as a lighthouse."},
-    {"name": "Mahabalipuram Lighthouse", "period": "1887", "note": "Colonial lighthouse beside the Olakkannesvara Temple, with views over the town."},
+    {"name": "Mahabalipuram Lighthouse", "period": "1900", "note": "Colonial lighthouse beside the Olakkannesvara Temple, with views over the town."},
     {"name": "Five Rathas", "period": "7th century", "note": "Monolithic shrines each copying a building type, with life-sized lion, elephant and Nandi."},
-    {"name": "Shore Temple", "period": "About 700 CE", "note": "Structural temple of Rajasimha's reign with two shrines facing east and west."},
+    {"name": "Shore Temple", "period": "About 700 CE", "note": "Structural temple of Rajasimha's reign with two towered shrines facing east and west and a small Vishnu shrine."},
     {"name": "Ganesha Ratha", "period": "7th century", "note": "Monolithic shrine with a barrel-vaulted roof, near Arjuna's Penance."},
     {"name": "Tiger Cave, Saluvankuppam", "period": "About 8th century", "note": "Cave shrine with a frame of tiger-like heads, about 5 km north. Vehicle needed."},
     {"name": "ASI Site Museum", "period": "Collection Pallava and later", "note": "Sculpture recovered in and around the town."}
@@ -81,7 +81,7 @@
   ],
   "museums": [
     {"name": "ASI Site Museum", "note": "Pallava and later sculpture found in the area."},
-    {"name": "DakshinaChitra", "note": "Open-air museum of south Indian houses and crafts, about 25 km north."},
+    {"name": "DakshinaChitra", "note": "Open-air museum of south Indian houses and crafts, on the East Coast Road towards Chennai."},
     {"name": "Government College of Architecture and Sculpture", "note": "Training college for traditional sculptors; visits need permission."}
   ],
   "best_time": "November to February. Avoid the hottest months and plan early starts throughout the year.",

@@ -13,15 +13,15 @@
     {
       "h2": "Why Madurai matters for Indian heritage",
       "paras": [
-        "Madurai is one of the oldest continuously inhabited cities in south India. It was the capital of the Pandya kings, mentioned by Greek and Roman writers and closely tied to the Sangam literature of early Tamil. Excavations at Keeladi on the Vaigai river, from 2015 onwards, have revealed an urban settlement with brick structures, pottery inscribed in Tamil-Brahmi and other finds that the excavators date to the last centuries BCE, with some claims of earlier dates that scholars still discuss.",
+        "Madurai is one of the oldest continuously inhabited cities in south India. It was the capital of the Pandya kings, mentioned by Greek and Roman writers and closely tied to the Sangam literature of early Tamil. Excavations at Keeladi on the Vaigai river, from the 2014 to 2015 season onwards, have revealed an urban settlement with brick structures, pottery inscribed in Tamil-Brahmi and other finds that the excavators date to the last centuries BCE, with some claims of earlier dates that scholars still discuss.",
         "The city you walk today is laid out as concentric rectangles around the temple, named after Tamil months (Chithirai, Avani Moola, Masi), along which festival processions move. That plan makes Madurai one of the clearest examples of a temple city in India. Our [Dravida temple architecture lecture](dravida-temple-architecture.html) gives the vocabulary of gopurams, mandapams and vimanas."
       ]
     },
     {
       "h2": "Historical places in Madurai by period",
       "paras": [
-        "The early historic layer is mostly underground or in museums: Keeladi, the Jain cave beds with Tamil-Brahmi inscriptions on hills such as Mangulam and Thiruparankundram, and coins. The Pandyas built rock-cut shrines at Thiruparankundram around the 8th century. The city was sacked during the Delhi Sultanate's southern campaigns in the early 14th century and briefly became the seat of the Madurai Sultanate.",
-        "The Nayaks, governors under Vijayanagara who became independent rulers, rebuilt Madurai from the 16th century. Most of the Meenakshi Temple's gopurams and halls, the Pudu Mandapam and the palace are their work. The British demolished the old fort walls in the 1840s, and the Masi streets follow their line."
+        "The early historic layer is mostly underground or in museums: Keeladi, the Jain cave beds with Tamil-Brahmi inscriptions on hills such as Mangulam and Thiruparankundram, and coins. The Pandyas built rock-cut shrines at Thiruparankundram around the 8th century. The city was sacked during the Delhi Sultanate's southern campaigns in the early 14th century and for about four decades in the 14th century was the seat of the Madurai Sultanate.",
+        "The Nayaks, governors under Vijayanagara who became independent rulers, rebuilt Madurai from the 16th century. Most of the Meenakshi Temple's gopurams and halls, the Pudu Mandapam and the palace are their work. The British demolished the old fort walls in the mid-19th century, and the outer Veli streets follow their line."
       ],
       "table": {
         "head": ["Period", "Examples"],
@@ -29,7 +29,7 @@
           ["Early historic, about 6th century BCE to 3rd century CE", "Keeladi settlement, Tamil-Brahmi cave inscriptions"],
           ["Pandya, 6th to 13th century", "Thiruparankundram rock-cut shrine, earliest temple core"],
           ["Nayak, 16th to 18th century", "Meenakshi Temple gopurams, Thousand Pillar Hall, Pudu Mandapam, Thirumalai Nayak Palace"],
-          ["Colonial and modern", "Masi streets on the old wall line, Gandhi Memorial Museum (Tamukkam Palace)"]
+          ["Colonial and modern", "Veli streets on the old fort wall line, Gandhi Memorial Museum (Tamukkam Palace)"]
         ]
       }
     },
@@ -56,7 +56,7 @@
     {
       "h2": "Practical advice for groups",
       "paras": [
-        "The temple is in active use and very crowded, especially on festival days such as the Chithirai festival in April or May. Non-Hindus may enter the complex but not the inner sanctums. Mobile phones and cameras are not allowed inside the temple; leave them at the counters or on the bus. Dress modestly. Start by 7 am to avoid the heat. Keeladi is about 12 km from the city and needs a vehicle. Check the temple, ASI or museum website for current rules. See also [heritage sites in Tamil Nadu](heritage-sites-in-tamil-nadu.html)."
+        "The temple is in active use and very crowded, especially on festival days such as the Chithirai festival in April or May. Non-Hindus may enter the complex but not the inner sanctums. Mobile phones are not allowed inside the temple and photography is restricted; leave phones at the counters or on the bus. Dress modestly. Start by 7 am to avoid the heat. Keeladi is about 12 km from the city and needs a vehicle. Check the temple, ASI or museum website for current rules. See also [heritage sites in Tamil Nadu](heritage-sites-in-tamil-nadu.html)."
       ]
     }
   ],
@@ -65,7 +65,7 @@
     {"name": "Meenakshi Sundareshwarar Temple", "period": "Mainly 16th to 17th century, older core", "note": "Twin temple with fourteen gopurams. The south gopuram is the tallest, around 52 metres."},
     {"name": "Golden Lotus Tank", "period": "Nayak period", "note": "Temple tank linked to legends of the Sangam poets. Look at the painted corridors around it."},
     {"name": "Thousand Pillar Hall", "period": "1569", "note": "Built under the Nayak minister Ariyanatha Mudaliar. Now the temple's art museum, with musical pillars nearby."},
-    {"name": "Masi streets", "period": "19th century on older lines", "note": "The outer processional streets, laid along the line of the demolished fort walls."},
+    {"name": "Masi streets", "period": "Older street plan", "note": "The processional streets where the festival cars run. The Veli streets beyond them follow the line of the demolished fort walls."},
     {"name": "Thirumalai Nayak Palace", "period": "1636", "note": "Surviving portion of the Nayak palace, with huge stucco-covered pillars and a central dome."},
     {"name": "Gandhi Memorial Museum", "period": "Building 17th century, museum 1959", "note": "Housed in Rani Mangammal's Tamukkam Palace. Galleries on Gandhi and the freedom movement."},
     {"name": "Vandiyur Mariamman Teppakulam", "period": "1645", "note": "Huge square temple tank with a central island shrine, used for the float festival."},
@@ -86,8 +86,8 @@
   "faq": [
     {"q": "What are the main historical places in Madurai?", "a": "The Meenakshi Sundareshwarar Temple, the Pudu Mandapam, the Thirumalai Nayak Palace, the Vandiyur Teppakulam, the Gandhi Memorial Museum, Thiruparankundram and the Keeladi excavation site."},
     {"q": "How old is the Meenakshi Temple?", "a": "The temple's tradition is very old and linked to the Pandya city, but most of the present buildings, including the gopurams and halls, were built or rebuilt under the Nayak rulers in the 16th and 17th centuries."},
-    {"q": "Can I carry a phone into the Meenakshi Temple?", "a": "No. Phones and cameras are not allowed inside the temple. There are deposit counters at the entrances, but for school groups it is easier to leave them on the bus."},
-    {"q": "What is Keeladi and can students visit it?", "a": "Keeladi is an early historic settlement on the Vaigai river, excavated since 2015. Its finds include brick structures, pottery and Tamil-Brahmi inscriptions. A museum near the site is open to visitors; check timings first."},
+    {"q": "Can I carry a phone into the Meenakshi Temple?", "a": "No. Phones are not allowed inside the temple, and photography is restricted. There are deposit counters at the entrances, but for school groups it is easier to leave them on the bus."},
+    {"q": "What is Keeladi and can students visit it?", "a": "Keeladi is an early historic settlement on the Vaigai river, excavated since 2014 to 2015. Its finds include brick structures, pottery and Tamil-Brahmi inscriptions. A museum near the site is open to visitors; check timings first."},
     {"q": "Is Madurai a UNESCO World Heritage Site?", "a": "No. The Meenakshi Temple is not inscribed. The nearest UNESCO cultural sites are the Great Living Chola Temples at Thanjavur, Gangaikonda Cholapuram and Darasuram."}
   ],
   "related_programmes": ["south-india-temple-architecture.html", "dravida-temple-architecture.html", "temple-sculpture-iconography.html", "temples-as-social-institutions.html", "how-to-read-a-temple.html", "excavation-headlines-evidence-or-exaggeration.html", "chronology-and-archaeological-dating.html"],
