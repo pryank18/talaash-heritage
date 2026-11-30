@@ -1,0 +1,17 @@
+# Script: Site File #2, Bhitargaon (English, about 72 s at 2.4 words/s; 172 words)
+
+1. Above the ceiling of the brick temple at Bhitargaon, near Kanpur, is a hollow room that no one can enter. [Excavated: K11, K13]
+2. Let's take the building apart. [—]
+3. Start underground. Excavation in 1909 found a brick foundation about eighteen metres square, built as cells and packed with earth. [Excavated: K3]
+4. On it stands a square plan with corners that step back. [Excavated: K4]
+5. Each brick is huge: up to forty-six centimetres long, about eight thick, laid in mud. [Excavated: K6, K7]
+6. The walls are over three metres thick at the centre. [Excavated: K5]
+7. Six steps led to a small ante-room, then an eight-foot passage into the sanctum. [Excavated: K8]
+8. The passages were spanned by half-round vaults, their bricks set edge to edge, not face to face. [Excavated: K9]
+9. The sanctum roof works differently: brick courses step inward until they meet, seven point five nine metres up. [Excavated: K10]
+10. Above it lies the hidden room, three point seven six metres high. [Excavated: K11]
+11. Villagers told Cunningham that lightning struck the spire a few years before 1857 and opened that room to the sky. Today it is sealed. [Excavated: K12, K13]
+12. Outside, moulded terracotta panels and carved bricks covered the walls. [Excavated: K15]
+13. Its date is still debated; Cunningham said no later than the seventh or eighth century, and probably older. [Debated: K16]
+14. So remember this: Bhitargaon stands fifteen point four one metres today, not the seventy feet you will often read. [Excavated: K17, K18]
+15. How India's first structural temples were built: talaash-heritage.pages.dev/early-structural-temples [—]
