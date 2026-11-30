@@ -1,0 +1,29 @@
+{
+ "_note": "Pending ledger changes for content/universe.json, 30 Nov 2026 21:43 run (sixth pending patch). Apply after the earlier ledger-patch.json files in date order. Applied locally with all patches: checker OK.",
+ "adds": [
+  {
+   "add_after": "tl-week-2026-11-29",
+   "item": {
+    "id": "tl-week-2026-12-06",
+    "brand": "talaash",
+    "series": null,
+    "number": null,
+    "field": "heritage",
+    "title": "Heritage this week (6 Dec): 12 paid fellowships in Delhi, up to Rs 50,000 a month",
+    "status": "scheduled",
+    "slot": "2026-12-06T19:30",
+    "platforms": ["instagram", "facebook", "linkedin"],
+    "page": "news",
+    "sources": "queue sheet row 94; render/queue/20261206-heritage-this-week",
+    "notes": "Stories used: delhi-archaeology-department-research-fellowships-in-archaeology-and-conservation, yale-modern-south-asia-workshop-2027-call-for-phd-papers, international-gita-mahotsav-2026-at-kurukshetra-5-to-25-december, sanskrit-manuscripts-in-china-iv-now-free-to-download, pali-text-society-adds-first-m-entries-to-online-dictionary-of-pali, library-of-congress-digitises-krishnaraja-wodeyar-iii-board-games-book, red-inscriptions-reported-in-rock-shelter-at-manchirevula-hyderabad, tamil-nadu-report-documents-484-great-trigonometrical-survey-stations. Left out: india-biennale (Purana Qila lock). Three checks 30 Nov 2026; see checks.md."
+   }
+  }
+ ],
+ "set": {
+  "tl-deep-bower-manuscript": {
+   "status": "live",
+   "notes": "Built and three-checked 22 Nov 2026 by an owner session as a reserve Deep Story; queued as sheet row 87 for Mon 30 Nov 19:30. Posted 30 Nov 2026 19:35 (row 87) with IG, FB and LinkedIn ids."
+  }
+ },
+ "updated": "2026-11-30"
+}
