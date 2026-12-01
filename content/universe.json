@@ -1090,7 +1090,7 @@
     "saora-painting"
    ],
    "status": "idea",
-   "notes": "Brief: render/lectures/05-sora-ittal/brief.md. Respect rules: published ethnography only, no rites, no identifiable people.",
+   "notes": "Brief: render/lectures/05-sora-ittal/brief.md. Respect rules: published ethnography only, no rites, no identifiable people. Long read written and three-checked 1 Dec 2026: content/durlabh/05-sora-ittal.json (title 'A house within a house: the wall paintings of the Sora'; checks: render/lectures/05-sora-ittal/checks.md).",
    "brand": "talaash",
    "series": "talaash-lectures",
    "platforms": [
@@ -1163,7 +1163,7 @@
    "number": null,
    "field": "linguistics",
    "title": "Durlabh #03 carousel (Wednesday Deep Story)",
-   "status": "idea",
+   "status": "ready",
    "slot": "2026-12-09T19:30",
    "platforms": [
     "instagram",
@@ -1172,7 +1172,7 @@
    ],
    "page": "durlabh-03-read-brahmi",
    "durlabh": 3,
-   "notes": "Built by the Durlabh desk from the checked long read; caption ends with the Follow block; links the page as plain text."
+   "notes": "Built 1 Dec 2026 by the Durlabh desk from the checked long read. Slides site/media/ig/20261209-durlabh-03-read-brahmi-1.jpg … -8.jpg (8, in order; Deep Story badge and logo on 1, logo on 8). Caption and LinkedIn text: render/lectures/03-read-brahmi/carousel.md (## Caption, ## LinkedIn text). No lecture line: no #03 video exists yet."
   },
   {
    "id": "tl-durlabh-04-carousel",
@@ -2540,6 +2540,49 @@
    ],
    "page": "durlabh-08-lsi-gramophone",
    "durlabh": 8,
+   "notes": "Built by the Durlabh desk from the checked long read; caption ends with the Follow block; links the page as plain text."
+  },
+  {
+   "id": "tl-lecture-09-hamzanama",
+   "brand": "talaash",
+   "series": "talaash-lectures",
+   "number": 9,
+   "field": "arts",
+   "title": "Durlabh #09 · The Hamzanama: Akbar's storybook painted on cloth",
+   "status": "idea",
+   "slot": "2027-01-17T12:00",
+   "platforms": [
+    "youtube",
+    "website",
+    "instagram",
+    "facebook",
+    "linkedin"
+   ],
+   "page": "durlabh-09-hamzanama",
+   "sells": "fatehpur-sikri-mughal-urban-vision",
+   "topic_lock": [
+    "hamzanama",
+    "hamza-nama"
+   ],
+   "durlabh": 9,
+   "notes": "Locked 1 Dec 2026 by the Durlabh desk. Brief: render/lectures/09-hamzanama/brief.md. Arts after #08 linguistics; that week's Jaisa Tha (Fri 22 Jan) is not yet planned and must not be arts."
+  },
+  {
+   "id": "tl-durlabh-09-carousel",
+   "brand": "talaash",
+   "series": null,
+   "number": null,
+   "field": "arts",
+   "title": "Durlabh #09 carousel (Wednesday Deep Story)",
+   "status": "idea",
+   "slot": "2027-01-20T19:30",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+   ],
+   "page": "durlabh-09-hamzanama",
+   "durlabh": 9,
    "notes": "Built by the Durlabh desk from the checked long read; caption ends with the Follow block; links the page as plain text."
   }
  ]
