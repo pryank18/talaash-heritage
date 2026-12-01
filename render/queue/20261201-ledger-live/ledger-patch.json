@@ -1,0 +1,9 @@
+{
+ "_note": "Pending ledger changes for content/universe.json, 1 Dec 2026 21:43 run (seventh pending patch). Apply after the earlier ledger-patch.json files in date order. Applied locally with all patches: checker OK.",
+ "adds": [],
+ "set": {
+  "tl-kalabhairav-2026": {"status": "live"},
+  "tl-fact-017-sultanganj-buddha": {"status": "live"}
+ },
+ "updated": "2026-12-01"
+}
