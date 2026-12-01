@@ -1733,7 +1733,7 @@
    "number": null,
    "field": "linguistics",
    "title": "From the Talaashh Talks archive: Prakrit Language and Its Antiquity (19 June 2022)",
-   "status": "idea",
+   "status": "hold",
    "slot": "2026-12-08T12:00",
    "platforms": [
     "linkedin"
@@ -1743,7 +1743,7 @@
     "prakrit-antiquity-talk"
    ],
    "sources": "Talaash YouTube @talaashheritage1967 (public since 24 Jun 2022); Projects doc claude/recordings-audit.md row 3",
-   "notes": "LinkedIn-only post (Account talaashheritage-li, Due At 2026-12-08T12:00): the talk is already public on YouTube, and the Instagram/Facebook grid is full under the growth plan (four reels, three carousels). Built and queued by the one-shot task 'Prakrit archive talk: LinkedIn post' on 1 Dec: title, speaker and dates read from the YouTube page itself, three checks, cover from our own typeset slide, YouTube link only (no pages.dev). First of the Talaashh Talks archive posts; the rest follow claude/recordings-audit.md. Planned 15 Nov 2026."
+   "notes": "LinkedIn-only post (Account talaashheritage-li, Due At 2026-12-08T12:00): the talk is already public on YouTube, and the Instagram/Facebook grid is full under the growth plan (four reels, three carousels). Built and queued by the one-shot task 'Prakrit archive talk: LinkedIn post' on 1 Dec: title, speaker and dates read from the YouTube page itself, three checks, cover from our own typeset slide, YouTube link only (no pages.dev). First of the Talaashh Talks archive posts; the rest follow claude/recordings-audit.md. Planned 15 Nov 2026. HOLD 1 Dec 2026 (15:55 IST): video found on the channel through the YouTube connection (watch?v=Ad63saTL5bA, title \"Prakrit Language & Its Antiquity: An Introduction || प्राकृत भाषा और इतिहास: परिचय |\"), but the watch page and oEmbed could not be read (youtube.com fetch not permitted in the unattended cloud run), so public status, speaker name and dates were not confirmed from the page. Nothing written or queued; 8 Dec slot left free."
   },
   {
    "id": "tl-fact-011-didarganj-short",
