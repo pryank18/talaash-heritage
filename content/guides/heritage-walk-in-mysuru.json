@@ -20,7 +20,7 @@
     {
       "h2": "Historical places in and around Mysuru by period",
       "paras": [
-        "Some of the oldest evidence is outside the city. Somanathapura's Keshava Temple was built in 1268 under the Hoysalas, and inscriptions on Chamundi Hill and around Srirangapatna go back many centuries. Srirangapatna's Ranganathaswamy Temple has origins in the Ganga and Hoysala periods, with Vijayanagara additions.",
+        "Some of the oldest evidence is outside the city. Somanathapura's Keshava Temple was built in 1268 under the Hoysalas, and inscriptions on Chamundi Hill and around Srirangapatna go back many centuries. Srirangapatna's Ranganathaswamy Temple is dated to the late 10th century, with Hoysala and Vijayanagara additions.",
         "Srirangapatna is the 18th century layer: Tipu Sultan's fort, the Jama Masjid of 1784, the Daria Daulat Bagh summer palace (1784) and the Gumbaz where Hyder Ali and Tipu are buried. The 1799 siege ended Tipu's rule. Mysuru's own monuments are mainly later: the palace (1897 to 1912, by Henry Irwin), Jaganmohan Palace (1861), the Devaraja Market and Crawford Hall of the University of Mysore."
       ],
       "table": {
@@ -36,7 +36,7 @@
     {
       "h2": "What you see on a heritage walk in Mysuru",
       "paras": [
-        "Inside the palace, look at the Kalyana Mantapa with its stained glass ceiling and the paintings of the Dasara procession, which record the order of the parade around 1930. The architecture mixes Hindu, Mughal, Rajput and Gothic forms, the style historians call Indo-Saracenic. Outside the gates, the Devaraja Market sells flowers, betel leaves and kumkum in an arcaded building whose 19th century structure has been the subject of conservation debate.",
+        "Inside the palace, look at the Kalyana Mantapa with its stained glass ceiling and the paintings of the Dasara procession. The architecture mixes Hindu, Mughal, Rajput and Gothic forms, the style historians call Indo-Saracenic. Outside the gates, the Devaraja Market sells flowers, betel leaves and kumkum in an arcaded building whose 19th century structure has been the subject of conservation debate.",
         "At Srirangapatna the story is military and political. The Daria Daulat Bagh's painted walls show the Battle of Pollilur (1780), where Hyder Ali and Tipu defeated a British force. Students can see where the walls were breached in 1799 and where Tipu's body was found.",
         "At Somanathapura, the star-shaped plan, lathe-turned pillars and signed sculpture panels make the Keshava Temple one of the best places to teach Hoysala architecture. The [lecture on reading a temple](how-to-read-a-temple.html) prepares groups well, and Somanathapura is close in style to Belur and Halebidu, inscribed by UNESCO in 2023."
       ]
@@ -65,14 +65,14 @@
     {"name": "Mysore Palace", "period": "1897 to 1912", "note": "Rebuilt after a fire, designed by Henry Irwin. See the Kalyana Mantapa and the Dasara procession paintings."},
     {"name": "Devaraja Market", "period": "Late 19th century", "note": "Arcaded market near the palace. A good place to talk about everyday trade and conservation of working buildings."},
     {"name": "Jaganmohan Palace", "period": "1861", "note": "Used by the royal family while the main palace was rebuilt. Now an art gallery."},
-    {"name": "Crawford Hall", "period": "Early 20th century", "note": "Administrative building of the University of Mysore, founded in 1916."},
-    {"name": "St Philomena's Church", "period": "1936 to 1956", "note": "Neo-Gothic church with tall twin spires, built with royal support."},
+    {"name": "Crawford Hall", "period": "1947", "note": "Administrative building of the University of Mysore, founded in 1916."},
+    {"name": "St Philomena's Church", "period": "From 1933", "note": "Neo-Gothic church with tall twin spires, built with royal support."},
     {"name": "Chamundi Hill", "period": "Temple tradition centuries old, gopuram 19th century", "note": "The Chamundeshwari Temple and a 17th century monolithic Nandi on the steps. Reached by vehicle."},
     {"name": "Srirangapatna Fort", "period": "18th century", "note": "Tipu Sultan's island fortress. Look for the breach point of 1799 and the dungeons."},
-    {"name": "Ranganathaswamy Temple, Srirangapatna", "period": "9th century origins, later additions", "note": "Vaishnava temple at the heart of the island town, older than the fort around it."},
-    {"name": "Jama Masjid, Srirangapatna", "period": "1784", "note": "Mosque built by Tipu Sultan with two tall minarets and Persian inscriptions."},
+    {"name": "Ranganathaswamy Temple, Srirangapatna", "period": "10th century origins, later additions", "note": "Vaishnava temple at the heart of the island town, older than the fort around it."},
+    {"name": "Jama Masjid, Srirangapatna", "period": "1784", "note": "Mosque built by Tipu Sultan with two tall minarets and inscriptions."},
     {"name": "Daria Daulat Bagh", "period": "1784", "note": "Tipu's summer palace in teak, with painted walls showing the Battle of Pollilur."},
-    {"name": "Gumbaz", "period": "1784", "note": "Mausoleum of Hyder Ali, his wife and Tipu Sultan, with lacquered doors inlaid with ivory."},
+    {"name": "Gumbaz", "period": "1784", "note": "Mausoleum of Hyder Ali, his wife and Tipu Sultan, with ebony doors inlaid with ivory."},
     {"name": "Keshava Temple, Somanathapura", "period": "1268", "note": "Hoysala temple on a star-shaped plan, with three shrines and signed sculpture panels."}
   ],
   "routes": [

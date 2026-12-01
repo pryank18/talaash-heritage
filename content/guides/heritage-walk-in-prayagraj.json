@@ -35,11 +35,11 @@
     {"name": "Khusro Bagh", "period": "1620s", "note": "Walled garden with the tombs of Prince Khusrau, Shah Begum and Sultan Nithar Begum."},
     {"name": "All Saints Cathedral", "period": "1871 to 1887", "note": "Gothic revival cathedral by William Emerson in Civil Lines."},
     {"name": "Muir College", "period": "1873 to 1886", "note": "Indo-Saracenic college building by William Emerson, now part of Allahabad University."},
-    {"name": "Allahabad High Court", "period": "1916 building", "note": "Large court building of the High Court, established in 1866."},
+    {"name": "Allahabad High Court", "period": "1916 building", "note": "Large court building of the High Court, set up at Agra in 1866 and at Allahabad from 1869."},
     {"name": "Chandra Shekhar Azad Park", "period": "laid out 1870", "note": "Former Alfred Park, where Azad died in 1931; houses the Allahabad Museum and the Thornhill Mayne Memorial."},
     {"name": "Thornhill Mayne Memorial", "period": "1878", "note": "Gothic public library building in the park."},
-    {"name": "Anand Bhavan", "period": "1930", "note": "Nehru family home given over to the nation, with rooms kept as they were."},
-    {"name": "Swaraj Bhavan", "period": "older house, donated 1930", "note": "Earlier Nehru home that became the Congress headquarters."},
+    {"name": "Anand Bhavan", "period": "Around 1930", "note": "Nehru family home given over to the nation, with rooms kept as they were."},
+    {"name": "Swaraj Bhavan", "period": "older house, given to the Congress around 1930", "note": "Earlier Nehru home that became the Congress headquarters."},
     {"name": "Kaushambi", "period": "early first millennium BCE onward", "note": "Ancient Vatsa capital about 60 km away, with city walls and excavated mounds."}
   ],
   "routes": [
@@ -72,7 +72,7 @@
   },
   "social": {
     "posts": [
-      {"angle": "fact", "hook": "One pillar, three empires.", "caption": "The pillar in Prayagraj's fort carries Ashoka's edicts, Samudragupta's praise poem and a Persian line from Jahangir, written over some 1,900 years."},
+      {"angle": "fact", "hook": "One pillar, three empires.", "caption": "The pillar in Prayagraj's fort carries Ashoka's edicts, Samudragupta's praise poem and a Persian line from Jahangir, written over some 1,850 years."},
       {"angle": "tip", "hook": "At Khusro Bagh, look up.", "caption": "The ceilings of the tombs have painted and carved Mughal decoration. Bring students into the centre of each tomb and ask them to sketch what is overhead."},
       {"angle": "offer", "hook": "Prayagraj with a historian.", "caption": "We arrange Prayagraj study tours for schools, colleges, companies and families, with Kaushambi or Varanasi if you like, in English or Hindi."}
     ],
