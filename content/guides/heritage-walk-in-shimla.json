@@ -8,15 +8,15 @@
   "seo_title": "Heritage Walk in Shimla: Historical Places, Routes, Museums",
   "meta_description": "Plan a heritage walk in Shimla: the Ridge, Christ Church, Gaiety Theatre, Viceregal Lodge and the toy train, with walking routes, museums and tips for schools.",
   "keywords": ["heritage walk in shimla", "historical places in shimla", "heritage sites in shimla", "museums in shimla", "shimla heritage walk for schools", "shimla heritage walk", "viceregal lodge shimla history", "kalka shimla railway unesco", "colonial architecture shimla", "mall road shimla history"],
-  "summary": "A heritage walk in Shimla follows the summer capital of British India (from 1864): the Ridge with Christ Church, the Mall, the Gaiety Theatre, the Town Hall and, at the western end, the Viceregal Lodge, now the Indian Institute of Advanced Study. The Kalka to Shimla railway is part of the UNESCO Mountain Railways of India site.",
+  "summary": "A heritage walk in Shimla follows the summer capital of British India (from the 1860s): the Ridge with Christ Church, the Mall, the Gaiety Theatre, the Town Hall and, at the western end, the Viceregal Lodge, now the Indian Institute of Advanced Study. The Kalka to Shimla railway is part of the UNESCO Mountain Railways of India site.",
   "sections": [
     {"h2": "Why Shimla matters", "paras": [
-      "Shimla was a cluster of hill villages under local hill states until the British took an interest after the Anglo-Gorkha War of 1814 to 1816. The first British house was built in the 1820s, and by 1864 Shimla was the official summer capital of British India. For about eight months of the year, the government of a subcontinent ran from a narrow ridge at about 2,200 metres.",
-      "That makes it the best place to study how colonial power organised itself: offices, churches, theatres, clubs and roads built to reproduce an English town, with Indian labour, Indian bazaars below the Mall, and important political meetings such as the Simla Conference of 1945. After independence it became the capital of Himachal Pradesh."
+      "Shimla was a cluster of hill villages under local hill states until the British took an interest after the Anglo-Gorkha War of 1814 to 1816. The first British houses went up from 1819, and by the mid-1860s Shimla was the official summer capital of British India. For much of the year, the government of a subcontinent ran from a narrow ridge at about 2,200 metres.",
+      "That makes it the best place to study how colonial power organised itself: offices, churches, theatres, clubs and roads built to reproduce an English town, with Indian labour, Indian bazaars below the Mall, and important political meetings such as the Simla Conference of 1945. After independence it served as Punjab's headquarters until Chandigarh was ready, and later became the capital of Himachal Pradesh."
     ]},
     {"h2": "Layers of Shimla's history", "paras": [
-      "The hill states, including Keonthal and Patiala territories, held the land before the 1820s, and Jakhoo temple on the highest hill predates the British town. Charles Kennedy's house of 1822 is usually counted as the first British building.",
-      "From the 1840s to the 1880s the Mall and Ridge took shape: Christ Church was consecrated in 1857, the Gaiety Theatre opened in 1887, and the Viceregal Lodge was completed in 1888 for Lord Dufferin. The Kalka to Shimla railway opened in 1903, and in 2008 it was added to the UNESCO Mountain Railways of India site, alongside the Darjeeling and Nilgiri lines.",
+      "The hill states, including Keonthal and Patiala territories, held the land before the 1820s, and Jakhoo temple on the highest hill predates the British town. Charles Kennedy's house of 1822 is usually counted as the first permanent British house.",
+      "From the 1840s to the 1880s the Mall and Ridge took shape: Christ Church was consecrated in 1857, the Gaiety Theatre opened in the late 1880s, and the Viceregal Lodge was completed in 1888 for Lord Dufferin. The Kalka to Shimla railway opened in 1903, and in 2008 it was added to the UNESCO Mountain Railways of India site, alongside the Darjeeling and Nilgiri lines.",
       "After 1947 the Viceregal Lodge became Rashtrapati Niwas and in 1965 the Indian Institute of Advanced Study. The [Indian history timeline](indian-history-timeline.html) and the guide to [heritage conservation in India](heritage-conservation-in-india.html) help place Shimla's colonial buildings in context."
     ]},
     {"h2": "What you see on a walk", "paras": [
@@ -30,12 +30,12 @@
   ],
   "stops": [
     {"name": "The Ridge", "period": "19th century", "note": "Open plaza at the top of the town, where the Mall meets the main public buildings."},
-    {"name": "Christ Church", "period": "1844 to 1857", "note": "Neo-Gothic Anglican church with stained glass, one of the oldest churches in north India."},
-    {"name": "State Library and Tudor building", "period": "about 1910", "note": "Tudor revival building on the Ridge, a good example of half-timbered style."},
+    {"name": "Christ Church", "period": "1844 to 1857", "note": "Neo-Gothic Anglican church with stained glass, consecrated in 1857."},
+    {"name": "State Library and Tudor building", "period": "early 20th century", "note": "Tudor revival building on the Ridge, a good example of half-timbered style."},
     {"name": "Scandal Point", "period": "19th century", "note": "Junction of the Mall and the Ridge, named for social gossip of the colonial period."},
-    {"name": "Gaiety Theatre", "period": "1887", "note": "Victorian Gothic theatre restored in the 2000s, part of the Town Hall complex."},
+    {"name": "Gaiety Theatre", "period": "1887 to 1888", "note": "Victorian Gothic theatre restored in the 2000s, part of the Town Hall complex."},
     {"name": "Town Hall", "period": "about 1908", "note": "Municipal building on the Mall in a mixed Tudor style."},
-    {"name": "General Post Office", "period": "1883", "note": "Timber-framed post office near the Mall."},
+    {"name": "General Post Office", "period": "1880s", "note": "Timber-framed post office near the Mall."},
     {"name": "Lower Bazaar", "period": "19th century onward", "note": "Indian market town below the Mall, with steep lanes and shops."},
     {"name": "Jakhoo Temple", "period": "older shrine, rebuilt", "note": "Temple on Shimla's highest hill, about 2,450 metres, with views of the ranges."},
     {"name": "Viceregal Lodge", "period": "1888", "note": "Jacobethan summer residence of the Viceroys, now the Indian Institute of Advanced Study."},
@@ -73,7 +73,7 @@
   },
   "social": {
     "posts": [
-      {"angle": "fact", "hook": "For eight months a year, India was ruled from a ridge.", "caption": "From 1864 the British government moved to Shimla every summer. Files, clerks and officials came up the hill, first by road and from 1903 by the toy train."},
+      {"angle": "fact", "hook": "For much of the year, India was ruled from a ridge.", "caption": "From the 1860s the British government moved to Shimla every summer. Files, clerks and officials came up the hill, first by road and from 1903 by the toy train."},
       {"angle": "tip", "hook": "Look at the roofs, not just the fronts.", "caption": "Steep tin roofs and timber frames were Shimla's answer to snow, rain and earthquakes. Walk the Mall and count the ways builders handled the slope."},
       {"angle": "offer", "hook": "Shimla with a historian.", "caption": "We arrange Shimla study tours for schools, colleges, companies and families, with the toy train and the Viceregal Lodge, in English or Hindi."}
     ],

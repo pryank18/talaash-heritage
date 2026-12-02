@@ -6,7 +6,7 @@
   "seo_title": "Heritage Walk in Puducherry: White Town, Tamil Quarter",
   "meta_description": "Plan a heritage walk in Puducherry: White Town, the Tamil quarter, churches and temples, the Pondicherry Museum and Arikamedu, with routes for schools.",
   "keywords": ["heritage walk in puducherry", "heritage walk in pondicherry", "historical places in puducherry", "heritage sites in puducherry", "museums in puducherry", "puducherry heritage walk for schools", "white town pondicherry walk", "tamil quarter pondicherry", "arikamedu archaeological site"],
-  "summary": "A heritage walk in Puducherry (Pondicherry) covers the planned grid of the former French capital in India: White Town by the sea, with its villas, churches and the promenade, and the Tamil quarter west of the old canal, with its verandah houses and temples. Arikamedu, an Indo-Roman trading site of the early centuries CE, lies about 4 km south.",
+  "summary": "A heritage walk in Puducherry (Pondicherry) covers the planned grid of the former French capital in India: White Town by the sea, with its villas, churches and the promenade, and the Tamil quarter west of the old canal, with its verandah houses and temples. Arikamedu, an Indo-Roman trading site of the early centuries CE, lies about 7 km south.",
   "city": "Puducherry",
   "state": "Puducherry",
   "sections": [
@@ -20,8 +20,8 @@
     {
       "h2": "Historical places in Puducherry by period",
       "paras": [
-        "The French East India Company took Pondichéry in 1674. The Dutch held it between 1693 and 1699, and the British captured it several times in the 18th century wars, destroying much of the town in 1761. Most of what you see was rebuilt after that, on the original grid, by the late 18th and 19th centuries.",
-        "Key layers include the Manakula Vinayagar Temple, older than the French town in tradition; the Jesuit Church of Our Lady of the Immaculate Conception (present building completed 1791); the Basilica of the Sacred Heart (1908); and the 20th century arrival of Sri Aurobindo, whose ashram from 1926 shaped part of White Town."
+        "The French East India Company settled at Pondichéry in 1674. The Dutch held it between 1693 and 1699, and the British captured it several times in the 18th century wars, destroying much of the town in 1761. Most of what you see was rebuilt after that, on the original grid, by the late 18th and 19th centuries.",
+        "Key layers include the Manakula Vinayagar Temple, older than the French town in tradition; the Jesuit Church of Our Lady of the Immaculate Conception (present building usually dated 1791); the Basilica of the Sacred Heart (early 1900s); and the 20th century arrival of Sri Aurobindo, whose ashram from 1926 shaped part of White Town."
       ],
       "table": {
         "head": ["Period", "Examples"],
@@ -43,7 +43,7 @@
     {
       "h2": "Museums in Puducherry",
       "paras": [
-        "The Pondicherry Museum near Bharathi Park displays Arikamedu finds, Chola bronzes, French period furniture and coins. The house of the Tamil poet Subramania Bharati, who lived here in exile from 1908 to 1918, is now a small museum. A [museum gallery study with an archaeologist](museum-morning-with-an-archaeologist.html) works well with the Arikamedu material."
+        "The Pondicherry Museum near Bharathi Park displays Arikamedu finds, Chola sculpture, bronzes, French period furniture and coins. The house of the Tamil poet Subramania Bharati, who lived here in exile from 1908 to 1918, is now a small museum. A [museum gallery study with an archaeologist](museum-morning-with-an-archaeologist.html) works well with the Arikamedu material."
       ]
     },
     {
@@ -66,13 +66,13 @@
     {"name": "Gandhi statue and pillars", "period": "Statue 20th century, pillars older", "note": "The statue stands among carved stone pillars that local accounts say were brought from Gingee."},
     {"name": "French War Memorial", "period": "1938", "note": "Memorial to soldiers from Pondichéry who died in the First World War."},
     {"name": "Bharathi Park", "period": "18th to 19th century", "note": "The central square of White Town, with the Aayi Mandapam monument at its centre."},
-    {"name": "Raj Niwas", "period": "18th century origins", "note": "Former residence of the French governors, now the Lieutenant Governor's residence. Seen from outside."},
-    {"name": "Cathedral of Our Lady of the Immaculate Conception", "period": "Completed 1791", "note": "Jesuit cathedral on a site used for churches since the late 17th century."},
+    {"name": "Raj Niwas", "period": "French period", "note": "Former residence of the French governors, now the Lieutenant Governor's residence. Seen from outside."},
+    {"name": "Cathedral of Our Lady of the Immaculate Conception", "period": "Usually dated 1791", "note": "Jesuit cathedral on a site used for churches since the late 17th century."},
     {"name": "Manakula Vinayagar Temple", "period": "Tradition older than the French town", "note": "Ganesha temple in White Town, a reminder that the town grew around existing shrines."},
     {"name": "Tamil quarter streets", "period": "18th to 20th century", "note": "Houses with thinnai verandahs and courtyards, west of the old canal. Look at doorways and pillars."},
-    {"name": "Basilica of the Sacred Heart of Jesus", "period": "1908", "note": "Gothic-style church with stained glass, near the railway station."},
+    {"name": "Basilica of the Sacred Heart of Jesus", "period": "Early 1900s", "note": "Gothic-style church with stained glass, near the railway station."},
     {"name": "Pondicherry Museum", "period": "Collection 20th century", "note": "Arikamedu finds, bronzes and French period objects."},
-    {"name": "Arikamedu", "period": "About 1st century BCE to 2nd century CE", "note": "Indo-Roman trading site on the Ariyankuppam river, about 4 km south. Vehicle needed."}
+    {"name": "Arikamedu", "period": "About 1st century BCE to 2nd century CE", "note": "Indo-Roman trading site on the Ariyankuppam river, about 7 km south. Vehicle needed."}
   ],
   "routes": [
     {"name": "White Town on foot", "length": "About 2.5 hours", "stops": ["Goubert Avenue promenade", "Old Lighthouse", "Gandhi statue and pillars", "French War Memorial", "Bharathi Park", "Raj Niwas", "Pondicherry Museum"]},
@@ -80,7 +80,7 @@
     {"name": "Arikamedu by vehicle", "length": "About 2 hours with the museum", "stops": ["Pondicherry Museum", "Arikamedu"]}
   ],
   "museums": [
-    {"name": "Pondicherry Museum", "note": "Arikamedu pottery and beads, bronzes, French period objects."},
+    {"name": "Pondicherry Museum", "note": "Arikamedu pottery and beads, sculpture and bronzes, French period objects."},
     {"name": "Bharathi Memorial Museum", "note": "The house where Subramania Bharati lived in exile."},
     {"name": "Bharathidasan Memorial Museum", "note": "Home of the Tamil poet Bharathidasan, with manuscripts and photographs."}
   ],
@@ -104,7 +104,7 @@
   },
   "social": {
     "posts": [
-      {"angle": "fact", "hook": "Roman pottery was found 4 km from Pondicherry's beach.", "caption": "Excavations at Arikamedu found amphorae and fine Roman tableware, evidence of trade with the Mediterranean about two thousand years ago."},
+      {"angle": "fact", "hook": "Roman pottery was found a few kilometres from Pondicherry's beach.", "caption": "Excavations at Arikamedu found amphorae and fine Roman tableware, evidence of trade with the Mediterranean about two thousand years ago."},
       {"angle": "tip", "hook": "Cross the canal.", "caption": "Most visitors stay in White Town. Walk west into the Tamil quarter and look for the thinnai, the raised verandah where neighbours still sit and talk."},
       {"angle": "offer", "hook": "Puducherry with a historian.", "caption": "We arrange heritage walks in White Town, the Tamil quarter and Arikamedu for schools, colleges and private groups, in English or Hindi."}
     ],
