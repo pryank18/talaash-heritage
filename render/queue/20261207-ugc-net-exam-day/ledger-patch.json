@@ -1,0 +1,32 @@
+{
+ "_note": "Pending ledger changes for content/universe.json, 2 Dec 2026 21:43 run (eighth pending patch). Apply after the earlier ledger-patch.json files sorted by 'updated'. Applied locally with all eight patches: checker OK.",
+ "adds": [
+  {
+   "add_after": "tl-week-2026-12-06",
+   "item": {
+    "id": "tl-ugc-net-exam-day-2026",
+    "brand": "talaash",
+    "series": null,
+    "number": null,
+    "field": "heritage",
+    "title": "UGC-NET exam day: the gate shuts 30 minutes before the start (careers)",
+    "status": "scheduled",
+    "slot": "2026-12-07T19:30",
+    "platforms": [
+     "instagram",
+     "facebook",
+     "linkedin"
+    ],
+    "page": null,
+    "sources": "NTA UGC-NET December 2026 Information Bulletin (corrigendum 16 Oct 2026) https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf; render/queue/20261207-ugc-net-exam-day/checks.md",
+    "notes": "Monday careers/exams main (Careers badge), 6 text slides, follow-up to tl-ugc-net-dec-2026 (16 Nov) with a new angle: exam-day rules on admit card day. Built and three-checked 2 Dec 2026 by the 21:43 queue run; sheet row 95."
+   }
+  }
+ ],
+ "set": {
+  "tl-durlabh-02-carousel": {
+   "status": "live"
+  }
+ },
+ "updated": "2026-12-02"
+}
