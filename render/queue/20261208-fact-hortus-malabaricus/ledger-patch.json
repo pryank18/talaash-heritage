@@ -1,0 +1,28 @@
+{
+ "_note": "Pending ledger changes, 3 Dec 2026 21:43 run. Apply AFTER the eight earlier ledger-patch.json files (sort by updated), same method; run tools/check_universe.py.",
+ "adds": [
+  {
+   "add_after": "tl-fact-019-piprahwa-casket",
+   "item": {
+    "id": "tl-fact-020-hortus-malabaricus",
+    "brand": "talaash",
+    "series": "fact",
+    "number": 20,
+    "field": "anthropology",
+    "title": "Fact 020: in 1678 a book printed in Amsterdam opened with a coconut palm (Hortus Malabaricus)",
+    "status": "scheduled",
+    "slot": "2026-12-08T19:30",
+    "platforms": ["instagram", "facebook", "linkedin"],
+    "page": "foods-as-historical-evidence-coconut-spice-and-exchange",
+    "topic_lock": ["hortus-malabaricus"],
+    "sources": "render/queue/20261208-fact-hortus-malabaricus/checks.md",
+    "notes": "Tuesday evidence Fact (ethnobotany). Built and three-checked 3 Dec 2026 21:43 run; 5 slides, Fact badge, logo on 1 and 5; image Hortus Malabaricus vol. 1 plate 1, PD. Took the 8 Dec 19:30 slot because Since When? #02 was not built."
+   }
+  }
+ ],
+ "set": {
+  "tl-fact-018-aihole-dating": {"status": "live"},
+  "tl-since-when-02-marigold": {"slot": "2026-12-08", "notes": "Not built: the Since When studio task was never created (permission refused 13 Nov). 8 Dec 19:30 went to Fact 020 (3 Dec run). Rebuild for a free Tuesday once the studio exists."}
+ },
+ "updated": "2026-12-03"
+}
