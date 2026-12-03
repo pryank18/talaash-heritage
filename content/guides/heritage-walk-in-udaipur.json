@@ -22,7 +22,7 @@
       "paras": [
         "Long before the city, the region had early farming settlements. Ahar, on the eastern edge of Udaipur, gives its name to the Ahar-Banas culture, a Chalcolithic farming culture dated to roughly the 3rd and 2nd millennia BCE, known for its black-and-red pottery and copper working. The small site museum at Ahar shows finds from the excavations.",
         "Mewar's earlier capitals were Nagda and then Chittorgarh. After Akbar's siege of Chittor in 1567 to 1568, Maharana Udai Singh II moved the court to the new city he had begun near Lake Pichola, traditionally dated to 1559. His son Maharana Pratap fought the Mughals at Haldighati in 1576. Mewar later came to terms with the Mughals in 1615, and in 1818 signed a treaty with the British.",
-        "The City Palace grew over about three centuries as successive Maharanas added courtyards and wings, which is why its parts differ so much. Smaller monuments include the Jagdish Temple of 1651, a Nagara temple in the Maru-Gurjara style, and Bagore ki Haveli, an 18th century minister's mansion. Our explainer on [Nagara temple architecture](nagara-temple-architecture.html) helps read the temple."
+        "The City Palace grew over about four centuries as successive Maharanas added courtyards and wings, which is why its parts differ so much. Smaller monuments include the Jagdish Temple of 1651, a Nagara temple in the Maru-Gurjara style, and Bagore ki Haveli, an 18th century minister's mansion. Our explainer on [Nagara temple architecture](nagara-temple-architecture.html) helps read the temple."
       ]
     },
     {
@@ -35,7 +35,7 @@
     {
       "h2": "Day trips: Chittorgarh, Kumbhalgarh, Ranakpur and Eklingji",
       "paras": [
-        "Chittorgarh (about 2 hours by road) and Kumbhalgarh (about 2 to 2.5 hours) are both part of the Hill Forts of Rajasthan, a UNESCO site since 2013. Chittor has the Vijaya Stambha (Tower of Victory) built under Rana Kumbha in the 15th century, palaces and Jain temples; Kumbhalgarh has one of the longest fortification walls in India. The Jain temple at Ranakpur, built in the 15th century with more than a thousand carved pillars, is near Kumbhalgarh. Eklingji and the older temples of Nagda are about 25 kilometres north of the city.",
+        "Chittorgarh (about 2 hours by road) and Kumbhalgarh (about 2 to 2.5 hours) are both part of the Hill Forts of Rajasthan, a UNESCO site since 2013. Chittor has the Vijaya Stambha (Tower of Victory) built under Rana Kumbha in the 15th century, palaces and Jain temples; Kumbhalgarh has one of the longest fortification walls in India. The Jain temple at Ranakpur, built in the 15th century with more than a thousand carved pillars, is near Kumbhalgarh. Eklingji and the older temples of Nagda are some 20 to 25 kilometres north of the city.",
         "We arrange Udaipur walks for your group, planned with you. For a longer trip, [Forts of Rajasthan](forts-of-rajasthan.html) is a study tour that links Chittorgarh, Kumbhalgarh and other hill forts with an archaeologist, and the lecture [Understanding Indian temple architecture](understanding-indian-temple-architecture.html) prepares a group well for Ranakpur and Nagda."
       ]
     },
@@ -47,15 +47,15 @@
     }
   ],
   "stops": [
-    {"name": "City Palace, Udaipur", "period": "From the 16th century, enlarged to the 19th", "note": "Courtyards, mirror rooms and galleries built by successive Maharanas; now partly a museum."},
+    {"name": "City Palace, Udaipur", "period": "From 1559, enlarged over four centuries", "note": "Courtyards, mirror rooms and galleries built by successive Maharanas; now partly a museum."},
     {"name": "Tripolia Gate", "period": "18th century", "note": "Triple-arched gate into the palace, where rulers were traditionally weighed against gold and silver for charity."},
-    {"name": "Jagdish Temple", "period": "1651", "note": "Large Nagara temple built by Maharana Jagat Singh I, with a carved plinth of elephants and riders."},
+    {"name": "Jagdish Temple", "period": "1651", "note": "Large Nagara temple built by Maharana Jagat Singh I, with stone elephants at the entrance stairs."},
     {"name": "Bagore ki Haveli", "period": "18th century", "note": "A minister's mansion on Gangaur Ghat with over a hundred rooms, now a museum."},
-    {"name": "Gangaur Ghat", "period": "18th century", "note": "Stepped ghat on Lake Pichola with a triple-arched gateway, used for the Gangaur festival."},
+    {"name": "Gangaur Ghat", "period": "Historic ghat of the old city", "note": "Stepped ghat on Lake Pichola beside Bagore ki Haveli, used for the Gangaur festival."},
     {"name": "Lake Pichola", "period": "Tank from the 14th century, enlarged by Udai Singh II", "note": "The lake the city was built around; a boat gives views of the palace from the water."},
     {"name": "Jag Mandir", "period": "17th century", "note": "Island palace where Prince Khurram (later Shah Jahan) is said to have taken refuge in the 1620s."},
     {"name": "Lake Palace (Jag Niwas)", "period": "1740s", "note": "Royal summer palace on an island, now a hotel; seen from the shore or the boat."},
-    {"name": "Fateh Sagar Lake", "period": "Rebuilt 1888", "note": "Lake rebuilt by Maharana Fateh Singh after a flood, connected to Pichola by a canal."},
+    {"name": "Fateh Sagar Lake", "period": "First built 1678, later enlarged", "note": "Lake first built under Maharana Jai Singh and later enlarged and renamed by Maharana Fateh Singh."},
     {"name": "Saheliyon ki Bari", "period": "18th century", "note": "Garden with fountains and pools for the royal women; vehicle or long walk from the old city."},
     {"name": "Ahar Cenotaphs and site museum", "period": "Chalcolithic site; cenotaphs 16th to 19th century", "note": "Royal cenotaphs of Mewar beside the excavated Ahar mound and its small museum."},
     {"name": "Eklingji and Nagda temples", "period": "Nagda temples about 10th century; Eklingji rebuilt later", "note": "Mewar's family temple and the older Sas-Bahu temples at Nagda; vehicle needed."},

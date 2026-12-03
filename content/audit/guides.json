@@ -1330,6 +1330,60 @@
     "Darasuram 'some 35 to 40 km'"
    ],
    "held": []
+  },
+  {
+   "slug": "heritage-walk-in-udaipur",
+   "date": "2026-12-04",
+   "claims_checked": 24,
+   "changed": [
+    "City Palace built over 'about four centuries', from 1559 (Britannica, Incredible India)",
+    "Fateh Sagar: first built 1678 under Jai Singh, later enlarged by Fateh Singh (1888 flood rebuild and canal unconfirmed)",
+    "Jagdish Temple: 'stone elephants at the entrance stairs' (plinth detail unconfirmed)",
+    "Eklingji 'some 20 to 25 km' north"
+   ],
+   "held": [
+    "Gangaur Ghat '18th century' date and 'triple-arched gateway' removed: unconfirmed; the gateway belongs to Bagore ki Haveli"
+   ]
+  },
+  {
+   "slug": "heritage-walk-in-varanasi",
+   "date": "2026-12-04",
+   "claims_checked": 22,
+   "changed": [
+    "Sarnath 'some 8 to 10 km north-east' (UNESCO tentative list says 8 km)",
+    "Kashi Vishwanath 'late 18th century' (1780 unconfirmed; Britannica 18th c.)",
+    "Chaukhandi tower 1588 by Govardhan, son of Todar Mal (UNESCO TL); 'Gupta base' softened",
+    "Sarnath Museum 'established 1910', 'one of the ASI's oldest site museums'"
+   ],
+   "held": []
+  },
+  {
+   "slug": "heritage-walk-in-vijayapura",
+   "date": "2026-12-04",
+   "claims_checked": 26,
+   "changed": [
+    "Sat Manzil about 1583 (ASI Dharwad circle, MIT Dome), not 17th c.",
+    "'More than fifty protected monuments' softened to 'dozens of monuments' (sources give 43 protected, about 80 in all)",
+    "Malik-e-Maidan: 16th century, 'traditionally said' cast at Ahmadnagar",
+    "Taj Bawdi 'early 17th century'; Jami Masjid mihrab 'decorated'"
+   ],
+   "held": [
+    "'Perhaps several hundred thousand people' removed: no reliable source"
+   ]
+  },
+  {
+   "slug": "how-an-excavation-works",
+   "date": "2026-12-04",
+   "claims_checked": 8,
+   "changed": [],
+   "held": []
+  },
+  {
+   "slug": "how-archaeologists-date-artifacts",
+   "date": "2026-12-04",
+   "claims_checked": 12,
+   "changed": [],
+   "held": []
   }
  ]
 }

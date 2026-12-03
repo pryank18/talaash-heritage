@@ -13,7 +13,7 @@
     {
       "h2": "Why Vijayapura matters for heritage",
       "paras": [
-        "Vijayapura was the capital of the Adil Shahi dynasty, one of the five Deccan sultanates that followed the break-up of the Bahmani kingdom. In the 16th and 17th centuries it was a wealthy court city of perhaps several hundred thousand people, with a style of architecture all its own: bulbous domes on petal bases, slender minarets, deep cornices on carved brackets, and fine stucco. More than fifty protected monuments survive inside and around the city walls.",
+        "Vijayapura was the capital of the Adil Shahi dynasty, one of the five Deccan sultanates that followed the break-up of the Bahmani kingdom. In the 16th and 17th centuries it was a wealthy court city with a style of architecture all its own: bulbous domes on petal bases, slender minarets, deep cornices on carved brackets, and fine stucco. Dozens of monuments survive inside and around the city walls.",
         "The city's best-known building, Gol Gumbaz, has one of the largest domes in the world built without internal supports. Ibrahim Rauza, a tomb and mosque pair on a single platform, is often said to have influenced the design of the Taj Mahal. Both are on India's tentative list for UNESCO as part of the Deccan Sultanate monuments, though not yet inscribed. The city's official name changed from Bijapur to Vijayapura in 2014."
       ]
     },
@@ -30,7 +30,7 @@
       "paras": [
         "At Gol Gumbaz students climb one of the corner towers to the whispering gallery inside the dome, where a whisper carries round to the other side, and look out over the city from the roof. The base is a cube of about 47 metres a side; ask the group to work out how the round dome sits on a square plan using intersecting arches, a neat lesson in structure.",
         "Ibrahim Rauza, on the western edge of town, is the other centre of the walk. The tomb of Ibrahim Adil Shah II and the mosque face each other across a garden platform, with carved stone screens, calligraphy and a flat stone ceiling held up by clever jointing. In between, the citadel (Arkilla) holds Gagan Mahal, Sat Manzil and the Jala Manzil water pavilion, and the Jami Masjid, begun by Ali Adil Shah I around 1576, shows a great congregational mosque in Deccani style.",
-        "On the western walls, the Malik-e-Maidan, a bronze cannon cast in Ahmadnagar in 1549 and brought to Bijapur, sits on its bastion. The Taj Bawdi, a large stepped tank, shows how the city managed water. A [heritage photography walk](heritage-photography-evidence-led-photo-walk.html) works well across these varied sites."
+        "On the western walls, the Malik-e-Maidan, a 16th century bronze cannon, traditionally said to have been cast in Ahmadnagar and brought to Bijapur, sits on its bastion. The Taj Bawdi, a large stepped tank, shows how the city managed water. A [heritage photography walk](heritage-photography-evidence-led-photo-walk.html) works well across these varied sites."
       ]
     },
     {
@@ -44,16 +44,16 @@
   "stops": [
     {"name": "Gol Gumbaz", "period": "Completed about 1656", "note": "Tomb of Muhammad Adil Shah with a huge dome and whispering gallery; climb the tower stairs."},
     {"name": "ASI Museum at Gol Gumbaz", "period": "Collections 10th to 17th century", "note": "In the naqqar khana (drum house) in front of the tomb, with inscriptions, manuscripts, arms and sculpture."},
-    {"name": "Jami Masjid", "period": "Begun about 1576", "note": "Large congregational mosque started by Ali Adil Shah I, with a gilded mihrab."},
+    {"name": "Jami Masjid", "period": "Begun about 1576", "note": "Large congregational mosque started by Ali Adil Shah I, with a decorated mihrab."},
     {"name": "Arkilla (citadel)", "period": "16th century", "note": "Inner fort with palaces, gardens and a moat."},
     {"name": "Gagan Mahal", "period": "1561", "note": "Audience hall with a very wide central arch facing the city."},
-    {"name": "Jala Manzil and Sat Manzil", "period": "17th century", "note": "A water pavilion and the remains of a seven-storey palace in the citadel."},
+    {"name": "Jala Manzil and Sat Manzil", "period": "Sat Manzil about 1583", "note": "A water pavilion and the remains of a seven-storey palace in the citadel."},
     {"name": "Bara Kaman", "period": "Begun 1672, left unfinished", "note": "Arches of a planned tomb of Ali Adil Shah II that was never completed."},
     {"name": "Mehtar Mahal", "period": "About 1620", "note": "Ornate gateway with carved stone balconies and brackets leading to a small mosque."},
     {"name": "Ibrahim Rauza", "period": "About 1626", "note": "Tomb and mosque of Ibrahim Adil Shah II on one platform, with fine carving and calligraphy."},
-    {"name": "Malik-e-Maidan", "period": "Cast 1549", "note": "Bronze cannon on the Sherza Burj bastion of the city walls."},
+    {"name": "Malik-e-Maidan", "period": "16th century", "note": "Bronze cannon on the Sherza Burj bastion of the city walls."},
     {"name": "Upli Burj", "period": "16th century", "note": "Tall watchtower with two cannons and a view over the city."},
-    {"name": "Taj Bawdi", "period": "About 1620", "note": "Large stepped water tank built in honour of Taj Sultana, a queen of Ibrahim II."}
+    {"name": "Taj Bawdi", "period": "Early 17th century", "note": "Large stepped water tank built in honour of Taj Sultana, a queen of Ibrahim II."}
   ],
   "routes": [
     {"name": "Gol Gumbaz and the east (short drives)", "length": "About 2.5 hours", "stops": ["Gol Gumbaz", "ASI Museum at Gol Gumbaz", "Jami Masjid", "Taj Bawdi", "Mehtar Mahal"]},
