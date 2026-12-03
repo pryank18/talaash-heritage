@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-02 17:24 UTC",
+ "checked_at": "2026-12-03 17:20 UTC",
  "slides": [
   {
    "post": "20261025-sharad-purnima",
@@ -434,6 +434,18 @@
    "credit": "The early history of India : from 600 B.C. to the Muhammadan conquest, including the invasion of Alexander the Great. Publication date 1924 [1]",
    "license_url": "",
    "page": "https://commons.wikimedia.org/wiki/File:Piprawa_vase_with_relics_of_the_Buddha_inscription.jpg"
+  },
+  {
+   "post": "20261208-fact-hortus-malabaricus",
+   "slide": "2.html",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Tenga_1-1_Rheede_1678.png",
+   "file": "Tenga_1-1_Rheede_1678.png",
+   "exists": true,
+   "license": "Public domain",
+   "artist": "\"Antoni Jacobi Goedkint delineavit\"",
+   "credit": "Rheede tot Drakenstein, 1678-1703. Hortus Indicus Malabaricus",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Tenga_1-1_Rheede_1678.png"
   }
  ],
  "site": [

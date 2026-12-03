@@ -1,6 +1,6 @@
-# Licence audit (2026-12-02 17:24 UTC)
+# Licence audit (2026-12-03 17:20 UTC)
 
-Slides checked: 36 image uses. Site photos checked: 303.
+Slides checked: 37 image uses. Site photos checked: 303.
 
 ## Problems
 
@@ -48,3 +48,4 @@ Slides checked: 36 image uses. Site photos checked: 303.
 | 20261203-fact-aihole-dating | 2.html | Aihole_inscription_of_Ravi_Kirti.jpg | CC BY-SA 3.0 | Dineshkannambadi ( talk ) 12:36, 1 August 2008 (UTC) |
 | 20261205-fact-piprahwa-casket | 2.html | Piprawa_vase_with_relics_of_the_Buddha.jpg | Public domain | Smith, Vincent Arthur, 1848-1920; Edwardes, S. M. (Stephen M |
 | 20261205-fact-piprahwa-casket | 4.html | Piprawa_vase_with_relics_of_the_Buddha_inscription.jpg | Public domain | Smith, Vincent Arthur, 1848-1920; Edwardes, S. M. (Stephen M |
+| 20261208-fact-hortus-malabaricus | 2.html | Tenga_1-1_Rheede_1678.png | Public domain | "Antoni Jacobi Goedkint delineavit" |
