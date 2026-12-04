@@ -31,7 +31,7 @@
       "h2": "How we got it back",
       "paras": [
         "For centuries no one could read Brāhmī. James Prinsep, assay master of the Calcutta Mint and secretary of the Asiatic Society of Bengal, completed the decipherment in 1837, building on earlier work. The last keys came from short donor inscriptions on the Buddhist monuments at Sanchi, which gave him the letters d and n. With them the edicts on rocks and pillars could be read again.",
-        "Where Brāhmī itself came from is still argued. Georg Bühler, whose Indian Palaeography (1896; English version 1904) remains a classic source of letter tables, argued that Brāhmī was adapted from a North Semitic script. Other scholars have argued for an invention within India. Richard Salomon's Indian Epigraphy (1998) discusses both cases and the evidence for each. Scholars agree that the Ashokan edicts are the earliest large body of Brāhmī that can be dated with confidence."
+        "Where Brāhmī itself came from is still argued. Georg Bühler, whose Indian Palaeography (1896; English version 1904) remains a classic source of letter tables, argued that Brāhmī was adapted from a North Semitic script. Other scholars have argued for an invention within India. Richard Salomon's Indian Epigraphy (1998) discusses both cases and the evidence for each. It is widely accepted that the Ashokan edicts are the earliest large body of Brāhmī that can be dated with confidence."
       ]
     },
     {
@@ -47,14 +47,14 @@
       "h2": "Letters to start with",
       "paras": [
         "These shapes are taken from the typeface, which follows the Ashokan forms. On the stones they lean, stretch and vary from one edict to another, so treat them as a guide, not a rule.",
-        "ka: a plus sign. ga: an upside-down V. da: like a backwards C. ta: like an upside-down Y. na: an upside-down T. pa: a U. ba: a square. dha: a D. ma: a small circle with a V on top. va: a circle with a short stem rising from it. ya: a cup with a stroke rising from the middle. ra: a wavy upright line. sa: a hooked loop that is easiest to learn by copying it.",
+        "ka: a plus sign. ga: an upside-down V. da: like a backwards C. ta: like an upside-down Y. na: an upside-down T. pa: a U. ba: a square. dha: a D. ma: a small circle with a V on top. va: a circle with a short stem rising from it. ya: a cup with a stroke rising from the middle. ra: a straight upright line. sa: a hooked loop that is easiest to learn by copying it.",
         "Notice how many are simple geometry: cross, square, circle, triangle, line. That is one reason the script carved so cleanly into rock."
       ]
     },
     {
       "h2": "Read your first word",
       "paras": [
-        "In most of his edicts Ashoka calls himself devānaṃpiya, 'Beloved of the Gods'. It is written with five signs. Read it with the rules above:",
+        "In most of his edicts Ashoka calls himself devānaṃpiya, 'Beloved of the Gods'; the spelling varies from region to region. In its common form it is written with five signs. Read it with the rules above:",
         "de: the letter da with the left-hand e-stroke. vā: the circle-and-stem va with the ā-stroke on the right. naṃ: the upside-down T of na with the nasal dot. pi: the U of pa with the rising i-stroke. ya: the cup with its middle stroke, carrying its own built-in 'a'.",
         "Put together: de-vā-naṃ-pi-ya. On the stones the word carries endings that change with grammar and region. On the Maski edict in Karnataka it stands in the genitive: devānaṃpiyasa asokasa, '(a proclamation) of the Beloved of the Gods, Asoka'. And go back to Kanaganahalli: rā and yā both carry the ā-stroke; a is the initial letter; so and ko carry the o-strokes. You can now read every sign in it."
       ]
@@ -128,5 +128,10 @@
   ],
   "youtube": [],
   "video_public": false,
-  "check_log": "render/lectures/03-read-brahmi/checks.md"
+  "check_log": "render/lectures/03-read-brahmi/checks.md",
+  "audio": {
+    "file": "media/podcast/durlabh-03-read-brahmi.mp3",
+    "bytes": 4701142,
+    "seconds": 588
+  }
 }
