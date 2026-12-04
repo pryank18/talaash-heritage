@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-03 17:20 UTC",
+ "checked_at": "2026-12-04 17:20 UTC",
  "slides": [
   {
    "post": "20261025-sharad-purnima",
@@ -446,6 +446,18 @@
    "credit": "Rheede tot Drakenstein, 1678-1703. Hortus Indicus Malabaricus",
    "license_url": "",
    "page": "https://commons.wikimedia.org/wiki/File:Tenga_1-1_Rheede_1678.png"
+  },
+  {
+   "post": "20261210-fact-rigveda-reference",
+   "slide": "2.html",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Rigveda_MS2097.jpg",
+   "file": "Rigveda_MS2097.jpg",
+   "exists": true,
+   "license": "Public domain",
+   "artist": "Unknown author Unknown author",
+   "credit": "http://www.nb.no/baser/schoyen/5/5.20/ms2097.jpg [ dead link ]",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Rigveda_MS2097.jpg"
   }
  ],
  "site": [

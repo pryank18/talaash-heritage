@@ -1,6 +1,6 @@
-# Licence audit (2026-12-03 17:20 UTC)
+# Licence audit (2026-12-04 17:20 UTC)
 
-Slides checked: 37 image uses. Site photos checked: 303.
+Slides checked: 38 image uses. Site photos checked: 303.
 
 ## Problems
 
@@ -49,3 +49,4 @@ Slides checked: 37 image uses. Site photos checked: 303.
 | 20261205-fact-piprahwa-casket | 2.html | Piprawa_vase_with_relics_of_the_Buddha.jpg | Public domain | Smith, Vincent Arthur, 1848-1920; Edwardes, S. M. (Stephen M |
 | 20261205-fact-piprahwa-casket | 4.html | Piprawa_vase_with_relics_of_the_Buddha_inscription.jpg | Public domain | Smith, Vincent Arthur, 1848-1920; Edwardes, S. M. (Stephen M |
 | 20261208-fact-hortus-malabaricus | 2.html | Tenga_1-1_Rheede_1678.png | Public domain | "Antoni Jacobi Goedkint delineavit" |
+| 20261210-fact-rigveda-reference | 2.html | Rigveda_MS2097.jpg | Public domain | Unknown author Unknown author |
