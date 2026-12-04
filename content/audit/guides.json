@@ -1384,6 +1384,57 @@
    "claims_checked": 12,
    "changed": [],
    "held": []
+  },
+  {
+   "slug": "how-to-become-an-archaeologist-in-india",
+   "date": "2026-12-05",
+   "claims_checked": 6,
+   "changed": [
+    "PG Diploma: 'one-year' removed (sources disagree: two-year per 2019 ASI notice, one-year per 2026 report)",
+    "UPSC recruits senior posts such as Deputy Superintending Archaeologist; Assistant Archaeologist comes through SSC (ASI recruitment rules, UPSC Advt 07/2026)",
+    "National Museum Institute: 'in New Delhi' dropped; being brought under the Indian Institute of Heritage (Lok Sabha AU2293, Ministry of Culture)"
+   ],
+   "held": []
+  },
+  {
+   "slug": "how-to-study-ancient-indian-history-for-upsc",
+   "date": "2026-12-05",
+   "claims_checked": 20,
+   "changed": [
+    "Class 6 Our Pasts I marked as the older book, replaced in 2024 by Exploring Society: India and Beyond (NCERT CIET)",
+    "Class 12 Part I chapters named correctly: kings, farmers and towns; kinship, caste and class; thinkers, beliefs and buildings (CBSE 2025-26 syllabus)"
+   ],
+   "held": []
+  },
+  {
+   "slug": "indian-heritage-guide",
+   "date": "2026-12-05",
+   "claims_checked": 26,
+   "changed": [
+    "Siwalik 'over a million years' tools dropped as debated; Attirampakkam kept (Pappu et al. 2011)",
+    "Cunningham: ASI begun 1861, first Director General from 1871 (ASI history page)",
+    "Colonial period starts 'about 1500' so Old Goa (1510 to 1661) fits (UNESCO 234)"
+   ],
+   "held": []
+  },
+  {
+   "slug": "indian-history-timeline",
+   "date": "2026-12-05",
+   "claims_checked": 30,
+   "changed": [
+    "Ashoka's edicts: 'earliest securely dated deciphered inscriptions in India' (pre-Ashokan Tamil-Brahmi claims debated)",
+    "Gupta: 'some of the earliest surviving free-standing stone temples', not 'the first'"
+   ],
+   "held": []
+  },
+  {
+   "slug": "indian-manuscripts",
+   "date": "2026-12-05",
+   "claims_checked": 12,
+   "changed": [
+    "Jain libraries hold 'early dated paper manuscripts' (superlative softened; checker B could not confirm)"
+   ],
+   "held": []
   }
  ]
 }
