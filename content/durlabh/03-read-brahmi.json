@@ -126,7 +126,10 @@
     "what-is-epigraphy",
     "ancient-scripts-of-india"
   ],
-  "youtube": [],
+  "youtube": [
+    "hh8hSwyQVfw",
+    "F9W19euKbHw"
+  ],
   "video_public": false,
   "check_log": "render/lectures/03-read-brahmi/checks.md",
   "audio": {

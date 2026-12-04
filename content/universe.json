@@ -631,7 +631,7 @@
    "number": 3,
    "field": "linguistics",
    "title": "Talaash Lectures #1: Read Brahmi, a first lesson",
-   "status": "idea",
+   "status": "scheduled",
    "slot": "2026-12-06T12:00",
    "platforms": [
     "youtube",
@@ -642,7 +642,11 @@
    "page": "brahmi-script",
    "sources": "Talaash lecture studio, Fri 27 Nov run; made public by the Sunday universe review",
    "sells": "write-like-asoka-s-scribes-a-brahmi-workshop",
-   "notes": "English narration (Talaash audience is pan-India; Hindi fallback only if the English voice clone fails its checks) Renumbered #1 → #3 on 12 Nov 2026 when Talaash Lectures became the weekly Durlabh Sunday anchor (nothing had been built or published). Long read: content/durlabh/03-read-brahmi.json (page durlabh-03-read-brahmi), written by the Durlabh desk. Long read written and three-checked 17 Nov 2026: content/durlabh/03-read-brahmi.json (checks: render/lectures/03-read-brahmi/checks.md).",
+   "notes": "English narration (Talaash audience is pan-India; Hindi fallback only if the English voice clone fails its checks) Renumbered #1 → #3 on 12 Nov 2026 when Talaash Lectures became the weekly Durlabh Sunday anchor (nothing had been built or published). Long read: content/durlabh/03-read-brahmi.json (page durlabh-03-read-brahmi), written by the Durlabh desk. Long read written and three-checked 17 Nov 2026: content/durlabh/03-read-brahmi.json (checks: render/lectures/03-read-brahmi/checks.md). Lecture studio 4 Dec 2026: English narration (F5-TTS v1 Base clone of Pryank's voice from the kit's ref24s.wav; likeness 0.89 on both finished parts against that clip on the kit's wespeaker checker; the held-out 30 s reference was not available, so likeness is measured against the prompt clip itself). Every chunk transcribed back with Whisper small.en (English words match; only Brahmi letter names vary in transcription). Parts uploaded PRIVATE, embeddable, no publishAt, altered-content No (read back 4 Dec 17:01 IST): Part 1 hh8hSwyQVfw (4:29), Part 2 F9W19euKbHw (5:20). Podcast MP3 9:48. Script render/lectures/03-read-brahmi/script.md; script checks in checks.md (fixes carried into the long read: ra straight, 'widely accepted', spelling of devanampiya varies). Teaser item tl-durlabh-03-teaser; Shorts texts in shorts.md.",
+   "youtube": [
+    "hh8hSwyQVfw",
+    "F9W19euKbHw"
+   ],
    "durlabh": 3,
    "durlabh_page": "durlabh-03-read-brahmi"
   },
@@ -1173,6 +1177,24 @@
    "page": "durlabh-03-read-brahmi",
    "durlabh": 3,
    "notes": "Built 1 Dec 2026 by the Durlabh desk from the checked long read. Slides site/media/ig/20261209-durlabh-03-read-brahmi-1.jpg … -8.jpg (8, in order; Deep Story badge and logo on 1, logo on 8). Caption and LinkedIn text: render/lectures/03-read-brahmi/carousel.md (## Caption, ## LinkedIn text). No lecture line: no #03 video exists yet."
+  },
+  {
+   "id": "tl-durlabh-03-teaser",
+   "brand": "talaash",
+   "series": null,
+   "number": null,
+   "field": "linguistics",
+   "title": "Durlabh #03 teaser reel (Monday main post)",
+   "status": "ready",
+   "slot": "2026-12-07T19:30",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+   ],
+   "page": "durlabh-03-read-brahmi",
+   "durlabh": 3,
+   "notes": "Built 4 Dec 2026 by the lecture studio from Part 1 of the checked lecture. Media for Instagram, Facebook and LinkedIn: site/media/ig/durlabh-03-teaser-meta.mp4 (44 s, silent text-only Meta cut, no cloned voice: column N = Not needed). Caption and LinkedIn text: render/lectures/03-read-brahmi/teaser.md (## Caption, ## LinkedIn text). The voiced durlabh-03-teaser.mp4 is YouTube Short 1 only (shorts.md)."
   },
   {
    "id": "tl-durlabh-04-carousel",
