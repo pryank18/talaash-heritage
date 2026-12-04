@@ -1,0 +1,27 @@
+{
+ "_note": "Pending ledger changes, 4 Dec 2026 21:43 run. Apply AFTER the nine earlier ledger-patch.json files (sort by updated), same method; run tools/check_universe.py. Note: tl-durlabh-03-teaser (added on main 4 Dec, slot 2026-12-07T19:30) clashes with tl-ugc-net-exam-day-2026 (row 95, already Ready at that slot); not changed here, left for Pryank.",
+ "adds": [
+  {
+   "add_after": "tl-fact-020-hortus-malabaricus",
+   "item": {
+    "id": "tl-fact-021-rigveda-reference",
+    "brand": "talaash",
+    "series": "fact",
+    "number": 21,
+    "field": "sanskrit",
+    "title": "Fact 021: 10.129.1 is an address. Read any Rigveda reference in three steps",
+    "status": "scheduled",
+    "slot": "2026-12-10T19:30",
+    "platforms": ["instagram", "facebook", "linkedin"],
+    "page": "vedas-and-upanishads",
+    "topic_lock": ["rigveda-reference"],
+    "sources": "render/queue/20261210-fact-rigveda-reference/checks.md",
+    "notes": "Thursday teach-a-skill Fact (read a mandala.sukta.rc reference). Built and three-checked 4 Dec 2026 21:43 run; 5 slides, Fact badge, logo on 1 and 5; image Rigveda MS on paper, early 19th c., PD via Commons (File:Rigveda MS2097.jpg)."
+   }
+  }
+ ],
+ "set": {
+  "tl-jaisa-tha-03-linguistics": {"status": "live"}
+ },
+ "updated": "2026-12-04"
+}
