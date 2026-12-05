@@ -23,7 +23,7 @@ Throughout: small label "Reconstruction from published surveys and plans. Estima
 ## Caption
 Jaisa Tha #4 | Kandariya Mahadeva, Khajuraho
 
-The largest and loftiest standing temple at Khajuraho, Madhya Pradesh, rebuilt in 3D from Alexander Cunningham's survey. It is a Śiva temple of the Chandela kings, who ruled the region in the 10th and 11th centuries CE. Krishna Deva's guide for the Archaeological Survey of India suggests about 1025–50 CE for its building.
+The largest and loftiest standing temple at Khajuraho, Madhya Pradesh, rebuilt in 3D from Alexander Cunningham's survey. It is a Śiva temple of the Chandela kings. Krishna Deva's guide for the Archaeological Survey of India suggests about 1025–50 CE for its building.
 
 • Measured by Cunningham: 109 ft (33.2 m) long, 59½ ft (18.1 m) wide, 116½ ft (35.5 m) high above the ground and 88 ft (26.8 m) above its own floor. The ASI guide gives about 30.5 m in length and height and 20 m in width, without the platform
 • Plan: portico, hall, great hall with transepts, vestibule and sanctum. Three open porticoes light a passage round the sanctum, which turns the plan into what Cunningham called a large double cross
@@ -36,7 +36,7 @@ The 3D scenes are a reconstruction from published surveys and plans. Estimated p
 Turn the temple yourself, free: talaash-heritage.pages.dev/3d-kandariya-mahadeva
 Study Khajuraho's architecture with us: talaash-heritage.pages.dev/khajuraho-architecture-deep-dive
 
-Sources: A. Cunningham, Four Reports Made during the Years 1862-63-64-65, Archaeological Survey of India Reports vol. II, pp. 419–420 and plate XCVII; Krishna Deva, Khajuraho (Archaeological Survey of India, World Heritage Series); UNESCO World Heritage List no. 240, Khajuraho Group of Monuments.
+Sources: A. Cunningham, Four Reports 1862-65, ASI Reports vol. II, pp. 419–420 and plate XCVII; Krishna Deva, Khajuraho (ASI, World Heritage Series); UNESCO World Heritage List no. 240.
 
 Follow Talaash Heritage
 Instagram: @talaashheritage
@@ -50,7 +50,7 @@ Website: talaash-heritage.pages.dev
 ## LinkedIn text
 Jaisa Tha #4 | Kandariya Mahadeva, Khajuraho
 
-The largest and loftiest standing temple at Khajuraho, Madhya Pradesh, rebuilt in 3D from Alexander Cunningham's survey. It is a Śiva temple of the Chandela kings, who ruled the region in the 10th and 11th centuries CE. Krishna Deva's guide for the Archaeological Survey of India suggests about 1025–50 CE for its building.
+The largest and loftiest standing temple at Khajuraho, Madhya Pradesh, rebuilt in 3D from Alexander Cunningham's survey. It is a Śiva temple of the Chandela kings. Krishna Deva's guide for the Archaeological Survey of India suggests about 1025–50 CE for its building.
 
 • Measured by Cunningham: 109 ft (33.2 m) long, 59½ ft (18.1 m) wide, 116½ ft (35.5 m) high above the ground and 88 ft (26.8 m) above its own floor. The ASI guide gives about 30.5 m in length and height and 20 m in width, without the platform
 • Plan: portico, hall, great hall with transepts, vestibule and sanctum. Three open porticoes light a passage round the sanctum, which turns the plan into what Cunningham called a large double cross
@@ -62,7 +62,7 @@ The 3D scenes are a reconstruction from published surveys and plans. Estimated p
 
 The interactive 3D model of the temple is free on the Talaash Heritage website, under Learn, Explore in 3D.
 
-Sources: A. Cunningham, Four Reports Made during the Years 1862-63-64-65, Archaeological Survey of India Reports vol. II, pp. 419–420 and plate XCVII; Krishna Deva, Khajuraho (Archaeological Survey of India, World Heritage Series); UNESCO World Heritage List no. 240, Khajuraho Group of Monuments.
+Sources: A. Cunningham, Four Reports 1862-65, ASI Reports vol. II, pp. 419–420 and plate XCVII; Krishna Deva, Khajuraho (ASI, World Heritage Series); UNESCO World Heritage List no. 240.
 
 Follow Talaash Heritage
 Instagram: @talaashheritage
@@ -71,6 +71,9 @@ LinkedIn: linkedin.com/company/talaashheritage
 YouTube: @talaashheritage1967
 
 #Khajuraho #KandariyaMahadeva #TempleArchitecture #IndianHistory #TalaashHeritage
+
+## Caption length fix, 5 Dec 2026
+The caption was 2,299 characters, over Instagram's 2,200 limit. Cut by the 5 Dec 21:43 queue run, deletions and citation abbreviations only (no claim added or changed): the clause on when the Chandela kings ruled, and the long forms of the three source titles. Same cuts in the LinkedIn text.
 
 ## Sources
 - S1: A. Cunningham, Four Reports Made during the Years 1862-63-64-65, ASI Reports vol. II, report of 1864-65, pp. 419–420 (plan: plate XCVII). Full text read 5 Dec 2026: archive.org item india.history.resource.87434, file 87434_djvu.txt (OCR prints ½ as "4": "594 feet" = 59½, "1164" = 116½).
