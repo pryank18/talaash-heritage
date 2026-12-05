@@ -569,7 +569,7 @@
    "number": 3,
    "field": "linguistics",
    "title": "Jaisa Tha #3: The Sanskrit alphabet, a map of the mouth",
-   "status": "ready",
+   "status": "live",
    "slot": "2026-12-04T19:30",
    "platforms": [
     "instagram",
@@ -585,7 +585,7 @@
     "sanskrit-phonetics",
     "paniniya-siksha"
    ],
-   "notes": "built 2026-11-28; caption in render/jaisatha/03-varnamala.md (## Caption; ## LinkedIn text has no pages.dev); media site/media/ig/jaisatha-03-varnamala.mp4 (51.5 s, 1080x1920, 3.63 MB, sha256 b91c89c71e1f); tools/reel_qc.py --3d PASS (render/jaisatha/score/jaisatha-03-varnamala.qc.json: -14.6 LUFS, both logos on all 52 sampled frames); edgecheck 0 of 1,545 frames; frames read back per segment against the checked text; three checks passed 28 Nov (claims changed or dropped listed in the .md). Silent of voice, no synthetic voice, non-photorealistic plain shapes: column N can be Not needed. Fields: Thursday 3 Dec Fact 018 is Aihole (history/epigraphy), so no clash."
+   "notes": "5 Dec 2026: posted on Instagram 4 Dec 19:36 (queue row 93 Posted, post id 18113736344228817). built 2026-11-28; caption in render/jaisatha/03-varnamala.md (## Caption; ## LinkedIn text has no pages.dev); media site/media/ig/jaisatha-03-varnamala.mp4 (51.5 s, 1080x1920, 3.63 MB, sha256 b91c89c71e1f); tools/reel_qc.py --3d PASS (render/jaisatha/score/jaisatha-03-varnamala.qc.json: -14.6 LUFS, both logos on all 52 sampled frames); edgecheck 0 of 1,545 frames; frames read back per segment against the checked text; three checks passed 28 Nov (claims changed or dropped listed in the .md). Silent of voice, no synthetic voice, non-photorealistic plain shapes: column N can be Not needed. Fields: Thursday 3 Dec Fact 018 is Aihole (history/epigraphy), so no clash."
   },
   {
    "id": "aw-rahasya-02-konark",
@@ -673,7 +673,7 @@
    "number": 4,
    "field": "history",
    "title": "Jaisa Tha #4: Kandariya Mahadeva, Khajuraho",
-   "status": "idea",
+   "status": "ready",
    "slot": "2026-12-11T19:30",
    "platforms": [
     "instagram",
@@ -683,7 +683,7 @@
    ],
    "page": "khajuraho-architecture-deep-dive",
    "sources": "render/3d/kandariya-sources.md (canvas aa5f80ed-5676-496a-aaee-353ea79aee60)",
-   "notes": "Social launch of the live 3D page 3d-kandariya-mahadeva (no separate post before this episode: one topic, one reel, and the 30-day topic rule). Caption and end card name both the 3D page (3d-kandariya-mahadeva) and the programme page; LinkedIn text names the 3D model in words, no pages.dev. Both logos on every frame. Planned 15 Nov 2026. 28 Nov 2026 (3D studio): script and caption drafted in render/jaisatha/04-kandariya.md and portrait stills shot from the site model (render/jaisatha/kandariya_shoot.py), but NOT built: in this unattended run the checkers could not open Cunningham (ASI Reports vol. II), Krishna Deva (archive.org) or Fergusson fig. 342, so check 2 could confirm only \"largest standing temple at Khajuraho\" and the ASI attribution to Gaṇḍa. Fixes already found: say \"about 60 ft\" or cite Cunningham for 59½; keep \"standing\"; give Gaṇḍa (ASI, AD 1017–29) and Krishna Deva (c. 1025–50, Vidyādhara) as two views; tag the chamber sizes Estimated on screen; confirm \"three open porticoes\", \"marble\", the 872 count and the 116½/88 ft heights in Cunningham. Next 3D studio run (Sat 5 Dec) finishes the checks and builds; slot stays Fri 11 Dec.",
+   "notes": "built 2026-12-05; caption in render/jaisatha/04-kandariya.md (## Caption; ## LinkedIn text has no pages.dev); media site/media/ig/jaisatha-04-kandariya.mp4 (57.3 s, 1080x1920, 3.65 MB, sha256 5fa53f8063a5); tools/reel_qc.py --3d PASS (render/jaisatha/score/jaisatha-04-kandariya.qc.json: -14.4 LUFS, both logos on all 57 sampled frames); edgecheck 0 of 1,719 frames; frames read back per segment against the checked text; three checks passed 5 Dec with Cunningham vol. II and Krishna Deva read in full text (changes and drops listed in the .md). Social launch of the live 3D page 3d-kandariya-mahadeva; caption and end card name both pages. Silent of voice, no synthetic voice, non-photorealistic plain shapes. Earlier: Social launch of the live 3D page 3d-kandariya-mahadeva (no separate post before this episode: one topic, one reel, and the 30-day topic rule). Caption and end card name both the 3D page (3d-kandariya-mahadeva) and the programme page; LinkedIn text names the 3D model in words, no pages.dev. Both logos on every frame. Planned 15 Nov 2026. 28 Nov 2026 (3D studio): script and caption drafted in render/jaisatha/04-kandariya.md and portrait stills shot from the site model (render/jaisatha/kandariya_shoot.py), but NOT built: in this unattended run the checkers could not open Cunningham (ASI Reports vol. II), Krishna Deva (archive.org) or Fergusson fig. 342, so check 2 could confirm only \"largest standing temple at Khajuraho\" and the ASI attribution to Gaṇḍa. Fixes already found: say \"about 60 ft\" or cite Cunningham for 59½; keep \"standing\"; give Gaṇḍa (ASI, AD 1017–29) and Krishna Deva (c. 1025–50, Vidyādhara) as two views; tag the chamber sizes Estimated on screen; confirm \"three open porticoes\", \"marble\", the 872 count and the 116½/88 ft heights in Cunningham. Next 3D studio run (Sat 5 Dec) finishes the checks and builds; slot stays Fri 11 Dec.",
    "topic_lock": [
     "khajuraho"
    ]

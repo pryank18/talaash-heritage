@@ -96,6 +96,18 @@
       "instagram": null,
       "youtube": null,
       "pages": ["sanskrit-alphabet"]
+    },
+    {
+      "id": "jaisa-tha-04-kandariya",
+      "title": "Jaisa Tha: Kandariya Mahadeva, Khajuraho",
+      "blurb": "The largest standing temple at Khajuraho, rebuilt in 3D from Cunningham's survey: 109 by 59½ feet, a double-cross plan and 84 smaller replicas of the spire.",
+      "series": "jaisa-tha",
+      "account": "talaashheritage",
+      "collab": null,
+      "date": null,
+      "instagram": null,
+      "youtube": null,
+      "pages": ["khajuraho-architecture-deep-dive", "3d-kandariya-mahadeva"]
     }
   ]
 }
