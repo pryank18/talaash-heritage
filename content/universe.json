@@ -2480,6 +2480,22 @@
    "notes": "YouTube Short 5KNKTE6NRCA (public, embeddable, upload processed, no publishAt; read back through the YouTube API 28 Nov 2026 13:18 IST). Description = the Instagram caption with the programme link tagged utm_campaign=jaisa-tha-02. Uploaded by the 3D studio through a temporary Make scenario (deleted); poster 6534359 reactivated and confirmed active."
   },
   {
+   "id": "tl-jaisa-tha-03-varnamala-short",
+   "brand": "talaash",
+   "series": null,
+   "number": null,
+   "field": "linguistics",
+   "title": "Jaisa Tha #3 YouTube Short: the Sanskrit alphabet, a map of the mouth",
+   "status": "live",
+   "slot": "2026-12-05T13:38",
+   "platforms": [
+    "youtube"
+   ],
+   "page": "sanskrit-alphabet",
+   "sources": "site/media/ig/jaisatha-03-varnamala.mp4; caption from render/jaisatha/03-varnamala.md (## Caption), as posted in queue row 93",
+   "notes": "YouTube Short Kx_LwjxZgvk (public, embeddable, upload processed, no publishAt; read back through the YouTube API 5 Dec 2026 13:39 IST). Description = the Instagram caption with the programme link tagged utm_campaign=jaisa-tha-03. Uploaded by the 3D studio through a temporary Make scenario; the temporary scenarios, data store and data structure were deleted; poster 6534359 was off only 13:37-13:40 IST (outside every window), reactivated and confirmed active; 6451677 untouched."
+  },
+  {
    "id": "tl-deep-ansi-2026",
    "brand": "talaash",
    "series": null,
