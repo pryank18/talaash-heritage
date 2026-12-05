@@ -694,16 +694,23 @@
    "series": "jaisa-tha",
    "number": 5,
    "field": "anthropology",
-   "title": "Jaisa Tha #5 (Anthropology: a living practice or object in use, from published ethnography)",
-   "status": "idea",
+   "title": "Jaisa Tha #5: The Toda house of the Nilgiris, as recorded",
+   "status": "building",
    "slot": "2026-12-18T19:30",
    "platforms": [
     "instagram",
     "facebook",
+    "linkedin",
     "youtube-short"
    ],
-   "page": null,
-   "sources": "Talaash 3D studio"
+   "page": "anthropology-and-tribal-india",
+   "sells": "anthropology-and-tribal-india",
+   "topic_lock": [
+    "toda",
+    "toda-house"
+   ],
+   "sources": "render/3d/toda-dwelling-sources.md (three checks done 12 Nov 2026; use only the Kept list)",
+   "notes": "Topic chosen 2026-12-05 by the 3D studio: the barrel-roofed Toda dwelling (ars), dwelling only, no dairies, no people, period stated (Shortt c. 1868 figures, Rivers fieldwork 1901-02; the Todas live in the Nilgiris today). Social launch of the 3D page 3d-toda-dwelling (web-3d-toda-dwelling, slot 14 Dec), so the page is built first and the reel shoots from it, as with Kandariya. No Toda or Nilgiri post on either account in the last 30 days (queue sheet read 5 Dec). Not built on 5 Dec: this run built #4 and the #3 Short; the next 3D studio run (Sat 12 Dec) builds the page and this reel, re-opening Rivers (Gutenberg 71828) and Breeks for the reel text."
   },
   {
    "id": "tl-jaisa-tha-06-bhaja",
@@ -749,6 +756,25 @@
    ],
    "sources": "To be built from primary and standard scholarly sources only (ASI Red Fort conservation and nomination documents; Shahjahan-period chronicles in standard translation; canal histories). Three checks per docs/3D-SOP.md.",
    "notes": "Angle and every claim come from our own sources only, found fresh in the three checks; nothing from any other creator's video (docs/SOCIAL.md, rule of 17 Nov). Ties to the 'Water and pavilions' stop already on the red-fort-complex walk page. Non-photorealistic plain-shape 3D from evidence, evidence tags, both logos. How water entered and moved through the palace is stated only as far as a scholarly source documents it; anything else is left out. Slot keeps the 30-day gap from aw-reel-delhi-whs (18 Nov). Field heritage follows #6 archaeology."
+  },
+  {
+   "id": "tl-jaisa-tha-08-arts",
+   "brand": "talaash",
+   "series": "jaisa-tha",
+   "number": 8,
+   "field": "arts",
+   "title": "Jaisa Tha #8 (Arts: a painted surface with its documented colours; first choice the Bhimbetka shelter of web-3d-bhimbetka-shelter)",
+   "status": "idea",
+   "slot": "2027-01-08T19:30",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin",
+    "youtube-short"
+   ],
+   "page": null,
+   "sources": "Talaash 3D studio",
+   "notes": "Added 2026-12-05 to keep four future Jaisa Tha slots. Rotation after #7 (heritage): arts. Bhimbetka only if its 3D page is live and the colours pass the three checks; otherwise another arts subject with a published pigment or conservation study."
   },
   {
    "id": "web-3d-kandariya",
