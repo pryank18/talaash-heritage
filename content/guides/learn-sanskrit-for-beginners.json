@@ -28,15 +28,15 @@
     {
       "h2": "Stage 1: script and sounds (2 to 4 weeks)",
       "paras": [
-        "Learn Devanagari properly before anything else. It has about 13 core vowel signs and 33 basic consonants, arranged in a logical order by where the sound is made in the mouth. Learn the vowel marks (mātrā) that attach to consonants and the most common conjunct consonants. Our [Sanskrit alphabet](sanskrit-alphabet.html) guide sets out the full tables with Devanagari and IAST romanisation.",
-        "Learn IAST at the same time. Dictionaries, grammars and academic books use it, and it removes guesswork about long vowels and retroflex sounds. Say every letter aloud. Sanskrit spelling is phonetic, so if you pronounce correctly you will spell correctly.",
+        "Learn Devanagari properly before anything else. It has 13 or 14 vowels, depending on how they are counted, and 33 basic consonants, arranged in a logical order by where the sound is made in the mouth. Learn the vowel marks (mātrā) that attach to consonants and the most common conjunct consonants. Our [Sanskrit alphabet](sanskrit-alphabet.html) guide sets out the full tables with Devanagari and IAST romanisation.",
+        "Learn IAST at the same time. Most modern grammars and academic books use it, and it removes guesswork about long vowels and retroflex sounds. Say every letter aloud. Sanskrit spelling is phonetic, so if you pronounce correctly you will spell correctly.",
         "If you want to know where Devanagari itself came from, the [Brahmi workshop](write-like-asoka-s-scribes-a-brahmi-workshop.html) shows the ancestor script that sits behind it and most other Indian scripts."
       ]
     },
     {
       "h2": "Stage 2: core grammar (4 to 9 months)",
       "paras": [
-        "This is the long stage. Learn the noun system first: eight cases, three numbers (singular, dual, plural) and three genders. Begin with nouns ending in -a, which are the most common, then -ā, -i and -u stems. Learn the present tense of common verbs, then the imperative, optative and imperfect, the past participle and the absolutive (the '-tvā' form, as in gatvā, 'having gone').",
+        "This is the long stage. Learn the noun system first: eight cases (seven plus the vocative), three numbers (singular, dual, plural) and three genders. Begin with nouns ending in -a, which are the most common, then -ā, -i and -u stems. Learn the present tense of common verbs, then the imperative, optative and imperfect, the past participle and the absolutive (the '-tvā' form, as in gatvā, 'having gone').",
         "Sandhi, the sound changes where words meet, is what makes printed Sanskrit look hard. Learn the main vowel sandhi rules early, because you will meet them in every sentence. The [Sanskrit grammar basics](sanskrit-grammar-basics.html) page explains each of these ideas with examples.",
         "A good printed textbook gives this stage its structure. Well-used English options include the beginner courses by Michael Coulson (Teach Yourself Sanskrit), Robert Goldman and Sally Sutherland Goldman (Devavāṇīpraveśikā), and Thomas Egenes. Pick one and finish it rather than sampling all of them."
       ]
@@ -44,13 +44,13 @@
     {
       "h2": "Free ways to learn Sanskrit online",
       "paras": [
-        "If you are searching for how to learn Sanskrit online free for beginners, there are a few long-established routes. Samskrita Bharati runs spoken-Sanskrit camps and correspondence courses across India and abroad, built around speaking simple Sanskrit from day one. The Central Sanskrit University and other public institutions offer distance and certificate courses, some at very low cost. Check the current terms on each organisation's own website, since formats change.",
+        "If you are searching for how to learn Sanskrit online free for beginners, there are a few long-established routes. Samskrita Bharati runs spoken-Sanskrit camps, taught through conversation with no prior knowledge needed, and correspondence courses, across India and abroad. The Central Sanskrit University and other public institutions offer distance and certificate courses, some at very low cost. Check the current terms on each organisation's own website, since formats change.",
         "Free digital tools help at every stage: online editions of the Monier-Williams Sanskrit-English dictionary, morphological analysers that break a word into stem and ending, and digital text libraries. Use them to check your work, not to replace learning the forms yourself."
       ],
       "list": [
         "Spoken-Sanskrit camps and courses (Samskrita Bharati): best for confidence and listening.",
         "A complete printed textbook: best for grammar you can rely on.",
-        "An online Monier-Williams dictionary: the standard reference for meanings.",
+        "An online Monier-Williams dictionary: a widely used reference for meanings.",
         "A study partner or class: the single best guard against giving up in month three."
       ]
     },

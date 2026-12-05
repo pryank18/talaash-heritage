@@ -1435,6 +1435,78 @@
     "Jain libraries hold 'early dated paper manuscripts' (superlative softened; checker B could not confirm)"
    ],
    "held": []
+  },
+  {
+   "slug": "indian-temple-architecture",
+   "date": "2026-12-06",
+   "claims_checked": 33,
+   "changed": [
+    "Gupta temples: 'earliest surviving', 5th and early 6th centuries CE (Deogarh is early 6th c., UNESCO tentative list 6805); FAQ matched",
+    "Barabar: 'mostly under Ashoka'; polished walls; Lomas Rishi doorway copies a timber hut front (granite claim dropped)",
+    "Kanheri placed near Mumbai, not in the Western Ghats",
+    "Kailasa: 'monolithic' rather than 'free-standing'",
+    "Pallavas at Mahabalipuram explored southern forms only",
+    "Shore Temple and Kailasanatha dated around 700 and early 8th century",
+    "Gopurams 'grew larger and came to dominate the complex' (not 'taller than the central tower')",
+    "Somanathapura given as Hoysala, not Later Chalukya",
+    "Khajuraho 'mostly built' 950 to 1050",
+    "Ranakpur as a later continuation of the Maru-Gurjara style"
+   ],
+   "held": []
+  },
+  {
+   "slug": "indo-islamic-architecture",
+   "date": "2026-12-06",
+   "claims_checked": 23,
+   "changed": [
+    "Summary: 'took shape in north India' (earlier mosques at Banbhore, Bhadreshwar)",
+    "True arch 'largely' replaced corbelling",
+    "Qutb Minar: 'repaired' under Firoz Shah ('heightened' not confirmed by both checkers)",
+    "Tughlaq: Ghiyasuddin's tomb is faced with sandstone and marble, not rubble",
+    "Double dome tied to Sikandar Lodi's tomb, not credited as a Sayyid/Lodi innovation",
+    "Bengal curved cornices from the 15th century, Eklakhi tomb (Pandua), not Adina mosque"
+   ],
+   "held": []
+  },
+  {
+   "slug": "indus-valley-civilization",
+   "date": "2026-12-06",
+   "claims_checked": 30,
+   "changed": [
+    "Harappa: 'first site systematically excavated, in 1921' (Cunningham's earlier trenches); table matched",
+    "Script: 'roughly 400 to more than 500 signs by different counts' (Parpola about 450, Britannica 500+)",
+    "Rakhigarhi and Dholavira: 'two of the largest' sites in India",
+    "Rakhigarhi 'largest' only 'by its excavators' estimate' (size disputed)",
+    "Dholavira: UNESCO wording, 'one of the very few well-preserved' cities, extensive use of stone"
+   ],
+   "held": []
+  },
+  {
+   "slug": "learn-sanskrit-for-beginners",
+   "date": "2026-12-06",
+   "claims_checked": 12,
+   "changed": [
+    "Vowels: '13 or 14 depending on how they are counted'",
+    "IAST used by 'most modern grammars' (Monier-Williams uses its own romanisation)",
+    "Cases: 'eight (seven plus the vocative)'",
+    "Samskrita Bharati: camps taught through conversation; 'from day one' wording dropped",
+    "Monier-Williams: 'a widely used reference'"
+   ],
+   "held": []
+  },
+  {
+   "slug": "mahajanapadas",
+   "date": "2026-12-06",
+   "claims_checked": 21,
+   "changed": [
+    "Second urbanisation 'more than a thousand years' after the Harappans",
+    "Ashmaka capital Potana 'placed at Bodhan or Paithan'; Kamboja Rajapura 'location uncertain'",
+    "Ajatashatru 'fought Kosala' (SN 3.14 to 3.15: Pasenadi captured him) and conquered the Vajjis",
+    "Mahishmati 'on the Narmada'; Avanti in present-day Madhya Pradesh"
+   ],
+   "held": [
+    "FAQ: Indraprastha 'near Purana Qila' with Painted Grey Ware evidence removed; the identification is contested and the PGW finds were stray sherds (Penn Museum Expedition, B. M. Pande). Now: 'where exactly it stood is debated'"
+   ]
   }
  ]
 }

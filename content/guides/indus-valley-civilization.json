@@ -11,11 +11,11 @@
     {
       "h2": "Indus Valley Civilization: the basic facts",
       "paras": [
-        "The civilisation is named after the Indus river, but its sites spread far beyond it: from Baluchistan to western Uttar Pradesh, and from Jammu down to Gujarat. More than a thousand settlements are known, most of them villages and small towns, with a handful of large cities. Archaeologists often prefer the name Harappan Civilization, after Harappa, the first site to be excavated in the 1920s.",
+        "The civilisation is named after the Indus river, but its sites spread far beyond it: from Baluchistan to western Uttar Pradesh, and from Jammu down to Gujarat. More than a thousand settlements are known, most of them villages and small towns, with a handful of large cities. Archaeologists often prefer the name Harappan Civilization, after Harappa, the first site to be systematically excavated, in 1921.",
         "Archaeologists divide it into three broad phases: Early Harappan (about 3300 to 2600 BCE), Mature Harappan (about 2600 to 1900 BCE) and Late Harappan (about 1900 to 1300 BCE). The famous features, such as standardised bricks and seals, belong to the mature phase. The roots go further back to farming villages like Mehrgarh in Baluchistan, occupied from about 7000 BCE."
       ],
       "list": [
-        "Script: about 400 to 450 signs, written mostly right to left, still undeciphered.",
+        "Script: roughly 400 to more than 500 signs by different counts, written mostly right to left, still undeciphered.",
         "Materials: copper and bronze, but no iron.",
         "Bricks: fired and mud bricks in a ratio of roughly 1:2:4.",
         "Weights: cubes of chert in a binary then decimal series.",
@@ -32,14 +32,14 @@
     {
       "h2": "Major sites: Harappa, Mohenjo-daro, Dholavira, Rakhigarhi and Lothal",
       "paras": [
-        "Harappa and Mohenjo-daro are now in Pakistan, but India has many major sites, including the two largest Harappan settlements on Indian soil.",
+        "Harappa and Mohenjo-daro are now in Pakistan, but India has many major sites, including two of the largest Harappan settlements on Indian soil.",
         "Rakhigarhi in Hisar district, Haryana, is one of the largest Harappan sites known, spread across several mounds beside a living village. It has early and mature phases and a cemetery. Our visit to [Rakhigarhi, a Harappan city and a living village](rakhigarhi.html) is the closest way to see a Harappan site from Delhi.",
         "Dholavira, on Khadir island in the Rann of Kachchh, Gujarat, became a UNESCO World Heritage Site in 2021. It is built of stone, divided into a castle, a bailey, a middle town and a lower town, and is best known for its large rock-cut reservoirs that stored seasonal rain. Our field visit to [Dholavira and Harappan urbanism in Kachchh](dholavira-harappan-urbanism-in-kachchh.html) looks closely at that water system."
       ],
       "table": {
         "head": ["Site", "Where", "Known for"],
         "rows": [
-          ["Harappa", "Punjab, Pakistan", "First site excavated (1921); granary-like structures and cemetery"],
+          ["Harappa", "Punjab, Pakistan", "First site systematically excavated (1921); granary-like structures and cemetery"],
           ["Mohenjo-daro", "Sindh, Pakistan", "Great Bath; planned grid of streets and drains; UNESCO site"],
           ["Dholavira", "Kachchh, Gujarat", "Stone city; reservoirs; large signboard inscription; UNESCO 2021"],
           ["Rakhigarhi", "Hisar, Haryana", "One of the largest Harappan sites; cemetery with burials studied for ancient DNA"],
@@ -71,7 +71,7 @@
   ],
   "faq": [
     {"q": "Who discovered the Indus Valley Civilization?", "a": "Daya Ram Sahni excavated Harappa in 1921 and R. D. Banerji began work at Mohenjo-daro in 1922. John Marshall, then Director General of the Archaeological Survey of India, announced the discovery of a new civilisation in 1924. Earlier visitors had noticed the Harappa mounds without recognising their age."},
-    {"q": "What is the largest Indus Valley site in India?", "a": "Rakhigarhi in Hisar district, Haryana, is the largest Harappan site in India and one of the largest anywhere. Its size estimate has grown as more mounds have been mapped. Dholavira in Gujarat is also large and is the best preserved stone-built Harappan city in India."},
+    {"q": "What is the largest Indus Valley site in India?", "a": "Rakhigarhi in Hisar district, Haryana, is one of the largest Harappan sites anywhere, and by its excavators' estimate the largest. Its size estimate has grown as more mounds have been mapped. Dholavira in Gujarat is also large and is one of the very few well-preserved Harappan cities, notable for its extensive use of stone."},
     {"q": "Why can't we read the Indus script?", "a": "Most inscriptions are very short, around five signs on average, and there is no bilingual inscription pairing the script with a known language, as the Rosetta Stone did for Egyptian. Many decipherment claims have been made, but none has been accepted by most specialists."},
     {"q": "Did the Harappans use iron?", "a": "No. The Harappans used copper, bronze, gold, silver and many kinds of stone, but not iron. Iron comes into wide use in north India later, in the late 2nd and early 1st millennium BCE."},
     {"q": "Is the Indus Valley Civilization the same as the Saraswati civilisation?", "a": "Some writers use Indus-Saraswati or Sindhu-Sarasvati to stress the many sites along the Ghaggar-Hakra river system, which some identify with the Vedic Sarasvati. Indus Valley and Harappan remain the standard terms in most textbooks and research, and the river identification is still debated."}
