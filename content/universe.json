@@ -891,7 +891,7 @@
    "number": 4,
    "field": "archaeology",
    "title": "Deep Dive #4: Nagardhan, the Vakataka capital and Queen Prabhavatigupta's seal (Pryank's first trench)",
-   "status": "idea",
+   "status": "ready",
    "slot": "2026-12-17T18:00",
    "collab": null,
    "platforms": [
@@ -977,6 +977,30 @@
    "sources": "archaeologywala project: claude/deep-dive.md; build packages on Drive › archaeologywala › Deep Dive",
    "topic_lock": [
     "chandraketugarh"
+   ],
+   "notes": "IG launch reel Thu 19:00 and notes carousel the following Tue 19:00 through Instagram's own scheduler; the article stays at 18:00. The launch reel goes as a Short on @archaeologywala's own YouTube channel only; the Talaash channel gets only the full-length Deep Dive video (18 Nov 2026)."
+  },
+  {
+   "id": "aw-deep-dive-08-sitabengra",
+   "brand": "archaeologywala",
+   "series": "deep-dive",
+   "number": 8,
+   "field": "archaeology",
+   "title": "Deep Dive #8: Sitabengra cave and the claim of India's oldest theatre",
+   "status": "idea",
+   "slot": "2027-01-14T18:00",
+   "collab": null,
+   "platforms": [
+    "website",
+    "youtube",
+    "instagram",
+    "linkedin-talaash",
+    "facebook-talaash"
+   ],
+   "page": null,
+   "sources": "archaeologywala project: claude/deep-dive.md; build packages on Drive › archaeologywala › Deep Dive",
+   "topic_lock": [
+    "sitabengra"
    ],
    "notes": "IG launch reel Thu 19:00 and notes carousel the following Tue 19:00 through Instagram's own scheduler; the article stays at 18:00. The launch reel goes as a Short on @archaeologywala's own YouTube channel only; the Talaash channel gets only the full-length Deep Dive video (18 Nov 2026)."
   },
