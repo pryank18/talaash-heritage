@@ -1,0 +1,42 @@
+{
+ "_note": "Pending ledger changes, 6 Dec 2026 21:43 run. Apply AFTER the eleven earlier ledger-patch.json files (sort by updated), same method; run tools/check_universe.py (with all twelve applied it prints next fact 023, 141 items, OK). The teaser slot loses its time so it no longer clashes with the UGC-NET careers post on 7 Dec 19:30.",
+ "adds": [
+  {
+   "add_after": "tl-fact-021-rigveda-reference",
+   "item": {
+    "id": "tl-fact-022-word-bungalow",
+    "brand": "talaash",
+    "series": "fact",
+    "number": 22,
+    "field": "linguistics",
+    "title": "Fact 022: \"Bungalow\" literally means a house in the Bengal style",
+    "status": "scheduled",
+    "slot": "2026-12-12T19:30",
+    "platforms": [
+     "instagram",
+     "facebook",
+     "linkedin"
+    ],
+    "page": "india-s-linguistic-heritage",
+    "topic_lock": [
+     "bungalow"
+    ],
+    "sources": "render/queue/20261212-fact-word-bungalow/checks.md",
+    "notes": "Saturday Word story Fact. Built and three-checked 6 Dec 2026 21:43 run; 5 text slides, Fact badge, logo on 1 and 5, no image. Caption in render/queue/20261212-fact-word-bungalow/caption.md. Queued as sheet row for Sat 12 Dec 19:30."
+   }
+  }
+ ],
+ "set": {
+  "tl-week-2026-12-06": {
+   "status": "live"
+  },
+  "tl-durlabh-03-carousel": {
+   "status": "scheduled"
+  },
+  "tl-durlabh-03-teaser": {
+   "status": "hold",
+   "slot": "2026-12-07"
+  }
+ },
+ "updated": "2026-12-06"
+}
