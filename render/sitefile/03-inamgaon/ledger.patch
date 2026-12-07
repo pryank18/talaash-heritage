@@ -1,0 +1,29 @@
+diff --git a/content/universe.json b/content/universe.json
+index bdd098e..cff07de 100644
+--- a/content/universe.json
++++ b/content/universe.json
+@@ -2435,7 +2435,7 @@
+    "number": 3,
+    "field": "archaeology",
+    "title": "Site File #3: Inamgaon, a farming village on the Ghod",
+-   "status": "idea",
++   "status": "building",
+    "slot": "2026-12-20T13:00",
+    "collab": "archaeologywala",
+    "platforms": [
+@@ -2444,12 +2444,12 @@
+     "youtube",
+     "linkedin"
+    ],
+-   "page": null,
++   "page": "heritage-sites-in-maharashtra",
+    "topic_lock": [
+     "inamgaon"
+    ],
+-   "sources": "Dhavalikar, Sankalia and Ansari (eds), Excavations at Inamgaon I (Pune: Deccan College, 1988); the desk must read the cited pages before use",
+-   "notes": "Excavation, Pune audience. Demand about 5,100 views in 12 months plus UPSC question demand; about 5 relevant reels. If the report pages cannot be read by D-12, swap with #4 and report it."
++   "sources": "Sankalia, Ansari and Dhavalikar, Inamgaon: A Chalcolithic Settlement in Western India, Asian Perspectives 14 (1971), pp. 139-146 (first season, 1968-69). The 1988 final report (Excavations at Inamgaon I) was not readable on 7 Dec 2026. Pages per claim in render/sitefile/03-inamgaon/brief.md",
++   "notes": "desk done 2026-12-07; 19 claims kept (17 on screen), 7 dropped or reworded (render/sitefile/03-inamgaon/checks.md); first season only. Excavation, Pune audience. Demand about 5,100 views in 12 months plus UPSC question demand; about 5 relevant reels. If the report pages cannot be read by D-12, swap with #4 and report it."
+   },
+   {
+    "id": "tl-site-file-04-kanheri-water",
