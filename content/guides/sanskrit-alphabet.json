@@ -22,14 +22,14 @@
       "h2": "How the Sanskrit alphabet is organised",
       "paras": [
         "The Sanskrit alphabet is not arranged at random like the Latin ABC. Ancient Indian phoneticians, whose work survives in texts called the Prātiśākhyas and Śikṣā, ordered sounds by how they are made: vowels first, then consonants grouped by the place of articulation, moving from the back of the mouth (velar) to the lips (labial). Within each group the order is fixed: unvoiced, unvoiced aspirated, voiced, voiced aspirated, nasal.",
-        "Sanskrit is a language and Devanagari is only one of the scripts used for it. The same sound order underlies Brahmi and nearly all its descendants, from Sharada to Tamil and Thai, which is why the alphabets of so many Asian scripts follow the same sequence. You can see the ancestor letters in the [Brahmi script](brahmi-script.html) guide.",
-        "IAST, the International Alphabet of Sanskrit Transliteration, writes each sound with one Latin letter plus diacritics: a macron for long vowels (ā), a dot below for retroflex sounds (ṭ) and an acute or dot for some sibilants and nasals (ś, ṣ, ṅ, ñ)."
+        "Sanskrit is a language and Devanagari is only one of the scripts used for it. The same order by place in the mouth underlies Brahmi and nearly all its descendants, from Sharada to Tamil and Thai, which is why the alphabets of so many Asian scripts follow the same sequence. You can see the ancestor letters in the [Brahmi script](brahmi-script.html) guide.",
+        "IAST, the International Alphabet of Sanskrit Transliteration, writes Sanskrit in Latin letters with diacritics: a macron for long vowels (ā), a dot below for retroflex sounds (ṭ, ṇ, ṣ), an acute for ś, a dot above for ṅ and a tilde for ñ. Aspirates are written with an added h (kh, bh)."
       ]
     },
     {
       "h2": "Sanskrit vowels (svara)",
       "paras": [
-        "The vowels come in short and long pairs. The diphthongs e, ai, o and au count as long. The vowel ḹ is listed in grammar but occurs in hardly any real words. Anusvāra (a nasal) and visarga (a breathy h) are not true vowels but are traditionally recited with them."
+        "The vowels come in short and long pairs. The diphthongs e, ai, o and au count as long. The vowel ḹ is listed in grammar but occurs in no genuine word. Anusvāra (a nasal) and visarga (a breathy h) are not true vowels but are traditionally recited with them."
       ],
       "table": {
         "head": [
