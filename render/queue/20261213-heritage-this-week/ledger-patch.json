@@ -1,0 +1,29 @@
+{
+ "_note": "Pending ledger changes for content/universe.json, 7 Dec 2026 21:43 run (thirteenth pending patch). Apply after the earlier ledger-patch.json files in order of updated. Applied locally with all patches: checker OK.",
+ "adds": [
+  {
+   "add_after": "tl-week-2026-12-06",
+   "item": {
+    "id": "tl-week-2026-12-13",
+    "brand": "talaash",
+    "series": null,
+    "number": null,
+    "field": "heritage",
+    "title": "Heritage this week (13 Dec): a free OCR for printed Sanskrit, trained on about 37,000 pages",
+    "status": "scheduled",
+    "slot": "2026-12-13T19:30",
+    "platforms": ["instagram", "facebook", "linkedin"],
+    "page": "news",
+    "sources": "queue sheet row 103; render/queue/20261213-heritage-this-week",
+    "notes": "Stories used: dharmamitra-releases-free-ocr-model-for-printed-sanskrit, asi-team-begins-documenting-tirumala-temple-inscriptions-for-bharatshri, national-institute-of-ayurveda-receives-digital-copies-of-79-kerala-manuscripts, 39-naga-ancestral-remains-returned-from-oxford-buried-in-kohima, india-joins-unesco-multinational-listing-of-henna-traditions; one line each: stolen-dhurandhar-watercolour-returned-to-sangli-museum-as-police-open-theft-case, jageshwar-protests-stop-asi-review-of-museum-sculptures-for-delhi. Left out: asi-reattaches-head-of-11th-century-vishnu-image-at-khajuraho-javari-temple (Khajuraho reserved for Jaisa Tha #4), ubc-sanskrit-symposium-on-kshemendra-online-10-to-13-december (independent check could not confirm). Three checks 7 Dec 2026; see checks.md."
+   }
+  }
+ ],
+ "set": {
+  "tl-ugc-net-exam-day-2026": {
+   "status": "live",
+   "notes": "Posted 7 Dec 2026 19:36 (row 95) with Instagram and Facebook ids; LinkedIn skipped by the multi-slide rule (6 Dec); cover-only LinkedIn backfill is row 102, 8 Dec 12:00."
+  }
+ },
+ "updated": "2026-12-07"
+}

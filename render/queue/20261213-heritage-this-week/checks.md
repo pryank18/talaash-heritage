@@ -1,0 +1,9 @@
+# Heritage this week, 13 Dec 2026: checks (7 Dec 2026, 21:43 run)
+
+Stories: dharmamitra OCR; ASI Tirumala inscriptions; NIA 79 Kerala manuscripts; Naga remains buried in Kohima; henna UNESCO extension; one line each: Dhurandhar watercolour (Sangli), Jageshwar protests. Left out: Khajuraho Vishnu head (Khajuraho reserved for Jaisa Tha #4 on 11 Dec), UBC Kshemendra symposium (check 3 could not confirm).
+
+1. Own check: read INDOLOGY 062679, Hugging Face model card, Deccan Chronicle 1 Dec, New Indian Express 2 Dec, PIB 2345963, PTI/ThePrint 30 Nov (Naga) and 5 Dec (Dhurandhar), Hindustan Times 6 Dec, The Hindu 3 Dec, Gulf News 3 Dec, CNBC-TV18/PTI 28 Nov (Jageshwar), UBC symposium page. Parameter count left out (email 0.8B, card 0.7B).
+2. Source subagent (all 12 sources opened): nothing wrong. Applied: cover "about 37,000"; caption "possible display in Delhi"; Dhurandhar "back since April"; "the BharatSHRI portal" (not "the ASI's"); "nothing is being moved for now"; slide 7 heading "Also in the news" (Jageshwar is 28 Nov).
+3. Independent subagent (no sources): nothing disproved. Could not confirm UBC symposium (cut), nor that the dharmamitra.org browser tool runs this model (cut; Dharmamitra's own guide says its OCR tool is Gemini-powered). Found "nearly 750" in earlier Deccan Chronicle reports, not NIE (NIE does say around 750, check 2), so slide now says "Reports put the total at 658 to around 750". Sastry survey 1920-25 (DC) vs 1922-27 (The Hindu): now "in the 1920s". "December 2024" now "2024"; "17th element" stated plainly (UNESCO, PIB, The Hindu agree).
+Layout trims after local pre-render: slide 4 lost "research only" sentence, slide 5 lost the July Council approval sentence (both confirmed, removed for space).
+Text slides only, no image licence needed. Badge This Week on the cover. Logo on cover (.lg) and slide 7 (.lgt, top centre).
