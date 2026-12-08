@@ -1,0 +1,24 @@
+{
+ "_note": "Pending ledger changes for content/universe.json, 8 Dec 2026 run (fourteenth pending patch). Apply after the earlier ledger-patch.json files in order of updated. Applied locally with all patches: checker OK.",
+ "adds": [
+  {
+   "add_after": "tl-week-2026-12-13",
+   "item": {
+    "id": "tl-careers-iih-2026-12-14",
+    "brand": "talaash",
+    "series": null,
+    "number": null,
+    "field": "heritage",
+    "title": "37 museum and conservation posts (IIH: National Museum and NRLC), closing 26-28 December (careers)",
+    "status": "scheduled",
+    "slot": "2026-12-14T19:30",
+    "platforms": ["instagram", "facebook", "linkedin"],
+    "page": "heritage-conservation-in-india",
+    "sources": "IIH Advt No. F.17(3)/2026-IIH, 8 Dec 2026 https://nmi.gov.in/downloads/Vacancy_Notice_Project_Interns_NM.pdf; IIH vacancies page https://nmi.gov.in/opportunitiescareer.htm (08-12-2026 and 30-11-2026 entries); render/queue/20261214-careers-iih-museum-posts/checks.md",
+    "notes": "Monday careers main (Careers badge), 7 text slides. Deadline conflict stated on slide 7 and caption (PDF 28 Dec; listing 26 Dec for the 12 National Museum posts). Built and three-checked 8 Dec 2026 by the 21:43 queue run."
+   }
+  }
+ ],
+ "set": {},
+ "updated": "2026-12-08"
+}
