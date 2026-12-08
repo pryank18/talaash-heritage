@@ -1,9 +1,11 @@
 {
   "slug": "asi-team-begins-documenting-tirumala-temple-inscriptions-for-bharatshri",
-  "title": "ASI epigraphists begin copying the inscriptions on the Tirumala temple walls for the BharatSHRI portal",
-  "dek": "A team of about 25 from the Archaeological Survey of India's Epigraphy Branch started work at the Sri Venkateswara temple on 1 December and is due to finish on 11 December. The copies are to be digitised and put online free of charge.",
+  "title": "TTD suspends the ASI's copying of the Tirumala temple inscriptions a week after work began",
+  "dek": "The Tirumala Tirupati Devasthanams has told the Archaeological Survey of India to stop work over an alleged breach of an agreement on sharing project details with the media, The Hindu and ETV Bharat reported on 7 December. The team of about 25 had begun on 1 December and was due to finish on 11 December.",
   "body": [
-    "A team of about 25 people from the Archaeological Survey of India (ASI) began documenting the inscriptions on the walls of the Sri Venkateswara temple at Tirumala, in Andhra Pradesh, on Tuesday 1 December, the Deccan Chronicle reported; The New Indian Express said the team came from the ASI's Epigraphy Branch. Work began on the third prakaram's (enclosure's) southern wall and is to continue until 11 December, according to the Deccan Chronicle. The New Indian Express said the Tirumala Tirupati Devasthanams (TTD), which runs the temple, had arranged for the work to be done over 11 days.",
+    "Update, 8 December: the Tirumala Tirupati Devasthanams (TTD), which runs the Sri Venkateswara temple, has temporarily suspended the Archaeological Survey of India's (ASI) work of copying the temple's inscriptions, The Hindu and ETV Bharat reported on 7 December. According to both, a notice from the office of the TTD's Additional Executive Officer went to the ASI's Director (Epigraphy), K. Munirathnam Reddy (The Hindu spells it Muniratnam; he is the K. Munirathnam quoted below). The Hindu describes the reason as an alleged breach of the agreed protocol on sharing project details with the media. According to ETV Bharat, the agreement required details of the inscriptions recorded to reach TTD officials first for review, after which the two bodies would release them together, and the director instead recently gave some of those details to the press himself. ETV Bharat said the notice asks for an explanation and stops the work until further orders. Neither report gives the ASI's response or says when work might resume.",
+    "Before the halt, The Hindu reported on 6 December that the team had copied 50 inscriptions in the first three days, 1 to 3 December, according to the director. The rest of this story, as first published on 3 December, describes the project as it was announced.",
+    "A team of about 25 people from the Archaeological Survey of India (ASI) began documenting the inscriptions on the walls of the Sri Venkateswara temple at Tirumala, in Andhra Pradesh, on Tuesday 1 December, the Deccan Chronicle reported; The New Indian Express said the team came from the ASI's Epigraphy Branch. Work began on the third prakaram's (enclosure's) southern wall and was to continue until 11 December, according to the Deccan Chronicle. The New Indian Express said the Tirumala Tirupati Devasthanams (TTD), which runs the temple, had arranged for the work to be done over 11 days.",
     "The two papers give different counts. The Deccan Chronicle puts the number of inscriptions at 658 and says the team hopes to record 500 to 600 of them in this visit; The New Indian Express says the walls carry around 750. According to the Deccan Chronicle, the records date from the 7th to the 16th century and set down gifts and services to the temple, including records linked to the Pallava queen Samavai, the Vijayanagara rulers and the kings of Mysore, as well as records of Krishnadevaraya's seven visits to Tirumala. The New Indian Express names Pallava, Chola, Pandya, Kadavaraya, Yadava, Telugu Chola and Vijayanagara rulers among those whose inscriptions are on the walls.",
     "K. Munirathnam, whom the Deccan Chronicle calls the ASI's Mysuru director and The New Indian Express its Director of Epigraphy, said that putting 25 staff at a single site to document inscriptions had never been done before in the ASI's history, according to the Deccan Chronicle. The paper reported that about 100 inscriptions that could not be copied when Sadhu Subrahmanya Sastry documented the temple between 1920 and 1925, because they sat too high or were blocked by market structures, will also be recorded. A record of Achyutadevaraya (a 16th-century Vijayanagara king) granting several villages to the deity to pay for daily worship and food offerings has already been noted, the paper said.",
     "Both papers say the copies will be digitised and uploaded to the ASI's BharatSHRI portal. According to the Deccan Chronicle, the ink impressions (estampages), transcriptions and other records will first go to Mysuru, and the digital records will be free to use; Munirathnam said the ASI has already put about 35,000 estampages and 40,000 transcriptions online, the paper reported. No date has been given for when the Tirumala records will appear on the portal."
@@ -15,6 +17,7 @@
     "heritage"
   ],
   "published": "2026-12-03",
+  "updated": "2026-12-08",
   "place": "Sri Venkateswara temple, Tirumala, Andhra Pradesh",
   "sources": [
     {
@@ -28,6 +31,24 @@
       "publisher": "The New Indian Express",
       "url": "https://www.newindianexpress.com/states/andhra-pradesh/2026/Dec/02/25-member-asi-team-to-document-750-tirumala-inscriptions-in-11-days",
       "date": "2026-12-02"
+    },
+    {
+      "title": "ASI epigraphy team copies 50 inscriptions in Tirumala in three days",
+      "publisher": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/asi-epigraphy-team-copies-50-inscriptions-in-tirumala-in-three-days/article71783357.ece",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "TTD halts ASI’s inscription copying work at Tirumala",
+      "publisher": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/ttd-halts-asis-inscription-copying-work-at-tirumala/article71787226.ece",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "తిరుమల ఆలయంలో శాసనాల సేకరణ పనులు నిలిపివేత - ఏఎస్ఐకి టీటీడీ నోటీసులు",
+      "publisher": "ETV Bharat (Telugu)",
+      "url": "https://www.etvbharat.com/te/state/ttd-ordered-to-asi-temporary-halt-work-of-collecting-inscriptions-in-tirumala-aps26120702033",
+      "date": "2026-12-07"
     }
   ],
   "status": "published"
