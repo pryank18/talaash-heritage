@@ -1253,7 +1253,7 @@
    "number": null,
    "field": "sanskrit",
    "title": "Durlabh #04 carousel (Wednesday Deep Story)",
-   "status": "idea",
+   "status": "ready",
    "slot": "2026-12-16T19:30",
    "platforms": [
     "instagram",
@@ -1262,7 +1262,7 @@
    ],
    "page": "durlabh-04-knights-tour",
    "durlabh": 4,
-   "notes": "Built by the Durlabh desk from the checked long read; caption ends with the Follow block; links the page as plain text."
+   "notes": "Built 8 Dec 2026 by the Durlabh desk from the checked long read. Slides site/media/ig/20261216-durlabh-04-knights-tour-1.jpg … -8.jpg (8, in order; Deep Story badge and logo on 1, logo on 8; 1080×1350; rendered by the slide Action 5087d82, slide 5 re-rendered 9147185 to mark squares 1 and 32; all 8 checked by eye). Caption, LinkedIn text and notes: render/lectures/04-knights-tour/carousel.md (LinkedIn text has no pages.dev). Lecture line left off (no #04 video yet). Slot stays Wed 16 Dec: the Mon 14 Dec teaser is due from the Fri 11 Dec studio run and has not been held."
   },
   {
    "id": "tl-durlabh-05-carousel",
@@ -1707,7 +1707,7 @@
    ],
    "page": "durlabh-06-delhi-urdu-akhbar",
    "sources": "Durlabh desk, 17 Nov 2026 (rarity and field rotation). Earlier idea from the universe review of 15 Nov (site museums) dropped as not rare.",
-   "notes": "Locked 17 Nov 2026 by the Durlabh desk. Brief: render/lectures/06-delhi-urdu-akhbar/brief.md. Replaces the site-museums idea (not rare: site museums are covered in the best-archaeology-museums-in-india and archaeological-survey-of-india guides) and moves the field to history, because Friday 1 Jan's Jaisa Tha #7 is heritage. Rarity checked: no Talaash page, ledger item or queue row on the subject; no 1857 post in the queue sheet.",
+   "notes": "Locked 17 Nov 2026 by the Durlabh desk. Brief: render/lectures/06-delhi-urdu-akhbar/brief.md. Replaces the site-museums idea (not rare: site museums are covered in the best-archaeology-museums-in-india and archaeological-survey-of-india guides) and moves the field to history, because Friday 1 Jan's Jaisa Tha #7 is heritage. Rarity checked: no Talaash page, ledger item or queue row on the subject; no 1857 post in the queue sheet. Long read written and three-checked 8 Dec 2026: content/durlabh/06-delhi-urdu-akhbar.json (1,247 words; checks: render/lectures/06-delhi-urdu-akhbar/checks.md).",
    "sells": "kashmere-gate-1857",
    "topic_lock": [
     "delhi-urdu-akhbar",
@@ -2671,6 +2671,49 @@
    ],
    "page": "durlabh-09-hamzanama",
    "durlabh": 9,
+   "notes": "Built by the Durlabh desk from the checked long read; caption ends with the Follow block; links the page as plain text."
+  },
+  {
+   "id": "tl-lecture-10-mattavilasa",
+   "brand": "talaash",
+   "series": "talaash-lectures",
+   "number": 10,
+   "field": "sanskrit",
+   "title": "Durlabh #10 · Mattavilāsa: a Sanskrit farce by a Pallava king",
+   "status": "idea",
+   "slot": "2027-01-24T12:00",
+   "platforms": [
+    "youtube",
+    "website",
+    "instagram",
+    "facebook",
+    "linkedin"
+   ],
+   "page": "durlabh-10-mattavilasa",
+   "sells": "mamallapuram-rock-cut-and-structural-temples",
+   "topic_lock": [
+    "mattavilasa",
+    "mahendravarman"
+   ],
+   "durlabh": 10,
+   "notes": "Locked 8 Dec 2026 by the Durlabh desk. Brief: render/lectures/10-mattavilasa/brief.md. Sanskrit after #09 arts; not anthropology (Since When #09, Tue 26 Jan, is anthropology). That week's Jaisa Tha (Fri 29 Jan) is not yet planned and must not be Sanskrit."
+  },
+  {
+   "id": "tl-durlabh-10-carousel",
+   "brand": "talaash",
+   "series": null,
+   "number": null,
+   "field": "sanskrit",
+   "title": "Durlabh #10 carousel (Wednesday Deep Story)",
+   "status": "idea",
+   "slot": "2027-01-27T19:30",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+   ],
+   "page": "durlabh-10-mattavilasa",
+   "durlabh": 10,
    "notes": "Built by the Durlabh desk from the checked long read; caption ends with the Follow block; links the page as plain text."
   }
  ]

@@ -1,0 +1,15 @@
+# Durlabh #10 · Mattavilāsa: a Sanskrit farce by a Pallava king (Sun 24 Jan 2027) · Sanskrit
+
+Angle: around the first quarter of the seventh century, the Pallava king Mahendravarman I of Kāñcī wrote a one-act Sanskrit farce (prahasana), the Mattavilāsa, "the sport of drunkards". A drunken Kāpālika ascetic loses his skull begging-bowl in Kāñcī, accuses a Buddhist monk of stealing it, and a judge is called; a dog turns out to be the culprit. Open on the missing bowl. Explain how a king came to mock the religious orders of his own capital, how the text was lost and found (edited from palm-leaf manuscripts in Malayalam script in Trivandrum, 1917), why it matters as one of the very few early farces that survive, and how it is still performed in the Kūṭiyāṭṭam tradition of Kerala (state only what a scholarly source says). Link the king to the rock-cut work of his reign only as far as sources allow.
+
+Sources found 8 Dec 2026 (confirm everything in the three checks):
+- Primary: Mattavilāsaprahasanam of Mahendravikramavarman, ed. T. Gaṇapati Śāstrī. Trivandrum Sanskrit Series 55. Trivandrum: Government Press, 1917. "Edition based on two palm leaf manuscripts in Malayalam script." Public-domain scan: https://wellcomecollection.org/works/dpeffhjv (PDF https://iiif.wellcomecollection.org/pdf/b31362576).
+- A. B. Keith, The Sanskrit Drama (Oxford, 1924), section "Mahendravikramavarman": king with the titles Avanibhājana, Guṇabhara and Mattavilāsa; ruled at Kāñcī "in the first quarter of the seventh century A.D."; "so far the only early farce published". https://en.wikisource.org/wiki/Page:The_Sanskrit_Drama.djvu/187 (confirm author and year on the title page).
+- L. D. Barnett, translation, Bulletin of the School of Oriental Studies 5.1 (1930): 697–717.
+- N. P. Unni, Mattavilāsa Prahasana, critical edition with English translation (Trivandrum; 1971 or 1974: sources disagree, check; reprint Nag Publishers 1998, with K. G. Paulose on the play in performance).
+- Look for: Michael Lockwood and A. Vishnu Bhat's translation and studies (Madras); the Mamandur inscription only if a scholarly edition is read.
+Avoid: mocking any living community; ranking religions; anything on Kāpālika rites beyond what the play shows; claims that the king "converted" unless a scholarly source states it.
+Sells: mamallapuram-rock-cut-and-structural-temples (pulls Chennai readers). Read next: what-is-sanskrit, sanskrit-literature, indian-manuscripts.
+Field rotation: #09 arts → #10 Sanskrit (last Sanskrit Durlabh #04, 13 Dec). Not anthropology: Since When #09 (Tue 26 Jan) is anthropology and the Durlabh field takes Mon and Wed that week. Not archaeology: Deep Dive and archaeologywala's archaeology run continue. Friday 29 Jan Jaisa Tha must not be Sanskrit. Queue sheet checked 8 Dec 2026: no Mattavilāsa, Mahendravarman or Kāpālika post on either account; not a Talaash guide or programme subject.
+Topic lock: mattavilasa, mahendravarman.
+Images: only the public-domain 1917 edition (title page) or open-licence images checked on their own file page; no deity figures.
