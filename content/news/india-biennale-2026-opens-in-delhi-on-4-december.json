@@ -1,8 +1,11 @@
 {
   "slug": "india-biennale-2026-opens-in-delhi-on-4-december",
-  "title": "India Biennale 2026 opens in Delhi on 4 December, with Purana Qila as its main venue",
-  "dek": "The Ministry of Culture's second biennale of art, architecture and design runs for 108 days, to 21 March 2027, across Delhi's monuments, museums and galleries, on the Upanishadic theme Tat Tvam Asi.",
+  "title": "India Biennale 2026: entry to the Red Fort, Qutub Minar and nine other ASI monuments in Delhi now only with a Biennale pass",
+  "dek": "For the Biennale's run to 21 March 2027, the Archaeological Survey of India has suspended its own tickets at 11 Delhi monuments, and the National Museum its Rs 20 ticket, according to reports of 7 and 8 December. The Ministry of Culture's 108-day biennale opened on 4 December, with Purana Qila as its main venue.",
   "body": [
+    "Update, 9 December: for the length of the Biennale, the Archaeological Survey of India (ASI) has stopped selling its own entry tickets at 11 protected Delhi monuments, so visitors can now get in only with a Biennale pass, Time Out Delhi and The Daily Jagran reported on 7 December. The monuments are the Red Fort, Qutub Minar, Humayun's Tomb, Hauz Khas, Jantar Mantar, Purana Qila, Kotla Firoz Shah, Safdarjung Tomb, Tughlaqabad Fort, Sultan Garhi Tomb and the Tomb of Khan-i-Khana. According to both reports, the suspension runs from 4 December 2026 to 21 March 2027, and ordinary tickets are due to return on 22 March unless the order is extended or changed; Time Out attributes this to an ASI order.",
+    "The cheapest pass, valid for one day, costs Rs 100. Time Out says a single ASI ticket at these sites used to cost Rs 20 to Rs 50. Both reports say passes can be bought online through the official Biennale platform or authorised sellers, and at ticket counters at the venues.",
+    "The National Museum in New Delhi, another Biennale venue, has also suspended its regular Rs 20 ticket from December to March and now admits visitors only with a valid Biennale ticket, NDTV reported on 8 December, citing a notice the museum posted on Instagram. NDTV gives the museum's revised charges as Rs 100 for adults and senior citizens and Rs 50 for students and visitors with disabilities, with children under six admitted free. The rest of this story, as first published on 16 November, describes the Biennale as it was announced.",
     "The India Biennale 2026, organised by the Ministry of Culture, will run in Delhi from 4 December 2026 to 21 March 2027, a span of 108 days. The ministry's biennale website describes it as the second edition. A PTI report of 31 October says it follows the first India Art, Architecture and Design Biennale, held in 2023, and India's pavilion at the 61st Venice Art Biennale in 2026.",
     "The theme is Tat Tvam Asi, the Upanishadic phrase usually rendered 'You are that'. The website sets out four threads, Reflection, Rejuvenation, Renewal and Resilience, with the five senses as a common lens, and says work in any medium is welcome, from handmade to digital.",
     "Purana Qila is the main venue. According to PTI, the programme also reaches the Red Fort, Qutub Minar, Humayun's Tomb, Safdarjung Tomb, Lodhi Garden, Mehrauli, the National Gallery of Modern Art, the National Museum and the Lalit Kala Akademi. On 16 November the website listed 45 exhibitions, presented by foundations, galleries, design studios, a university, museums, embassies and foreign cultural institutes.",
@@ -15,6 +18,7 @@
     "heritage"
   ],
   "published": "2026-11-16",
+  "updated": "2026-12-09",
   "place": "New Delhi",
   "event_start": "2026-12-04",
   "event_end": "2027-03-21",
@@ -36,6 +40,24 @@
       "publisher": "NewsBytes",
       "url": "https://www.newsbytesapp.com/news/india/india-biennale-2026-overview/story",
       "date": "2026-11-03"
+    },
+    {
+      "title": "Entry to Red Fort, Qutub Minar and more now requires an India Biennale pass",
+      "publisher": "Time Out Delhi",
+      "url": "https://www.timeout.com/delhi/news/entry-to-red-fort-qutub-minar-and-more-now-requires-an-india-biennale-pass-120726",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "India Biennale 2026: Regular Tickets Paused At Red Fort, Qutub Minar, 9 Other Delhi Monuments, Special Pass Required | Details",
+      "publisher": "The Daily Jagran",
+      "url": "https://www.thedailyjagran.com/india/news/india-biennale-2026-regular-tickets-paused-at-red-fort-qutub-minar-9-other-delhi-monuments-special-pass-required-details-10339010",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "National Museum Suspends Rs 20 Tickets During India Biennale 2026; Check New Prices",
+      "publisher": "NDTV",
+      "url": "https://www.ndtv.com/travel/national-museum-suspends-rs-20-tickets-during-india-biennale-2026-check-new-prices-12433850",
+      "date": "2026-12-08"
     }
   ],
   "status": "published"
