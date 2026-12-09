@@ -1,6 +1,6 @@
-# Licence audit (2026-12-08 17:23 UTC)
+# Licence audit (2026-12-09 17:21 UTC)
 
-Slides checked: 38 image uses. Site photos checked: 303.
+Slides checked: 39 image uses. Site photos checked: 303.
 
 ## Problems
 
@@ -50,3 +50,4 @@ Slides checked: 38 image uses. Site photos checked: 303.
 | 20261205-fact-piprahwa-casket | 4.html | Piprawa_vase_with_relics_of_the_Buddha_inscription.jpg | Public domain | Smith, Vincent Arthur, 1848-1920; Edwardes, S. M. (Stephen M |
 | 20261208-fact-hortus-malabaricus | 2.html | Tenga_1-1_Rheede_1678.png | Public domain | "Antoni Jacobi Goedkint delineavit" |
 | 20261210-fact-rigveda-reference | 2.html | Rigveda_MS2097.jpg | Public domain | Unknown author Unknown author |
+| 20261214-vivah-panchami | 4.html | The_four_sons_of_Dasaratha_circumbulate_the_altar_during_their_marriag | Public domain | Kala Pahara , (Indian, Mughal dynasty) |

@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-08 17:23 UTC",
+ "checked_at": "2026-12-09 17:21 UTC",
  "slides": [
   {
    "post": "20261025-sharad-purnima",
@@ -458,6 +458,18 @@
    "credit": "http://www.nb.no/baser/schoyen/5/5.20/ms2097.jpg [ dead link ]",
    "license_url": "",
    "page": "https://commons.wikimedia.org/wiki/File:Rigveda_MS2097.jpg"
+  },
+  {
+   "post": "20261214-vivah-panchami",
+   "slide": "4.html",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/The_four_sons_of_Dasaratha_circumbulate_the_altar_during_their_marriage_rites.jpg",
+   "file": "The_four_sons_of_Dasaratha_circumbulate_the_altar_during_their_marriage_rites.jpg",
+   "exists": true,
+   "license": "Public domain",
+   "artist": "Kala Pahara , (Indian, Mughal dynasty)",
+   "credit": "https://ids.si.edu/ids/deliveryService/full/id/FS-6990_06",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:The_four_sons_of_Dasaratha_circumbulate_the_altar_during_their_marriage_rites.jpg"
   }
  ],
  "site": [
