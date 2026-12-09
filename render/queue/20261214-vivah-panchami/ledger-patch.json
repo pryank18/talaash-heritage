@@ -1,0 +1,27 @@
+{
+ "_note": "Pending ledger changes for content/universe.json, 9 Dec 2026 21:43 run (fifteenth pending patch). Apply after the earlier ledger-patch.json files in order of updated. Applied locally with all patches: checker OK.",
+ "adds": [
+  {
+   "add_after": "tl-careers-iih-2026-12-14",
+   "item": {
+    "id": "tl-vivah-panchami-2026",
+    "brand": "talaash",
+    "series": null,
+    "number": null,
+    "field": "sanskrit",
+    "title": "Vivah Panchami: in Valmiki's Ramayana the wedding is fixed by a star (Uttara Phalguni, Bala Kanda 1.71.24), four brides, thrice round the fire",
+    "status": "scheduled",
+    "slot": "2026-12-14T08:00",
+    "platforms": ["instagram", "facebook", "linkedin"],
+    "sources": "valmikiramayan.net Bala Kanda 71 and 73 (southern text); Griffith 1870-74; Drik Panchang Vivah Panchami 2026 New Delhi; National Museum of Asian Art F1907.271.1-172 (CC0); render/queue/20261214-vivah-panchami/checks.md",
+    "notes": "08:00 Special Day carousel, 5 slides (slide 4 Freer Ramayana folio 66). LinkedIn via cover-only talaashheritage-li backfill. Built and three-checked 9 Dec 2026 by the 21:43 queue run."
+   }
+  }
+ ],
+ "set": {
+  "tl-fact-020-hortus-malabaricus": {"status": "live", "slot": "2026-12-09T08:00"},
+  "tl-durlabh-03-carousel": {"status": "live"}
+ }
+,
+ "updated": "2026-12-09"
+}
