@@ -1681,6 +1681,77 @@
         "Sixth Schedule councils: 'non-reserved forests' (para 3(1))"
       ],
       "held": []
+    },
+    {
+      "slug": "unesco-world-heritage-sites-in-india",
+      "date": "2026-12-10",
+      "claims_checked": 24,
+      "changed": [
+        "Dholavira: 'only Harappan city on India's list' (Mohenjo-daro is on the wider list)",
+        "Elephanta Shiva cave 'usually dated to around the 6th century' (UNESCO 5th-6th, ASI 6th-7th)",
+        "Champaner-Pavagadh: '16th century sultanate capital' (UNESCO wording)",
+        "CST 'built over about ten years from 1878' (UNESCO; Britannica gives 1887 end)",
+        "Bhimbetka: 'oldest evidence of human activity' on the list",
+        "Delhi, Agra and Jaipur 'at least eight' sites (eight or nine depending on Amber)",
+        "Mumbai: two sites in the city plus Elephanta in the harbour (Elephanta is in Raigad district, ASI)"
+      ],
+      "held": [
+        "Dholavira 'large inscription in the Indus script': no UNESCO/ASI source opened"
+      ]
+    },
+    {
+      "slug": "vedas-and-upanishads",
+      "date": "2026-12-10",
+      "claims_checked": 12,
+      "changed": [
+        "Other Samhitas and Brahmanas: 'in the centuries that followed' (1200 to 600 BCE range not verified)",
+        "Karma and rebirth: dropped 'as worked-out doctrines' (IEP: no explicit theory)"
+      ],
+      "held": [
+        "Traditional count of 108 Upanishads: not verified from an opened source",
+        "Note: principal Upanishad table (Veda attachments) passed check 3 and matches Olivelle 1998, but check 2 could not open a source; recheck"
+      ]
+    },
+    {
+      "slug": "vedic-period",
+      "date": "2026-12-10",
+      "claims_checked": 11,
+      "changed": [
+        "Later Vedic end date: added 'some historians end the period at 500 BCE' (R. S. Sharma)",
+        "Fourfold varna order 'only in one late hymn, the Purusha Sukta' (varna itself occurs earlier)",
+        "Sabha/samiti distinction softened; 'lost importance' (Sharma)",
+        "PGW 'with painted designs' (black paint not confirmed in sources read)"
+      ],
+      "held": [
+        "Haryana in Rigvedic geography: not in Sharma's 'land of seven rivers' passage"
+      ]
+    },
+    {
+      "slug": "vijayanagara-empire",
+      "date": "2026-12-10",
+      "claims_checked": 13,
+      "changed": [
+        "Delhi Sultanate 'raided' the Hoysalas rather than overturning them (Britannica)",
+        "Saluva/Tuluva changeover 'early 1500s' (sources give 1503 or 1505)",
+        "Aravidu 'into the 17th century' (NCERT, Britannica differ on end)",
+        "Krishnadevaraya 'to about 1529' (NCERT 1529, Ministry of Culture 1530)",
+        "Bahmani successor states 'from about 1490'",
+        "Hazara Rama reliefs 'thought to show' Mahanavami processions"
+      ],
+      "held": []
+    },
+    {
+      "slug": "what-is-anthropology",
+      "date": "2026-12-10",
+      "claims_checked": 8,
+      "changed": [
+        "Calcutta anthropology department 1921, not 1920 (caluniv.ac.in; 1920 = independent PG subject)",
+        "Malinowski 'in two long stays between 1915 and 1918' (Argonauts chronology)",
+        "Tylor 'often regarded as the founder of cultural anthropology' (Britannica)"
+      ],
+      "held": [
+        "Herodotus as 'father of anthropology': no reputable source found"
+      ]
     }
   ]
 }
