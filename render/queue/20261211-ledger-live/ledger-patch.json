@@ -1,0 +1,21 @@
+{
+ "_note": "Pending ledger changes for content/universe.json, 11 Dec 2026 21:43 queue run (sixteenth pending patch). Apply after the earlier ledger-patch.json files in order of updated (skip adds whose id already exists). With all sixteen applied: check_universe.py OK, 147 items, next Fact 023. Without this patch the fifteen others give a slot clash at 2026-12-14T19:30 (careers IIH vs Durlabh #04 teaser): this patch holds the teaser (reel QC FAIL). universe.json on main could not be rewritten from this run: the file is 113 KB and push_files takes inline text only.",
+ "adds": [],
+ "set": {
+  "tl-fact-021-rigveda-reference": {
+   "status": "live"
+  },
+  "tl-jaisa-tha-04-kandariya": {
+   "status": "live"
+  },
+  "tl-durlabh-04-carousel": {
+   "status": "scheduled"
+  },
+  "tl-durlabh-04-teaser": {
+   "status": "hold",
+   "slot": null,
+   "notes": "HELD 11 Dec 2026 by the 21:43 queue run: tools/reel_qc.py FAIL on site/media/ig/durlabh-04-teaser-meta.mp4 (no audio stream; 15 fps, rule is 24-60; Talaash logo not found top-right on any frame: the logo sits bottom centre). Per docs/UNIVERSE.md a failing reel is not set Ready. Mon 14 Dec 19:30 keeps the IIH careers main (row 104, already Ready). Studio: fix and re-run QC, then give it the next free Monday slot. Original notes: built 11 Dec 2026 by the lecture studio from Part 1 of the checked lecture; caption and LinkedIn text in render/lectures/04-knights-tour/teaser.md."
+  }
+ },
+ "updated": "2026-12-11"
+}
