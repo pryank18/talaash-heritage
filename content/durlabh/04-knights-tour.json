@@ -128,7 +128,10 @@
     "bytes": 4283810,
     "seconds": 535
   },
-  "youtube": [],
+  "youtube": [
+    "BF_BRyWGCUw",
+    "yDaA_EhldJ4"
+  ],
   "video_public": false,
   "check_log": "render/lectures/04-knights-tour/checks.md"
 }

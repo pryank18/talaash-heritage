@@ -21,7 +21,7 @@ Sources
 
 Narrated with an AI clone of Pryank Wadhera's own voice.
 
-Learn to read Kashmir's script: Reading Śāradā script, https://talaash-heritage.pages.dev/sarada-script?utm_source=youtube&utm_medium=lecture&utm_campaign=durlabh-04
+Next step: our Reading Śāradā script programme, https://talaash-heritage.pages.dev/sarada-script?utm_source=youtube&utm_medium=lecture&utm_campaign=durlabh-04
 
 Follow Talaash Heritage
 Instagram: @talaashheritage

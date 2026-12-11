@@ -1118,8 +1118,12 @@
     "knights-tour",
     "rudrata"
    ],
-   "status": "building",
-   "notes": "Brief: render/lectures/04-knights-tour/brief.md. Long read written and three-checked 24 Nov 2026: content/durlabh/04-knights-tour.json (checks: render/lectures/04-knights-tour/checks.md). Lecture studio 11 Dec 2026: English narration (F5-TTS Base clone of Pryank's voice from the kit's ref24s.wav, 16 steps; likeness 0.874 / 0.878 on the finished parts against that clip, wespeaker; every line transcribed back with Whisper small.en, English words match, only Sanskrit names vary). Parts 4:04 and 4:52 (8:56 in all). Script render/lectures/04-knights-tour/script.md; YouTube texts youtube.md; script checks appended to checks.md (four fixes also made in the long read). Podcast MP3 site/media/podcast/durlabh-04-knights-tour.mp3 (8:55). Teaser two cuts and Short 2 built (teaser.md, shorts.md).",
+   "youtube": [
+    "BF_BRyWGCUw",
+    "yDaA_EhldJ4"
+   ],
+   "status": "scheduled",
+   "notes": "Brief: render/lectures/04-knights-tour/brief.md. Long read written and three-checked 24 Nov 2026: content/durlabh/04-knights-tour.json (checks: render/lectures/04-knights-tour/checks.md). Lecture studio 11 Dec 2026: English narration (F5-TTS Base clone of Pryank's voice from the kit's ref24s.wav, 16 steps; likeness 0.874 / 0.878 on the finished parts against that clip, wespeaker; every line transcribed back with Whisper small.en, English words match, only Sanskrit names vary). Parts 4:04 and 4:52 (8:56 in all). Script render/lectures/04-knights-tour/script.md; YouTube texts youtube.md; script checks appended to checks.md (four fixes also made in the long read). Podcast MP3 site/media/podcast/durlabh-04-knights-tour.mp3 (8:55). Teaser two cuts and Short 2 built (teaser.md, shorts.md). Parts uploaded PRIVATE, embeddable, no publishAt, altered-content not set (read back 17:10 IST 11 Dec: both processed): Part 1 BF_BRyWGCUw (4:04), Part 2 yDaA_EhldJ4 (4:52). The Sunday review makes them public.",
    "brand": "talaash",
    "series": "talaash-lectures",
    "platforms": [
