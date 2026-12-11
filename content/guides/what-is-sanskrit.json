@@ -16,7 +16,7 @@
     "sanskrit language family",
     "who created sanskrit"
   ],
-  "summary": "Sanskrit is an ancient Indo-Aryan language of the Indo-European family. Its oldest form, Vedic Sanskrit, survives in the Rigveda, composed in the second millennium BCE. Classical Sanskrit, fixed by the grammarian Panini around the 5th or 4th century BCE, became the shared language of learning, literature and inscriptions across South and Southeast Asia.",
+  "summary": "Sanskrit is an ancient Indo-Aryan language of the Indo-European family. Its oldest form, Vedic Sanskrit, survives in the Rigveda, composed in the second millennium BCE. Classical Sanskrit, fixed by the grammarian Panini around the 5th century BCE (dates are debated), became the shared language of learning, literature and inscriptions across South and Southeast Asia.",
   "sections": [
     {
       "h2": "What does the word Sanskrit mean?",
@@ -28,7 +28,7 @@
     {
       "h2": "Where does Sanskrit come from? Its language family",
       "paras": [
-        "Sanskrit belongs to the Indo-Aryan branch of the Indo-European language family. Its closest ancient relative is Avestan, the language of the oldest Zoroastrian scriptures in Iran. More distant relatives include Greek, Latin, Gothic and the Celtic languages. In 1786 Sir William Jones, speaking at the Asiatic Society in Calcutta, pointed out that Sanskrit, Greek and Latin shared too many roots and grammatical forms to be a coincidence, and suggested a common source. That observation helped found comparative linguistics.",
+        "Sanskrit belongs to the Indo-Aryan branch of the Indo-European language family. A very close ancient relative is Avestan, the language of the oldest Zoroastrian scriptures in Iran. More distant relatives include Greek, Latin, Gothic and the Celtic languages. In 1786 Sir William Jones, speaking at the Asiatic Society in Calcutta, pointed out that Sanskrit, Greek and Latin shared too many roots and grammatical forms to be a coincidence, and suggested a common source. That observation helped found comparative linguistics.",
         "Simple words show the link: Sanskrit pitṛ (father), Latin pater, Greek patēr; Sanskrit trayaḥ (three), Latin trēs. How and when Indo-Aryan speech reached South Asia is a debated question. Linguists, archaeologists and geneticists weigh different kinds of evidence, and the [Vedic period](vedic-period.html) guide sets out the main positions without taking sides.",
         "Is Sanskrit the oldest language? It is one of the oldest Indo-European languages with a large surviving body of texts, but Hittite in Anatolia is attested in writing earlier, and languages such as Egyptian and Sumerian were written long before either. Tamil, the other great classical language of India, has its own independent antiquity."
       ]
@@ -37,7 +37,7 @@
       "h2": "Vedic Sanskrit and Classical Sanskrit",
       "paras": [
         "Scholars divide the language into two broad stages. Vedic Sanskrit is the language of the four Vedas and the texts that grew around them. The Rigveda, its oldest layer, is usually placed somewhere around 1500 to 1200 BCE, though dates for early texts remain debated. Vedic has more verb forms, a pitch accent marked in some manuscripts, and older word forms that later fell out of use.",
-        "Classical Sanskrit is the form described by Pāṇini in the Aṣṭādhyāyī, a grammar of about 4,000 short rules composed around the 5th or 4th century BCE. Once Panini's description became the standard, the language changed far less than spoken languages normally do. A poet in the 11th century could write in essentially the same grammar as one in the 4th. Our [Sanskrit grammar basics](sanskrit-grammar-basics.html) page explains how that system works."
+        "Classical Sanskrit is the form described by Pāṇini in the Aṣṭādhyāyī, a grammar of about 4,000 short rules composed around the 5th century BCE, though his date is debated. Once Panini's description became the standard, the language changed far less than spoken languages normally do. A poet in the 11th century could write in essentially the same grammar as one in the 4th. Our [Sanskrit grammar basics](sanskrit-grammar-basics.html) page explains how that system works."
       ],
       "table": {
         "head": [
@@ -89,7 +89,7 @@
   "faq": [
     {
       "q": "Who created Sanskrit?",
-      "a": "No single person created it. Sanskrit grew out of an older Indo-Aryan speech over many centuries. Panini did not invent the language; around the 5th or 4th century BCE he described its rules so thoroughly that his grammar became the standard for Classical Sanskrit."
+      "a": "No single person created it. Sanskrit grew out of an older Indo-Aryan speech over many centuries. Panini did not invent the language; around the 5th century BCE (dates are debated) he described its rules so thoroughly that his grammar became the standard for Classical Sanskrit."
     },
     {
       "q": "Is Sanskrit the mother of all languages?",
@@ -175,7 +175,7 @@
       {
         "angle": "fact",
         "hook": "Sanskrit has no script of its own.",
-        "caption": "For two thousand years it was written in whatever script a region used: Brahmi, Sharada, Grantha, Bengali, Telugu and more. Devanagari became the default only in the age of print."
+        "caption": "For two thousand years it was written in whatever script a region used: Brahmi, Sharada, Grantha, Bengali, Telugu and more. Today Devanagari is the usual choice in printed books."
       },
       {
         "angle": "tip",
