@@ -14,3 +14,16 @@ Changes made (rule: keep only what both confirm):
 - Haravijaya canto left out (Knuth 43.145–146, Murthy canto 48).
 
 For the lecture studio: draw the 4 × 8 grid as a plain diagram with typed syllables from Murthy's Devanagari (no generated lettering); show the path as numbered squares. No portraits of Rudraṭa (none exist). Murthy's and Knuth's figures are copyright: redraw, do not copy.
+
+## Lecture script checks, 11 Dec 2026 (lecture studio)
+Checked: script.md (83 spoken lines and their on-screen text), youtube.md, teaser.md, shorts.md.
+1. Own check: every line traced to the long read; path re-verified in Python (32 knight moves, every square once, reproduces the verse, open); Devanagari line typed from the transliteration and matched syllable by syllable.
+2. Subagent A (with Murthy 2020 on ias.ac.in and Knuth's fasc8a.pdf): all dates (815, 830, 842, 1050, 1313, 1759), 5.15 and 5.14, translation word for word, tha/dha, Ibn Manīʿ wording, Bhoja, Deśika, Euler citation confirmed; exactly two knight's paths fit the verse. Rejected or partly supported: (a) "the classic mathematical paper" (Knuth: "a classic paper"); (b) "who came first is not agreed" and "Murthy: the Haravijaya is the earliest" overstated, since Murthy also calls Rudraṭa's verse the earliest example and the Haravijaya only the earliest poetic work; (c) citrakāvya defined too narrowly (it also covers non-shape figures); (d) "Kashmir's own script for Sanskrit was Śāradā" not in the listed sources; (e) youtube.md attributed 5.14 to Murthy (it is Knuth's); (f) Short 2 title implied Rudraṭa's tour itself was broken.
+3. Subagent B (no sources, searched independently): nothing proven false; computed the same two paths; notes that Euler's volume is dated 1759 (printed later), so "dated 1759" kept.
+Changes (rule: keep only what both confirm), made in the script and, where the text is shared, in content/durlabh/04-knights-tour.json:
+- "a classic mathematical paper" (script and long read).
+- Who came first: "Both writers' dates are approximate"; Knuth places Ratnākara a few years after Rudraṭa; Murthy calls Rudraṭa's verse the earliest example and the Haravijaya the earliest poem with the tour (script and long read).
+- "Some of these are verses whose syllables ..." (script); long read "figure poetry, which includes verses whose syllables ...".
+- Śāradā line reduced to the programme: "Rudraṭa wrote in Kashmir. Our Reading Śāradā script programme teaches you to read Śāradā ..." (script and long read).
+- youtube.md and the sources slide: "5.15 ... (Murthy 2020); 5.14 as noted by Knuth". Short 2 title: "One wrong letter broke the key to a 9th-century knight's tour".
+Voice check: every line transcribed back (Whisper small.en via sherpa-onnx); English words match; mismatches are only Sanskrit and brand names and knight/night homophones. Four lines regenerated with a new seed (a dropped word or weak take). Likeness on finished files against ref24s.wav: Part 1 0.874, Part 2 0.878, Short 2 0.884, teaser 0.686 with its silent holds and 0.897 on its speech alone.

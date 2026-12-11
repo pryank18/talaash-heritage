@@ -1118,8 +1118,8 @@
     "knights-tour",
     "rudrata"
    ],
-   "status": "idea",
-   "notes": "Brief: render/lectures/04-knights-tour/brief.md. Long read written and three-checked 24 Nov 2026: content/durlabh/04-knights-tour.json (checks: render/lectures/04-knights-tour/checks.md).",
+   "status": "building",
+   "notes": "Brief: render/lectures/04-knights-tour/brief.md. Long read written and three-checked 24 Nov 2026: content/durlabh/04-knights-tour.json (checks: render/lectures/04-knights-tour/checks.md). Lecture studio 11 Dec 2026: English narration (F5-TTS Base clone of Pryank's voice from the kit's ref24s.wav, 16 steps; likeness 0.874 / 0.878 on the finished parts against that clip, wespeaker; every line transcribed back with Whisper small.en, English words match, only Sanskrit names vary). Parts 4:04 and 4:52 (8:56 in all). Script render/lectures/04-knights-tour/script.md; YouTube texts youtube.md; script checks appended to checks.md (four fixes also made in the long read). Podcast MP3 site/media/podcast/durlabh-04-knights-tour.mp3 (8:55). Teaser two cuts and Short 2 built (teaser.md, shorts.md).",
    "brand": "talaash",
    "series": "talaash-lectures",
    "platforms": [
@@ -1245,6 +1245,24 @@
    "page": "durlabh-03-read-brahmi",
    "durlabh": 3,
    "notes": "Built 4 Dec 2026 by the lecture studio from Part 1 of the checked lecture. Media for Instagram, Facebook and LinkedIn: site/media/ig/durlabh-03-teaser-meta.mp4 (44 s, silent text-only Meta cut, no cloned voice: column N = Not needed). Caption and LinkedIn text: render/lectures/03-read-brahmi/teaser.md (## Caption, ## LinkedIn text). The voiced durlabh-03-teaser.mp4 is YouTube Short 1 only (shorts.md)."
+  },
+  {
+   "id": "tl-durlabh-04-teaser",
+   "brand": "talaash",
+   "series": null,
+   "number": null,
+   "field": "sanskrit",
+   "title": "Durlabh #04 teaser reel (Monday main post)",
+   "status": "ready",
+   "slot": "2026-12-14T19:30",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+   ],
+   "page": "durlabh-04-knights-tour",
+   "durlabh": 4,
+   "notes": "Built 11 Dec 2026 by the lecture studio from Part 1 of the checked lecture. Media for Instagram, Facebook and LinkedIn: site/media/ig/durlabh-04-teaser-meta.mp4 (46 s, 1080×1920, silent text-only Meta cut, no cloned voice: column N = Not needed). Caption and LinkedIn text: render/lectures/04-knights-tour/teaser.md (## Caption, ## LinkedIn text; LinkedIn text has no pages.dev). The voiced durlabh-04-teaser.mp4 is YouTube Short 1 only (shorts.md)."
   },
   {
    "id": "tl-durlabh-04-carousel",

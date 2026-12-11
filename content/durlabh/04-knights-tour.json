@@ -32,7 +32,7 @@
       "h2": "Rudraṭa and figure poetry",
       "paras": [
         "The verse comes from the Kāvyālaṅkāra, a Sanskrit treatise on literary theory by Rudraṭa, a Kashmiri writer of the ninth century. Donald Knuth puts him around 815. It is verse 15 of the fifth chapter.",
-        "Rudraṭa discusses citrakāvya in detail: figure poetry, verses whose syllables, set out in a pattern, form a shape or trace a path. Setting a verse on a board was one such figure. The Sanskrit name for the way a knight moves on the board is turaga-pada; turaga means a horse.",
+        "Rudraṭa discusses citrakāvya in detail: figure poetry, which includes verses whose syllables, set out in a pattern, form a shape or trace a path. Setting a verse on a board was one such figure. The Sanskrit name for the way a knight moves on the board is turaga-pada; turaga means a horse.",
         "Knuth points out that the verse just before it, 5.14, does the same with a rook's tour. Verse 15 does it with the knight."
       ]
     },
@@ -56,9 +56,9 @@
       "paras": [
         "Was this the first knight's tour anywhere? It depends on what you count. Knuth, in the draft of the Hamiltonian paths and cycles section of The Art of Computer Programming, calls the earliest known solutions on the full board a closed tour presented by the chess writer al-ʿAdlī, whose book he dates to 842, and an open tour credited to an otherwise unknown author, Ibn Manīʿ. He then notes that knight's tours on half a chessboard had been published even earlier, by Kashmiri poets.",
         "Rudraṭa was not alone. Ratnākara, another Kashmiri, put a pair of knight's tour verses into his long poem Haravijaya, and Knuth puts him around 830. Knuth calls Ratnākara's approach a better idea: two different verses, one read row by row and the other along the knight's path. He also notes that two copies of Ratnākara's half-board tour, one rotated, make a closed tour of the whole board.",
-        "Who came first is not agreed. Knuth places Ratnākara a few years after Rudraṭa; Murthy calls the Haravijaya the earliest poetic work in which the tour appears. Both writers' dates are approximate.",
+        "Who came first rests on approximate dates. Knuth places Ratnākara a few years after Rudraṭa. Murthy calls Rudraṭa's verse the earliest example of the skill, and the Haravijaya the earliest poetic work in which the tour appears. Both writers' dates are approximate.",
         "The idea lasted. Knuth records the figure in Bhoja's Sarasvatīkaṇṭhābharaṇa, around 1050, and in the Pādukāsahasra of Vedānta Deśika, a devotional hymn on the Lord's sandals that Knuth dates to 1313. Deśika wrote a pair of verses: the first is written into the grid row by row, and the second is read off it along the knight's path.",
-        "In Europe, Leonhard Euler wrote the classic mathematical paper on the knight's tour, in volume 15 of the Mémoires of the Berlin Academy, dated 1759. That is more than nine centuries after Rudraṭa."
+        "In Europe, Leonhard Euler wrote a classic mathematical paper on the knight's tour, in volume 15 of the Mémoires of the Berlin Academy, dated 1759. That is more than nine centuries after Rudraṭa."
       ]
     },
     {
@@ -71,7 +71,7 @@
     {
       "h2": "Where this leads",
       "paras": [
-        "Rudraṭa wrote in Kashmir, and Kashmir's own script for Sanskrit was Śāradā. Our [Reading Śāradā script](sarada-script.html) programme teaches you to read it from manuscripts and inscriptions, and [India's scripts: from Brāhmī to Śāradā](reading-india-s-scripts-brahmi-to-sarada.html) traces how it grew. Our guides to [Sanskrit literature](sanskrit-literature.html), [Sanskrit and Indian knowledge systems](sanskrit-and-indian-knowledge-systems.html) and [heritage sites in Jammu and Kashmir](heritage-sites-in-jammu-and-kashmir.html) take the story further. Next Sunday, 20 December, Durlabh #05 is 'A house within a house: the wall paintings of the Sora'."
+        "Rudraṭa wrote in Kashmir. Our [Reading Śāradā script](sarada-script.html) programme teaches you to read Śāradā from manuscripts and inscriptions, and [India's scripts: from Brāhmī to Śāradā](reading-india-s-scripts-brahmi-to-sarada.html) traces how it grew. Our guides to [Sanskrit literature](sanskrit-literature.html), [Sanskrit and Indian knowledge systems](sanskrit-and-indian-knowledge-systems.html) and [heritage sites in Jammu and Kashmir](heritage-sites-in-jammu-and-kashmir.html) take the story further. Next Sunday, 20 December, Durlabh #05 is 'A house within a house: the wall paintings of the Sora'."
       ]
     }
   ],
@@ -123,6 +123,11 @@
     "heritage-sites-in-jammu-and-kashmir",
     "indian-manuscripts"
   ],
+  "audio": {
+    "file": "media/podcast/durlabh-04-knights-tour.mp3",
+    "bytes": 4283810,
+    "seconds": 535
+  },
   "youtube": [],
   "video_public": false,
   "check_log": "render/lectures/04-knights-tour/checks.md"
