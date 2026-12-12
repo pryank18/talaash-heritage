@@ -1062,7 +1062,7 @@
    "number": null,
    "field": "anthropology",
    "title": "Toda dwelling hut, Nilgiris, in 3D (from published ethnography)",
-   "status": "building",
+   "status": "live",
    "slot": "2026-12-14",
    "platforms": [
     "website"
@@ -1070,7 +1070,8 @@
    "page": "3d-toda-dwelling",
    "sources": "render/3d/toda-dwelling-sources.md (three checks done 12 Nov 2026; kept list at the end of the sheet)",
    "sells": "anthropology-and-tribal-india",
-   "notes": "building 2026-12-12 (3D studio): three checks re-run 12 Dec on the page and reel text (own check with Rivers, Gutenberg 71828, and Breeks 1873 read in full; check A confirmed every claim against Rivers, Breeks and Thurston vol. VII; check B found none wrong). Fixes applied: katu wall cited pp. 24–25; Rivers's research dated 1901–02, not the preface; Shortt cited as J. Shortt 1868 as quoted by Breeks and Thurston; kwottün 'usually'; Shortt's 'inside 8 to 15 feet square' left out (it clashes with his 18 × 9 ft). Page site/3d-toda-dwelling.html built from content/models3d.json; scene site/assets/js/3d/toda-app.js."
+   "notes": "live 2026-12-12: checked on the live site (HTTP 200, h1 'The Toda house of the Nilgiris in 3D', Period row with the corrected wording, 'Follow the series' with both handles; toda-app.js served with the reconstruction label and both logo alt texts; 'See it in 3D' on anthropology-and-tribal-india and the Toda house in Learn's 'Explore in 3D'). Visitor check before push: 1440x900 and 390x844, light and dark, inside view, no-WebGL fallback (still plus message), no console errors apart from sandbox-blocked fonts and images. building 2026-12-12 (3D studio): three checks re-run 12 Dec on the page and reel text (own check with Rivers, Gutenberg 71828, and Breeks 1873 read in full; check A confirmed every claim against Rivers, Breeks and Thurston vol. VII; check B found none wrong). Fixes applied: katu wall cited pp. 24–25; Rivers's research dated 1901–02, not the preface; Shortt cited as J. Shortt 1868 as quoted by Breeks and Thurston; kwottün 'usually'; Shortt's 'inside 8 to 15 feet square' left out (it clashes with his 18 × 9 ft). Page site/3d-toda-dwelling.html built from content/models3d.json; scene site/assets/js/3d/toda-app.js.",
+   "url": "https://talaash-heritage.pages.dev/3d-toda-dwelling"
   },
   {
    "id": "web-3d-bhimbetka-shelter",
