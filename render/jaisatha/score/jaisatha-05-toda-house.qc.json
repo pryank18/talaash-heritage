@@ -1,0 +1,39 @@
+{
+ "file": "jaisatha-05-toda-house.mp4",
+ "result": "PASS",
+ "checks": {
+  "format": {
+   "pass": true,
+   "video": "h264 1080x1920 30.00fps",
+   "audio": "aac 44100Hz 1ch",
+   "duration": 58.47
+  },
+  "size": {
+   "pass": true,
+   "bytes": 3754438
+  },
+  "loudness": {
+   "pass": true,
+   "lufs": -14.1,
+   "true_peak": -1.5
+  },
+  "music": {
+   "pass": true,
+   "onsets_per_s": 2.87,
+   "longest_silence_s": 0.0,
+   "steadiness": 0.564
+  },
+  "bass": {
+   "pass": true,
+   "share_below_100hz": 0.067
+  },
+  "logos": {
+   "frames": 58,
+   "talaash_min": 0.73,
+   "aw_min": 0.87,
+   "fail_at": [],
+   "pass": true
+  }
+ },
+ "contact_sheet": "render/jaisatha/score/jaisatha-05-toda-house.qc.sheet.png"
+}

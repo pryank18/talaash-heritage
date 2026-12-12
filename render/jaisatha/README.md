@@ -26,3 +26,7 @@ One episode per field of TALAASH (archaeology, linguistics, anthropology, arts, 
 ## Episode 4: Kandariya Mahadeva (made 5 Dec 2026, history)
 - Script, caption, LinkedIn text, sources, three-check notes: 04-kandariya.md
 - Stills from the site's own model: serve site/ on localhost:8765, then `python3 kandariya_shoot.py` (wide views) and `python3 kandariya_shoot_close.py` (close views; negative wheel zoom), both into /tmp/claude-0/jt4/frames. `python3 kandariya_compose.py` puts each still in a picture window 110-970 px wide on charcoal with the text below, so edgecheck passes on a full-bleed landscape model. Score: score/varnamala_score.py 57.3 s; acompressor, volume 19 dB, alimiter limit 0.56 with level=disabled (current ffmpeg renormalises without it); two-pass x264 at 430 kbit/s + 64 kbit/s mono AAC (3.65 MB).
+
+## Episode 5: the Toda house of the Nilgiris (made 12 Dec 2026, anthropology)
+- Script, caption, LinkedIn text, sources, three-check notes: 05-toda-house.md
+- Stills from the site's own model: serve site/ on localhost:8765, then `python3 toda_shoot.py` (into /tmp/claude-0/jt5/frames); `python3 toda_compose.py` (same picture-window layout as #4; numbers keep their units on one line). Fonts: Noto Sans 400/600/700 and Tiro Devanagari Sanskrit from @fontsource via `npm pack`, latin + latin-ext merged to TTF in /tmp/claude-0/fonts. Score: score/varnamala_score.py 58.5 s; acompressor, volume 19 dB, alimiter limit 0.56 level=disabled; two-pass x264 at 430 kbit/s + 64 kbit/s mono AAC (3.75 MB).

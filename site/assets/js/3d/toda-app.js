@@ -97,7 +97,7 @@ const FACTS = [
   ['Floor', 'Divided into two parts by the hole in which grain is pounded (Rivers, p. 30); Shortt gives the hole as 18–23 cm (7–9 in) deep.', 'Documented'],
   ['Seats outside', 'Raised seats called kwottün, usually one on either side of the door (Rivers, p. 29).', 'Documented'],
   ['Walls outside', 'Shortt: a loose-stone wall 0.6–0.9 m (2–3 ft) high round each hut. Rivers: a wall (katu) round the group of huts, with two or three openings wide enough for a man but not a buffalo (pp. 24–25).', 'Documented'],
-  ['Period', 'Shortt’s figures are from the 1860s; Rivers’s account from his research of 1901–02. The Todas live in the Nilgiri hills today, and their houses have changed since.', 'Documented'],
+  ['Period', 'Shortt’s figures are from the 1860s; Rivers’s account from his research of 1901–02. The Todas live in the Nilgiri hills today; these accounts record their houses as they were then.', 'Documented'],
   ['Estimated', 'The curve of the roof, how far it projects (0.9 m here), the planking of the end walls, the sizes of the platform, fireplace, seats and stone wall, and where things sit inside.', 'Estimated'],
   ['Person', '1.7 m (5 ft 7 in), for scale.', 'Illustrative']
 ];

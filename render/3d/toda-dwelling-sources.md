@@ -1,6 +1,6 @@
 # Toda dwelling hut (Nilgiris): 3D evidence sheet (anthropology)
 
-Started 11 Nov 2026 by the Talaash 3D studio. **Status (12 Nov 2026): three checks done; use only the "Kept" list at the end. Still to do before building: a design canvas. Nothing on this sheet may be built until each figure is taken from the source named and passes the THREE CHECKS (render/3d/README.md).**
+Started 11 Nov 2026 by the Talaash 3D studio. **Status (12 Dec 2026): checks re-run and page built; use the 12 Dec section at the end, then the "Kept" list. Still to do before building: a design canvas. Nothing on this sheet may be built until each figure is taken from the source named and passes the THREE CHECKS (render/3d/README.md).**
 
 ## The object
 The barrel-roofed dwelling hut of the Toda people of the Nilgiri hills, as recorded in published ethnography: a vernacular house type you can turn and cut open. Dwelling only. The Toda dairies are sacred places and are not modelled; no people are shown other than the plain 1.7 m scale figure.
@@ -42,3 +42,16 @@ Kept (both checks confirmed):
 - Raised seats called kwottün either side of the door (Rivers p. 29). A wall (katu) encloses the group of huts, with two or three narrow openings large enough for a man but not a buffalo (Rivers p. 25). Shortt: a loose-stone wall 2–3 ft high round each hut. Documented.
 - Rivers's research was funded for 1901–02 (preface).
 Dropped or held: all W. E. Marshall (1873) figures and details (rooms 8 × 8 × 8 ft, cubits, roof projection, grass thatch, planking, clay and cow-dung), because the second check could not read his book; "low stone wall, katu" as one wall (it merged two different walls).
+
+## Three checks re-run, 12 Dec 2026 (before building the page and reel #5; these lines override the 12 Nov list where they differ)
+Sources read in full text: Rivers 1906 (Project Gutenberg 71828, printed page markers), Breeks 1873 (archive.org dli.csl.7630, Todas chapter "Mode of life", quoting Shortt), Thurston, Castes and Tribes of Southern India vol. VII (1909), "Toda", pp. 129–131 (Gutenberg 42997), and, by check B, Shortt's own 1869 paper in Trans. Ethnol. Soc. N.S. vii.
+Kept (own check, check A and check B all confirm): every item in the 12 Nov kept list, with these corrections:
+- The katu passage is on p. 24 (p. 25 is the Fig. 5 plate): cite pp. 24–25.
+- The preface dates the research funding ("for the years 1901–2"), not the fieldwork; Rivers's dated observations are from 1902. Say "his research of 1901–02".
+- Shortt is "J. Shortt" in Breeks and Thurston; no first name is used. Breeks titles his work "...Tribes inhabiting the Neilgherries", Rivers's bibliography "...Tribes on the Neilgherries" (1868): cite the date, not the title.
+- "Half a barrel" is Rivers's description; Shortt calls the hut "oval pent-shaped".
+- Shortt says the doorway "is not provided with any door or gate" and is closed by a sliding slab inside: the page says a solid slab slides across it.
+- kwottün are "usually" either side of the door (Rivers p. 29).
+- The houses-have-changed line was dropped (no source says it); say instead that these accounts record the houses as they were in the 1860s and 1900s.
+Left out: Shortt's "inside 8 to 15 feet square" (it clashes with his 18 × 9 ft outside); Shortt's door stakes 2½–3 ft (not needed); the 24 × 18 in doorway, which is the dairy's, not the house's.
+Built: site/3d-toda-dwelling.html and Jaisa Tha #5 (render/jaisatha/05-toda-house.md).
