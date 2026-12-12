@@ -274,6 +274,140 @@
         "heading": "Bhaja Caves chaitya hall (Cave 12) in 3D",
         "intro": "A rock-cut Buddhist prayer hall of about the 2nd century BCE, modelled to the measured survey of 1880. Drag to orbit, pinch to zoom (or click the model, then scroll), switch on the layers along the bottom, or walk the nave in first person."
       }
+    },
+    {
+      "page": "3d-toda-dwelling",
+      "ledger": "web-3d-toda-dwelling",
+      "script": "toda-app",
+      "still": "assets/img/3d/3d-toda-dwelling.webp",
+      "label": "Reconstruction from published surveys. Estimated parts tagged.",
+      "title": "Toda house (ars) of the Nilgiris in 3D | Talaash Heritage",
+      "h1": "The Toda house of the Nilgiris in 3D",
+      "eyebrow": "Anthropology",
+      "crumb": [
+        "anthropology-and-tribal-india",
+        "Anthropology"
+      ],
+      "short": "Toda house of the Nilgiris",
+      "description": "Turn and cut open a 3D model of the barrel-roofed Toda house (ars) of the Nilgiri hills, built from the 1868 and 1906 accounts, with estimated parts tagged.",
+      "og_title": "The Toda house (ars) in 3D",
+      "og_description": "The half-barrel dwelling hut of the Toda people, as recorded in the 1860s and 1900s: turn it, cut it open and see what is measured and what is estimated.",
+      "lede": "The Toda people of the Nilgiri hills built their dwelling huts in the shape of half a barrel. This model is built from two published accounts: Dr J. Shortt's figures of 1868, quoted by J. W. Breeks in 1873, and W. H. R. Rivers's <i>The Todas</i> (1906). Drag to turn it, zoom with the + and − buttons (or pinch on a phone), and use Cut open to look inside.",
+      "facts": [
+        [
+          "Name",
+          "The house is called ars (Rivers 1906, p. 28)",
+          "Documented"
+        ],
+        [
+          "Shape",
+          "Shaped like half a barrel, the roof and sides projecting well beyond the front partition that holds the door (Rivers, p. 28)",
+          "Documented"
+        ],
+        [
+          "Size",
+          "Usually 3.05 m (10 ft) high, 5.49 m (18 ft) long and 2.74 m (9 ft) broad (Shortt, 1868)",
+          "Measured"
+        ],
+        [
+          "Doorway",
+          "81 cm (32 in) high and 46 cm (18 in) wide: you go in on all fours (Shortt)",
+          "Measured"
+        ],
+        [
+          "Door",
+          "A solid slab of wood, 10–15 cm (4–6 in) thick, that slides across the opening on the inside (Shortt; Rivers, pp. 28–29)",
+          "Documented"
+        ],
+        [
+          "Built of",
+          "Bamboo laid close together, fastened with rattan and thatched; the end walls of solid blocks of wood (Shortt)",
+          "Documented"
+        ],
+        [
+          "Sleeping place",
+          "Raised places called tün, on which people sleep (Rivers, p. 30); Shortt describes a clay platform about 61 cm (2 ft) high on one side",
+          "Documented"
+        ],
+        [
+          "Fireplace",
+          "On the side opposite the platform (Shortt)",
+          "Documented"
+        ],
+        [
+          "Floor",
+          "Divided into two parts by the hole in which grain is pounded (Rivers, p. 30); Shortt gives the hole as 18–23 cm (7–9 in) deep",
+          "Documented"
+        ],
+        [
+          "Seats outside",
+          "Raised seats called kwottün, usually one on either side of the door (Rivers, p. 29)",
+          "Documented"
+        ],
+        [
+          "Walls outside",
+          "Shortt: a loose-stone wall 0.6–0.9 m (2–3 ft) high round each hut. Rivers: a wall (katu) round the group of huts, with two or three openings large enough for a man but not a buffalo (pp. 24–25)",
+          "Documented"
+        ],
+        [
+          "Period",
+          "Shortt's figures are from the 1860s and Rivers's account from his research of 1901–02. The Todas live in the Nilgiri hills today, and their houses have changed since",
+          "Documented"
+        ],
+        [
+          "Curve of the roof, its projection (0.9 m here), end-wall planking, sizes of the platform, fireplace, seats and stone wall, and where things sit inside",
+          "Not given in the accounts",
+          "Estimated"
+        ],
+        [
+          "Person",
+          "1.7 m (5 ft 7 in), for scale",
+          "Illustrative"
+        ]
+      ],
+      "body": [
+        "The model follows the two accounts closely. Shortt gives the usual size of a hut and of its tiny doorway, and describes the bamboo-and-rattan frame under thatch, the end walls of solid wood, the clay sleeping platform and the fireplace opposite it. Rivers names the house (ars), its sleeping places (tün) and the seats outside the door (kwottün), and describes the half-barrel shape and the sliding door.",
+        "It shows a single dwelling only. The Toda dairies are sacred places and are not modelled, and no people are shown apart from a plain figure for scale. The accounts describe houses of the 1860s and the early 1900s; the Todas live in the Nilgiris today and their houses have changed since."
+      ],
+      "visit": "Talaash Heritage does not take groups to Toda settlements. To study India's communities and their houses and objects with an anthropologist, start with our guides, or join a museum visit focused on material culture; we arrange these on request.",
+      "visit_links": [
+        [
+          "anthropology-and-tribal-india",
+          "Anthropology and tribal India (guide)"
+        ],
+        [
+          "tribes-of-india",
+          "Tribes of India (guide)"
+        ],
+        [
+          "branches-of-anthropology",
+          "Branches of anthropology (guide)"
+        ]
+      ],
+      "sells": "anthropology-and-tribal-india",
+      "guides": [
+        "anthropology-and-tribal-india",
+        "tribes-of-india",
+        "branches-of-anthropology"
+      ],
+      "programmes": [
+        "bhopal-tribal-museum-material-culture-interpretation",
+        "national-crafts-museum-living-traditions"
+      ],
+      "sources": [
+        "W. H. R. Rivers, <i>The Todas</i> (London: Macmillan, 1906), preface and pp. 24–30 (<a href=\"https://www.gutenberg.org/ebooks/71828\" rel=\"noopener\">Project Gutenberg 71828</a>).",
+        "J. Shortt, 1868, as quoted in J. W. Breeks, <i>An Account of the Primitive Tribes and Monuments of the Nilagiris</i> (London: India Museum, 1873), chapter on the Todas, \"Mode of life\".",
+        "E. Thurston, <i>Castes and Tribes of Southern India</i>, vol. VII (Madras, 1909), \"Toda\", pp. 129–131, which quotes the same passage of Shortt."
+      ],
+      "published": "2026-12-12",
+      "app": {
+        "three": "three-r147",
+        "theme": "bj",
+        "fonts": "https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Inter:wght@400;500;600&display=swap",
+        "eyebrow": "Toda people · Nilgiri hills · Interactive 3D",
+        "heading": "The Toda house of the Nilgiris in 3D",
+        "intro": "The half-barrel dwelling hut (ars) of the Toda people, as recorded in the 1860s and in 1901–02. Drag to turn it, pinch or use + and − to zoom, and cut it open to see the sleeping platform, the fireplace and the pounding hole."
+      }
     }
   ]
 }

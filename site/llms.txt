@@ -88,6 +88,7 @@
 ## Interactive 3D models
 - [Kandariya Mahadeva Temple, Khajuraho, in 3D](https://talaash-heritage.pages.dev/3d-kandariya-mahadeva): The largest standing temple at Khajuraho, built from Cunningham's survey. Turn it, zoom in, see what is measured and what is estimated.
 - [Bhaja Caves chaitya hall (Cave 12) in 3D](https://talaash-heritage.pages.dev/3d-bhaja-chaitya): A rock-cut prayer hall near Lonavala, built from the 1880 survey: turn it, cut it open and see what is measured and what is estimated.
+- [The Toda house of the Nilgiris in 3D](https://talaash-heritage.pages.dev/3d-toda-dwelling): The half-barrel dwelling hut of the Toda people, as recorded in the 1860s and 1900s: turn it, cut it open and see what is measured and what is estimated.
 
 ## Heritage walks by city
 - [Agra](https://talaash-heritage.pages.dev/heritage-walk-in-agra)
