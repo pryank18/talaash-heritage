@@ -30,3 +30,7 @@ One episode per field of TALAASH (archaeology, linguistics, anthropology, arts, 
 ## Episode 5: the Toda house of the Nilgiris (made 12 Dec 2026, anthropology)
 - Script, caption, LinkedIn text, sources, three-check notes: 05-toda-house.md
 - Stills from the site's own model: serve site/ on localhost:8765, then `python3 toda_shoot.py` (into /tmp/claude-0/jt5/frames); `python3 toda_compose.py` (same picture-window layout as #4; numbers keep their units on one line). Fonts: Noto Sans 400/600/700 and Tiro Devanagari Sanskrit from @fontsource via `npm pack`, latin + latin-ext merged to TTF in /tmp/claude-0/fonts. Score: score/varnamala_score.py 58.5 s; acompressor, volume 19 dB, alimiter limit 0.56 level=disabled; two-pass x264 at 430 kbit/s + 64 kbit/s mono AAC (3.75 MB).
+
+## Episode 6: Bhaja Cave 12 chaitya (made 12 Dec 2026, archaeology)
+- Script, caption, LinkedIn text, sources, three-check notes: 06-bhaja.md
+- Stills from the site's own model: `python3 bhaja_shoot.py` (into /tmp/claude-0/jt6/frames; the Stupa view is blocked by a pillar in portrait, so the stupa segment uses the Nave view); `python3 bhaja_compose.py`; score 51.8 s as #5; two-pass x264 at 450 kbit/s + 64 kbit/s mono AAC (3.46 MB).
