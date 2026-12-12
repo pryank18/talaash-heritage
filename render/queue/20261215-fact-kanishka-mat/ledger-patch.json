@@ -1,0 +1,41 @@
+{
+ "_note": "Seventeenth pending patch, 12 Dec 2026 21:43 queue run. Apply after the sixteen earlier ledger-patch.json files (sorted by updated). With all seventeen: checker OK, 151 items, next Fact 024.",
+ "adds": [
+  {
+   "add_after": "tl-fact-022-word-bungalow",
+   "item": {
+    "id": "tl-fact-023-kanishka-mat",
+    "brand": "talaash",
+    "series": "fact",
+    "number": 23,
+    "field": "archaeology",
+    "title": "Fact 023: 4 words carved on a headless statue name a king (Kanishka, Mat)",
+    "status": "scheduled",
+    "slot": "2026-12-15T19:30",
+    "platforms": [
+     "instagram",
+     "facebook",
+     "linkedin"
+    ],
+    "page": "major-dynasties-of-ancient-india",
+    "topic_lock": [
+     "kanishka",
+     "kanishka statue",
+     "mat mathura"
+    ],
+    "sources": "render/queue/20261215-fact-kanishka-mat/checks.md",
+    "notes": "Tuesday evidence Fact. Built and three-checked 12 Dec 2026 21:43 run; 5 text slides, Fact badge, logo on 1 and 5, no image (Commons and museum APIs unreachable free). Caption in render/queue/20261215-fact-kanishka-mat/caption.md. LinkedIn cover-only backfill row not added (one 12:00 row a day; 15 Dec 12:00 taken)."
+   }
+  }
+ ],
+ "set": {
+  "tl-fact-022-word-bungalow": {
+   "status": "live"
+  },
+  "tl-since-when-03-harmonium": {
+   "slot": "2026-12-15",
+   "notes": "Evening slot released 12 Dec 2026 by the queue run (date-only slot, as Since When #01 and #02): no Since When episode exists (studio never started); Fact 023 took Tue 15 Dec 19:30."
+  }
+ },
+ "updated": "2026-12-12"
+}
