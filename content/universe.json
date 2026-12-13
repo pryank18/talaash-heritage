@@ -950,7 +950,7 @@
    "number": 5,
    "field": "archaeology",
    "title": "Deep Dive #5: The Daimabad bronzes and the question of their date",
-   "status": "idea",
+   "status": "ready",
    "slot": "2026-12-24T18:00",
    "collab": null,
    "platforms": [
@@ -1036,6 +1036,30 @@
    "sources": "archaeologywala project: claude/deep-dive.md; build packages on Drive › archaeologywala › Deep Dive",
    "topic_lock": [
     "sitabengra"
+   ],
+   "notes": "IG launch reel Thu 19:00 and notes carousel the following Tue 19:00 through Instagram's own scheduler; the article stays at 18:00. The launch reel goes as a Short on @archaeologywala's own YouTube channel only; the Talaash channel gets only the full-length Deep Dive video (18 Nov 2026)."
+  },
+  {
+   "id": "aw-deep-dive-09-pattanam",
+   "brand": "archaeologywala",
+   "series": "deep-dive",
+   "number": 9,
+   "field": "archaeology",
+   "title": "Deep Dive #9: Pattanam and the Muziris question",
+   "status": "idea",
+   "slot": "2027-01-21T18:00",
+   "collab": null,
+   "platforms": [
+    "website",
+    "youtube",
+    "instagram",
+    "linkedin-talaash",
+    "facebook-talaash"
+   ],
+   "page": null,
+   "sources": "archaeologywala project: claude/deep-dive.md; build packages on Drive › archaeologywala › Deep Dive",
+   "topic_lock": [
+    "pattanam"
    ],
    "notes": "IG launch reel Thu 19:00 and notes carousel the following Tue 19:00 through Instagram's own scheduler; the article stays at 18:00. The launch reel goes as a Short on @archaeologywala's own YouTube channel only; the Talaash channel gets only the full-length Deep Dive video (18 Nov 2026)."
   },
