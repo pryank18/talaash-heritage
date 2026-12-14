@@ -21,11 +21,11 @@ Throughout: small label "Reconstruction from published surveys. Estimated parts 
 ## Caption
 Jaisa Tha #5 | The Toda house of the Nilgiris, as recorded
 
-The half-barrel dwelling hut of the Toda people of the Nilgiri hills, Tamil Nadu, rebuilt in 3D from two published accounts: Dr J. Shortt's figures of 1868, quoted by J. W. Breeks in 1873, and W. H. R. Rivers's The Todas (1906), from his research of 1901–02.
+The half-barrel hut of the Toda people of the Nilgiri hills, Tamil Nadu, rebuilt in 3D from two published accounts: Dr J. Shortt's figures of 1868, quoted by J. W. Breeks in 1873, and W. H. R. Rivers's The Todas (1906), from his research of 1901–02.
 
 • Name and shape: Rivers records the house as the ars, "shaped like half a barrel", its roof and sides running well beyond the front partition that holds the door
 • Size, in Shortt's account: usually 10 ft (3.05 m) high, 18 ft (5.49 m) long and 9 ft (2.74 m) broad
-• Doorway: 32 in (81 cm) high and 18 in (46 cm) wide, so you go in on all fours; a solid slab of wood, 4 to 6 in thick, slides across it on the inside (Shortt)
+• Doorway: 32 in (81 cm) high and 18 in (46 cm) wide, so you go in on all fours; a solid slab of wood slides across it on the inside (Shortt)
 • Built of: bamboo laid close together, fastened with rattan and thatched; the end walls are solid blocks of wood (Shortt)
 • Inside: raised sleeping places called tün; Shortt describes a clay platform about 2 ft high on one side and the fireplace on the other. The floor is divided in two by the hole in which grain is pounded (Rivers); Shortt gives its depth as 7 to 9 in
 • Outside: raised seats called kwottün, usually either side of the door (Rivers), and, in Shortt's account, a loose-stone wall 2 to 3 ft high round each hut
@@ -35,7 +35,7 @@ The Todas live in the Nilgiris today; these accounts record their houses as they
 Turn the house yourself, free: talaash-heritage.pages.dev/3d-toda-dwelling
 Learn anthropology with us: talaash-heritage.pages.dev/anthropology-and-tribal-india
 
-Sources: W. H. R. Rivers, The Todas (London, 1906), preface and pp. 24–30; J. Shortt (1868), quoted in J. W. Breeks, An Account of the Primitive Tribes and Monuments of the Nilagiris (London, 1873), and in E. Thurston, Castes and Tribes of Southern India, vol. VII (1909), pp. 129–131.
+Sources: W. H. R. Rivers, The Todas (1906), preface and pp. 24–30; J. Shortt (1868), quoted in J. W. Breeks (1873).
 
 Follow Talaash Heritage
 Instagram: @talaashheritage
@@ -49,11 +49,11 @@ Website: talaash-heritage.pages.dev
 ## LinkedIn text
 Jaisa Tha #5 | The Toda house of the Nilgiris, as recorded
 
-The half-barrel dwelling hut of the Toda people of the Nilgiri hills, Tamil Nadu, rebuilt in 3D from two published accounts: Dr J. Shortt's figures of 1868, quoted by J. W. Breeks in 1873, and W. H. R. Rivers's The Todas (1906), from his research of 1901–02.
+The half-barrel hut of the Toda people of the Nilgiri hills, Tamil Nadu, rebuilt in 3D from two published accounts: Dr J. Shortt's figures of 1868, quoted by J. W. Breeks in 1873, and W. H. R. Rivers's The Todas (1906), from his research of 1901–02.
 
 • Name and shape: Rivers records the house as the ars, "shaped like half a barrel", its roof and sides running well beyond the front partition that holds the door
 • Size, in Shortt's account: usually 10 ft (3.05 m) high, 18 ft (5.49 m) long and 9 ft (2.74 m) broad
-• Doorway: 32 in (81 cm) high and 18 in (46 cm) wide, so you go in on all fours; a solid slab of wood, 4 to 6 in thick, slides across it on the inside (Shortt)
+• Doorway: 32 in (81 cm) high and 18 in (46 cm) wide, so you go in on all fours; a solid slab of wood slides across it on the inside (Shortt)
 • Built of: bamboo laid close together, fastened with rattan and thatched; the end walls are solid blocks of wood (Shortt)
 • Inside: raised sleeping places called tün; Shortt describes a clay platform about 2 ft high on one side and the fireplace on the other. The floor is divided in two by the hole in which grain is pounded (Rivers); Shortt gives its depth as 7 to 9 in
 • Outside: raised seats called kwottün, usually either side of the door (Rivers), and, in Shortt's account, a loose-stone wall 2 to 3 ft high round each hut
@@ -62,7 +62,7 @@ The Todas live in the Nilgiris today; these accounts record their houses as they
 
 The interactive 3D model is free on the Talaash Heritage website, with our guide to anthropology and tribal India.
 
-Sources: W. H. R. Rivers, The Todas (London, 1906), preface and pp. 24–30; J. Shortt (1868), quoted in J. W. Breeks, An Account of the Primitive Tribes and Monuments of the Nilagiris (London, 1873), and in E. Thurston, Castes and Tribes of Southern India, vol. VII (1909), pp. 129–131.
+Sources: W. H. R. Rivers, The Todas (1906), preface and pp. 24–30; J. Shortt (1868), quoted in J. W. Breeks (1873).
 
 Follow Talaash Heritage
 Instagram: @talaashheritage
@@ -82,3 +82,4 @@ YouTube: @talaashheritage1967
 2. Check A (claims and sources): every claim confirmed in Rivers, Breeks and Thurston; fixes: katu passage is on p. 24 (plate p. 25), so pp. 24–25; the preface dates the research funding (1901–2), not fieldwork, so "research of 1901–02"; Shortt is "J. Shortt" in both Breeks and Thurston; "half-barrel" is Rivers's word, not Shortt's.
 3. Check B (claims only, independent search, Shortt 1869 in Trans. Ethnol. Soc. also read): no claim wrong; fixes: "usually" before kwottün; Shortt says the doorway has no door or gate and is closed by a sliding slab, so the text says "a solid slab of wood slides across it".
 Left out: Shortt's "inside 8 to 15 feet square" (clashes with his 18 × 9 ft), Rivers's "by no means constant" (checked by one side only), all W. E. Marshall (1873) figures, the dairy doorway (24 × 18 in) which belongs to the dairy, not the house.
+Caption cut 14 Dec 2026 (21:43 queue run): 2,344 to 2,147 characters, by deletion only, to fit Instagram's 2,200 limit: Sources line shortened (titles, places and the Thurston reprint dropped; Thurston stays in the Sources list above), "dwelling" and the slab thickness removed. Check A re-run on the shortened caption: PASS, every claim and conversion confirmed in Rivers (Gutenberg 71828) and Breeks (archive.org dli.csl.7630), Thurston cross-checked.
