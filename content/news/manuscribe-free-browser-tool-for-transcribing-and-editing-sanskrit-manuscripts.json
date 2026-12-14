@@ -1,0 +1,37 @@
+{
+  "slug": "manuscribe-free-browser-tool-for-transcribing-and-editing-sanskrit-manuscripts",
+  "title": "Manuscribe, a free browser tool for transcribing Sanskrit manuscripts and making critical editions",
+  "dek": "Dhaval Patel's open-source Manuscribe sets a typed transcription line for line under the scan of each folio, can propose a first reading of Devanagari manuscripts, and builds a critical edition from several copies. It runs in the browser and keeps the work on the user's own computer.",
+  "body": [
+    "Dhaval Patel has announced Manuscribe, a free and open-source tool for preparing diplomatic transcriptions of manuscripts and critical editions from them, in a post to the Indology mailing list on 11 December. It was built mainly for handwritten Sanskrit manuscripts in Devanagari, though it can be used for other scripts. It runs in a web browser with no account, and its project page says nothing is uploaded: the work is kept by the browser on the user's computer, so users are urged to keep backup files outside the browser too. A copy can also be downloaded for use offline.",
+    "The PDF of a manuscript sits at the top of the screen, and the user types into a copy of the folio below it with the same blocks and number of lines, so each typed line faces its line on the scan. Its six layouts include linear pages and tripāṭha and pañcapāṭha pages, where a commentary is written above and below, or around, the main text. Sanskrit can be typed in the ITRANS, Harvard-Kyoto or SLP1 schemes and shown in Devanagari or IAST, and what the scribe did, such as deletions, additions, marginal notes and gaps, is marked with keyboard shortcuts. Transcriptions are exported as TEI XML in the Saktumiva subset or as a single web page.",
+    "Manuscribe can also read a folio side itself with models that run on the user's computer: one finds the lines, one reads Devanagari handwriting, and two optional models for Sanskrit help choose letters and put in word spaces. The full download is about 80 MB. Its proposed lines go only into empty lines and are marked as unread until the user corrects and accepts them, and letters the model was unsure of are highlighted. The guide warns that the first recogniser does well on the handwriting it was trained on and poorly on others. Users may choose to share page images with corrected text to train better models; the announcement says these are not published.",
+    "Several transcriptions of one text can then be turned into a critical edition, with collation of the witnesses, the editor's choice of readings, an apparatus, stemmatics, and output as PDF, LaTeX, TEI, Markdown or a web page. The software is released under the GNU GPL 3.0; the project's citation file lists version 0.14.3. For the Sanskrit recognition pack, the line finder, the recogniser and the language model have been under a CC BY-NC-SA 4.0 licence since 27 November, which rules out commercial use; the word spacer stays under CC BY-SA 4.0. Patel invited feature requests and bug reports, and has published video tutorials on setting it up."
+  ],
+  "category": "research",
+  "field": "sanskrit",
+  "also_fields": [
+    "linguistics",
+    "heritage"
+  ],
+  "published": "2026-12-14",
+  "sources": [
+    {
+      "title": "Manuscribe",
+      "publisher": "Manuscribe project page (GitHub Pages)",
+      "url": "https://drdhaval2785.github.io/manuscribe/"
+    },
+    {
+      "title": "Manuscribe: source code, guide and citation file",
+      "publisher": "GitHub (drdhaval2785/manuscribe)",
+      "url": "https://github.com/drdhaval2785/manuscribe"
+    },
+    {
+      "title": "[INDOLOGY] Manuscribe - Complete workflow from Witness, Manuscript OCR, Diplomatic Edition to Critical Edition",
+      "publisher": "INDOLOGY mailing list",
+      "url": "https://list.indology.info/pipermail/indology/2026-December/062710.html",
+      "date": "2026-12-11"
+    }
+  ],
+  "status": "published"
+}
