@@ -1,0 +1,29 @@
+diff --git a/content/universe.json b/content/universe.json
+index c482f51..010fb7b 100644
+--- a/content/universe.json
++++ b/content/universe.json
+@@ -2558,7 +2558,7 @@
+    "number": 4,
+    "field": "heritage",
+    "title": "Site File #4: Kanheri, how a hill was made to hold water",
+-   "status": "idea",
++   "status": "building",
+    "slot": "2026-12-27T13:00",
+    "collab": null,
+    "platforms": [
+@@ -2567,12 +2567,12 @@
+     "youtube",
+     "linkedin"
+    ],
+-   "page": null,
++   "page": "kanheri-caves-monastic-landscapes",
+    "topic_lock": [
+     "kanheri"
+    ],
+-   "sources": "To be fixed by the desk from ASI and peer-reviewed studies of the Kanheri water system; edition and pages required",
+-   "notes": "Monument, Mumbai audience. Demand about 34,000 views in 12 months; reels are mostly visits, one reel on the water system in a 20-result search (19 Nov check). No Buddha or bodhisattva figure; plain labelled shapes."
++   "sources": "Fergusson and Burgess, The Cave Temples of India (London, 1880), pp. 348-360; Luders, List of Brahmi Inscriptions, Epigraphia Indica X appendix, pp. 103-104 (Nos. 994, 996, 998, 1000); Burgess and Buhler, ASWI V (1883), p. 78 No. 11; Kielhorn, Indian Antiquary 13 (1884), p. 133",
++   "notes": "desk done 2026-12-14; 10 claims kept plus 1 Debated timeline label, 3 dropped (2020 survey measurements not independently confirmed) (render/sitefile/04-kanheri-water/checks.md). Monument, Mumbai audience. Demand about 34,000 views in 12 months; reels are mostly visits, one reel on the water system in a 20-result search (19 Nov check). No Buddha or bodhisattva figure; plain labelled shapes."
+   },
+   {
+    "id": "tl-site-file-05-kalibangan-field",
