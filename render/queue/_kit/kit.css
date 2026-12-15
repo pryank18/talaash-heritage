@@ -1,0 +1,11 @@
+@import url("https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Sanskrit:ital@0;1&display=block");
+@import url("../../house.css");
+/* Text-slide kit (16 Dec 2026): kit.js adds the rules, top line, badge, logo and divider. */
+.lg{position:absolute;right:120px;bottom:156px;width:104px;height:104px}
+.lg.top-c{right:auto;bottom:auto;top:38px;left:577px;width:96px;height:96px}
+.inv h1{font-size:72px}.inv p{font-size:40px}.cov h1{font-size:80px}
+.inv.s p{font-size:38px}.cov.s h1{font-size:74px}.cov.s p{font-size:40px}
+.url{font-size:38px!important;line-height:1.35;font-style:normal!important}
+.cov p+.url{margin-top:30px}
+.src{font-size:29px!important;margin-top:30px}
+.v{font-size:54px!important;line-height:1.5!important}
