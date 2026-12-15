@@ -809,7 +809,7 @@
    ],
    "page": null,
    "sources": "Talaash 3D studio",
-   "notes": "Added 2026-12-12 to keep four future Jaisa Tha slots after #5 was built. Rotation after #8 (arts): linguistics/Sanskrit. Heliodorus only if its 3D page is live and the letter forms come from the published plate (ASI Annual Report 1908-09) and pass the three checks; otherwise another inscription or manual with a published plate."
+   "notes": "Added 2026-12-12 to keep four future Jaisa Tha slots after #5 was built. Rotation after #8 (arts): linguistics/Sanskrit. Heliodorus only if its 3D page is live and the letter forms come from the published plate (ASI Annual Report 1908-09) and pass the three checks; otherwise another inscription or manual with a published plate. Note from the Durlabh desk, 15 Dec 2026: Durlabh #08 (Sun 10 Jan) is linguistics and takes Mon 11 and Wed 13 Jan, so this Friday's episode must not be linguistics (UNIVERSE section 10). Use a Sanskrit or other subject, or move the inscription to Fri 22 Jan (that week's Durlabh is arts)."
   },
   {
    "id": "web-3d-kandariya",
@@ -1353,7 +1353,7 @@
    "number": null,
    "field": "sanskrit",
    "title": "Durlabh #04 carousel (Wednesday Deep Story)",
-   "status": "ready",
+   "status": "scheduled",
    "slot": "2026-12-16T19:30",
    "platforms": [
     "instagram",
@@ -1362,7 +1362,7 @@
    ],
    "page": "durlabh-04-knights-tour",
    "durlabh": 4,
-   "notes": "Built 8 Dec 2026 by the Durlabh desk from the checked long read. Slides site/media/ig/20261216-durlabh-04-knights-tour-1.jpg … -8.jpg (8, in order; Deep Story badge and logo on 1, logo on 8; 1080×1350; rendered by the slide Action 5087d82, slide 5 re-rendered 9147185 to mark squares 1 and 32; all 8 checked by eye). Caption, LinkedIn text and notes: render/lectures/04-knights-tour/carousel.md (LinkedIn text has no pages.dev). Lecture line left off (no #04 video yet). Slot stays Wed 16 Dec: the Mon 14 Dec teaser is due from the Fri 11 Dec studio run and has not been held."
+   "notes": "Built 8 Dec 2026 by the Durlabh desk from the checked long read. Slides site/media/ig/20261216-durlabh-04-knights-tour-1.jpg … -8.jpg (8, in order; Deep Story badge and logo on 1, logo on 8; 1080×1350; rendered by the slide Action 5087d82, slide 5 re-rendered 9147185 to mark squares 1 and 32; all 8 checked by eye). Caption, LinkedIn text and notes: render/lectures/04-knights-tour/carousel.md (LinkedIn text has no pages.dev). Lecture line left off (no #04 video yet). Slot stays Wed 16 Dec: the Mon 14 Dec teaser is due from the Fri 11 Dec studio run and has not been held. Row 111 in the queue sheet, Ready for 16 Dec 19:30 (read 15 Dec)."
   },
   {
    "id": "tl-durlabh-05-carousel",
@@ -1371,7 +1371,7 @@
    "number": null,
    "field": "anthropology",
    "title": "Durlabh #05 carousel (Wednesday Deep Story)",
-   "status": "idea",
+   "status": "ready",
    "slot": "2026-12-23T19:30",
    "platforms": [
     "instagram",
@@ -1380,7 +1380,7 @@
    ],
    "page": "durlabh-05-sora-ittal",
    "durlabh": 5,
-   "notes": "Built by the Durlabh desk from the checked long read; caption ends with the Follow block; links the page as plain text."
+   "notes": "Built 15 Dec 2026 by the Durlabh desk from the checked long read. Slides site/media/ig/20261223-durlabh-05-sora-ittal-1.jpg … -8.jpg (8, in order; Deep Story badge and logo on 1, logo on 8; 1080×1350; rendered by the slide Action 0d86cd1; all 8 checked by eye; type only, no photographs or imitation of the paintings, by the respect rule). Caption, LinkedIn text and notes: render/lectures/05-sora-ittal/carousel.md (LinkedIn text has no pages.dev). Lecture line left off (no #05 video yet). Slot stays Wed 23 Dec: the Mon 21 Dec teaser is due from the Fri 18 Dec studio run and has not been held."
   },
   {
    "id": "tl-fact-word-shampoo",
@@ -1987,7 +1987,7 @@
    "series": "talaash-lectures",
    "number": 7,
    "field": "heritage",
-   "title": "Durlabh #07 · Regulation XIX of 1810: India's first law to protect old buildings",
+   "title": "Durlabh #07 · Regulation XIX of 1810: the heritage law that never says 'monument'",
    "status": "idea",
    "slot": "2027-01-03T12:00",
    "platforms": [
@@ -2004,7 +2004,7 @@
     "regulation-xix-1810"
    ],
    "durlabh": 7,
-   "notes": "Locked 17 Nov 2026 by the Durlabh desk. Brief: render/lectures/07-bengal-regulation-1810/brief.md. Heritage after #06 history; that week's Jaisa Tha (Fri 8 Jan) is not yet planned and must not be heritage."
+   "notes": "Locked 17 Nov 2026 by the Durlabh desk. Brief: render/lectures/07-bengal-regulation-1810/brief.md. Heritage after #06 history; that week's Jaisa Tha (Fri 8 Jan) is not yet planned and must not be heritage. Long read written and three-checked 15 Dec 2026: content/durlabh/07-bengal-regulation-1810.json (checks: render/lectures/07-bengal-regulation-1810/checks.md). Title changed from 'India's first law to protect old buildings': the text does not support that as a plain claim."
   },
   {
    "id": "tl-durlabh-06-carousel",
@@ -2814,6 +2814,49 @@
    ],
    "page": "durlabh-10-mattavilasa",
    "durlabh": 10,
+   "notes": "Built by the Durlabh desk from the checked long read; caption ends with the Follow block; links the page as plain text."
+  },
+  {
+   "id": "tl-lecture-11-kolam",
+   "brand": "talaash",
+   "series": "talaash-lectures",
+   "number": 11,
+   "field": "anthropology",
+   "title": "Durlabh #11 · The kolam: a threshold drawing with a grammar",
+   "status": "idea",
+   "slot": "2027-01-31T12:00",
+   "platforms": [
+    "youtube",
+    "website",
+    "instagram",
+    "facebook",
+    "linkedin"
+   ],
+   "page": "durlabh-11-kolam",
+   "sells": "national-crafts-museum-living-traditions",
+   "topic_lock": [
+    "kolam",
+    "pulli-kolam"
+   ],
+   "durlabh": 11,
+   "notes": "Locked 15 Dec 2026 by the Durlabh desk. Brief: render/lectures/11-kolam/brief.md. Anthropology after #10 Sanskrit; not heritage (Since When #10, Tue 2 Feb, is heritage). That week's Jaisa Tha (Fri 5 Feb) is not yet planned and must not be anthropology."
+  },
+  {
+   "id": "tl-durlabh-11-carousel",
+   "brand": "talaash",
+   "series": null,
+   "number": null,
+   "field": "anthropology",
+   "title": "Durlabh #11 carousel (Wednesday Deep Story)",
+   "status": "idea",
+   "slot": "2027-02-03T19:30",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+   ],
+   "page": "durlabh-11-kolam",
+   "durlabh": 11,
    "notes": "Built by the Durlabh desk from the checked long read; caption ends with the Follow block; links the page as plain text."
   }
  ]
