@@ -1,0 +1,32 @@
+{
+  "slug": "ut-austin-dharmashastra-library-passes-30-searchable-sanskrit-texts",
+  "title": "UT Austin's free Dharmaśāstra library now has more than 30 searchable Sanskrit texts",
+  "dek": "The University of Texas at Austin has added large medieval digests and commentaries to its online collection of Sanskrit legal and religious texts. The files are free to reuse with credit, but hardly any have been proofread.",
+  "body": [
+    "The Resource Library for Dharmaśāstra Studies at the University of Texas at Austin now offers more than 30 Sanskrit texts in searchable form, Donald R. Davis of its Department of Asian Studies told the Indology mailing list on 15 December. Dharmaśāstra is the body of Sanskrit writing on duty, ritual and law. Davis says Patrick Olivelle has led the work, and that better optical character recognition of printed editions has made it possible to include works in several volumes that run past 1,000 pages.",
+    "The root texts, among them the law codes of Manu, Yājñavalkya and Nārada, were the part of this literature that scholars could already search, through collections such as GRETIL and SARIT. What was missing, the library's page explains, was the commentaries and digests. A joint transcription of the Mitākṣarā, Vijñāneśvara's commentary on Yājñavalkya, came out in 2017, and Olivelle went on to transcribe many more during and after the Covid-19 pandemic.",
+    "The list now includes Medhātithi, Govindarāja and Kullūka on Manu, and Aparārka and Viśvarūpa on Yājñavalkya. Among the digests are four volumes of Lakṣmīdhara's Kṛtyakalpataru, Hemādri's Caturvargacintāmaṇi on gifts and vows, Devaṇabhaṭṭa's Smṛticandrikā in five volumes, and Jīmūtavāhana's Dāyabhāga on inheritance. A search tool by Harry Spier, of the Searchable Aggregate Library of Sanskrit, looks through the whole collection at once.",
+    "The editions are open educational resources under a Creative Commons CC BY-SA 4.0 licence. The page warns that hardly any of the files have been checked against their source and that errors are common, so readers should check a passage against the printed edition or a scan before citing it."
+  ],
+  "category": "research",
+  "field": "sanskrit",
+  "also_fields": [
+    "history",
+    "linguistics"
+  ],
+  "published": "2026-12-16",
+  "sources": [
+    {
+      "title": "Resource Library for Dharmaśāstra Studies",
+      "publisher": "University of Texas at Austin",
+      "url": "https://sites.utexas.edu/sanskrit/resources/dharmasastra/"
+    },
+    {
+      "title": "[INDOLOGY] Resource Library for Dharmaśāstra Studies",
+      "publisher": "INDOLOGY mailing list",
+      "url": "https://list.indology.info/pipermail/indology/2026-December/062713.html",
+      "date": "2026-12-15"
+    }
+  ],
+  "status": "published"
+}
