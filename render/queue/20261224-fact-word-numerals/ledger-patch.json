@@ -1,0 +1,9 @@
+{
+ "_note": "16 Dec 2026 21:43 queue run. Apply after the earlier patches (sorted by 'updated'). Checks: render/queue/20261224-fact-word-numerals/checks.md.",
+ "updated": "2026-12-16",
+ "adds": [
+  {"add_after": "tl-fact-026-gwalior-zero", "item": {"id": "tl-fact-027-word-numerals", "brand": "talaash", "series": "fact", "number": 27, "field": "sanskrit", "title": "Fact 027: zero, arrow, sky, earth: read a Shaka year written in words", "status": "scheduled", "slot": "2026-12-24T19:30", "platforms": ["instagram", "facebook", "linkedin"], "page": "what-is-epigraphy", "sources": "render/queue/20261224-fact-word-numerals", "notes": "Teach-a-skill. Text slides, no image. Quiz answer: Shaka 1045.", "topic_lock": ["word-numerals", "bhutasamkhya"]}},
+  {"add_after": "tl-fact-027-word-numerals", "item": {"id": "tl-fact-028-word-cheetah", "brand": "talaash", "series": "fact", "number": 28, "field": "linguistics", "title": "Fact 028: cheetah, from Hindi cītā and Sanskrit citraka (Word story)", "status": "scheduled", "slot": "2026-12-26T19:30", "platforms": ["instagram", "facebook", "linkedin"], "page": "india-s-linguistic-heritage", "sources": "render/queue/20261226-fact-word-cheetah", "notes": "Text slides, no image.", "topic_lock": ["cheetah"]}}
+ ],
+ "set": {"tl-durlabh-04-carousel": {"status": "live"}, "tl-jaisa-tha-06-bhaja": {"status": "scheduled"}}
+}

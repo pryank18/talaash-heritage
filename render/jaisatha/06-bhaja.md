@@ -22,10 +22,10 @@ Jaisa Tha #6 | Bhaja Cave 12, a rock-cut prayer hall
 The hall known as Cave 12 at Bhaja, near Lonavala in Pune district, Maharashtra, is an early Buddhist chaitya hall cut into the rock, rebuilt in 3D from the plan and section in Fergusson and Burgess's The Cave Temples of India (1880). They put it as early as 200 BCE or earlier; the 1885 Bombay Gazetteer puts the Bhaja group in about the 2nd and 1st centuries BCE.
 
 • Setting: the caves are about 400 ft (122 m) above Bhaja village, in the west face of a steep hill (Gazetteer)
-• Size: 59 ft (18.0 m) long with a semicircular apse at the back, 26 ft 8 in (8.13 m) wide and 26 ft 5 in (8.05 m) from the floor to the top of the vault. The Gazetteer gives the width as about 29 ft
-• Pillars: 27 plain octagonal shafts, 11 ft 4 in (3.45 m) high, raking inward about 5 in on each side, so that the nave is 16 ft 4 in (4.98 m) wide at their bases and 15 ft 6 in (4.72 m) at their tops; the aisles are 3 ft 5 in (1.04 m) wide
+• Size: 59 ft (18.0 m) long with a semicircular apse at the back, 26 ft 8 in (8.13 m) wide and 26 ft 5 in (8.05 m) from the floor to the top of the vault
+• Pillars: 27 plain octagonal shafts, 11 ft 4 in (3.45 m) high, raking inward about 5 in on each side
 • Vault: it rises from a narrow ledge 7 ft 5 in (2.26 m) above the pillar tops and was ribbed with teak; by 1880 the first four ribs and parts of others had given way or been pulled down
-• Stupa: 11 ft (3.35 m) across at the floor, with a drum 4 ft high, a dome 6 ft high and a two-storeyed box on top
+• Stupa: 11 ft (3.35 m) across at the floor
 • Front: four holes in the floor, mortices in the arch and about 170 pin holes in three rows on the great arch show it was of wood. None of the wooden front survives
 • No image: the 1880 and 1885 surveys record carved symbols on four pillars but no image of the Buddha
 
@@ -34,7 +34,7 @@ The 3D scenes are a reconstruction from published surveys. The wooden front is s
 Turn and walk the hall yourself, free: talaash-heritage.pages.dev/3d-bhaja-chaitya
 Explore India's Buddhist caves with us: talaash-heritage.pages.dev/buddhist-caves-in-india
 
-Sources: J. Fergusson and J. Burgess, The Cave Temples of India (London, 1880), pp. 223–226 and plate IX; Gazetteer of the Bombay Presidency, vol. XVIII, part III, Poona (Bombay, 1885), pp. 109–110.
+Sources: J. Fergusson and J. Burgess, The Cave Temples of India (1880), pp. 223–226 and plate IX; Gazetteer of the Bombay Presidency, vol. XVIII, part III, Poona (1885), pp. 109–110.
 
 Follow Talaash Heritage
 Instagram: @talaashheritage
@@ -51,10 +51,10 @@ Jaisa Tha #6 | Bhaja Cave 12, a rock-cut prayer hall
 The hall known as Cave 12 at Bhaja, near Lonavala in Pune district, Maharashtra, is an early Buddhist chaitya hall cut into the rock, rebuilt in 3D from the plan and section in Fergusson and Burgess's The Cave Temples of India (1880). They put it as early as 200 BCE or earlier; the 1885 Bombay Gazetteer puts the Bhaja group in about the 2nd and 1st centuries BCE.
 
 • Setting: the caves are about 400 ft (122 m) above Bhaja village, in the west face of a steep hill (Gazetteer)
-• Size: 59 ft (18.0 m) long with a semicircular apse at the back, 26 ft 8 in (8.13 m) wide and 26 ft 5 in (8.05 m) from the floor to the top of the vault. The Gazetteer gives the width as about 29 ft
-• Pillars: 27 plain octagonal shafts, 11 ft 4 in (3.45 m) high, raking inward about 5 in on each side, so that the nave is 16 ft 4 in (4.98 m) wide at their bases and 15 ft 6 in (4.72 m) at their tops; the aisles are 3 ft 5 in (1.04 m) wide
+• Size: 59 ft (18.0 m) long with a semicircular apse at the back, 26 ft 8 in (8.13 m) wide and 26 ft 5 in (8.05 m) from the floor to the top of the vault
+• Pillars: 27 plain octagonal shafts, 11 ft 4 in (3.45 m) high, raking inward about 5 in on each side
 • Vault: it rises from a narrow ledge 7 ft 5 in (2.26 m) above the pillar tops and was ribbed with teak; by 1880 the first four ribs and parts of others had given way or been pulled down
-• Stupa: 11 ft (3.35 m) across at the floor, with a drum 4 ft high, a dome 6 ft high and a two-storeyed box on top
+• Stupa: 11 ft (3.35 m) across at the floor
 • Front: four holes in the floor, mortices in the arch and about 170 pin holes in three rows on the great arch show it was of wood. None of the wooden front survives
 • No image: the 1880 and 1885 surveys record carved symbols on four pillars but no image of the Buddha
 
@@ -62,7 +62,7 @@ The 3D scenes are a reconstruction from published surveys. The wooden front is s
 
 The interactive 3D model is free on the Talaash Heritage website, with our guide to India's Buddhist caves.
 
-Sources: J. Fergusson and J. Burgess, The Cave Temples of India (London, 1880), pp. 223–226 and plate IX; Gazetteer of the Bombay Presidency, vol. XVIII, part III, Poona (Bombay, 1885), pp. 109–110.
+Sources: J. Fergusson and J. Burgess, The Cave Temples of India (1880), pp. 223–226 and plate IX; Gazetteer of the Bombay Presidency, vol. XVIII, part III, Poona (1885), pp. 109–110.
 
 Follow Talaash Heritage
 Instagram: @talaashheritage
@@ -80,3 +80,5 @@ YouTube: @talaashheritage1967
 1. Own check: Fergusson and Burgess (full text) read for every figure (date, 59 ft, 26 ft 5 in, 27 octagonal shafts 11 ft 4 in, 5 in rake, 7 ft 5 in ledge, 11 ft stupa, front of wood, about 170 pin holes, symbols on four pillars); the Gazetteer for 400 ft above the village, the west face, about the 2nd and 1st centuries BC, about 29 ft wide and the ribs. Conversions redone.
 2. Check A (claims and sources, both texts read in full, two Gazetteer scans): every number confirmed. Fixes applied: "rebuilt from the plan and section in Fergusson and Burgess" (not "their survey"); "as early as 200 BCE or earlier"; "about the 2nd and 1st centuries"; the 400 ft credited to the Gazetteer; "None of the wooden front survives" (the teak ribs inside are original woodwork); stupa position in the apse dropped from the caption (it is on plate IX, not in the text); Gazetteer pages 109–110 added.
 3. Check B (claims only, independent): no claim wrong; same fix on "none of the woodwork survives". Note: Fergusson and Burgess, p. 225 n. 2, record that an engineer later inserted new ribs, so some ribs seen today are 19th-century replacements; not used on screen.
+
+16 Dec: caption cut by deletion only, 2,412 to 2,140 characters, because Instagram stops at 2,200 (aisle and nave widths, the Gazetteer's width, the stupa's parts and places of publication removed; same cuts in the LinkedIn text). Check A repeated on the shortened caption: pass.
