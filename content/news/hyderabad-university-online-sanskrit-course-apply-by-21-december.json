@@ -1,0 +1,36 @@
+{
+  "slug": "hyderabad-university-online-sanskrit-course-apply-by-21-december",
+  "title": "University of Hyderabad online Sanskrit course with computational tools: apply by 21 December",
+  "dek": "Samsādhanī-Praveśikā teaches students to read Sanskrit texts with the help of software for word, sandhi and sentence analysis. It runs from January to May 2027. Applicants must have completed Class 12, and enrolment is by invitation.",
+  "body": [
+    "The University of Hyderabad is taking applications until 21 December 2026 for the January to May 2027 session of Samsādhanī-Praveśikā, an online course in learning Sanskrit using computational tools. Amba Kulkarni, a former senior professor at the university who teaches the course, announced it on the INDOLOGY mailing list on 16 December.",
+    "The course page on learnX, the university's online learning site, gives the schedule as 10 January to 15 May 2027; Kulkarni's message gives the start as 11 January. Applicants must have passed 10+2. The page says enrolment is by invitation only and links to an application form, without explaining how applicants are chosen; enrolment ends on 16 January. The language of instruction is English.",
+    "The stress is on understanding texts, with less memorising, and not only on grammar and vocabulary. The course page says the approach also revives khaṇḍānvaya and daṇḍānvaya, two older gurukula methods of learning Sanskrit verse. Students cover word formation, sandhi (sound changes where words join), samāsa (compounds) and kāraka (the roles words play in relation to the verb).",
+    "The tools, developed by the university's Department of Sanskrit Studies and at Inria in France, analyse and generate word forms, split and join sandhi, and analyse whole sentences, with links to Hindi, English and French dictionaries. Each module ends with discussion and sessions to clear doubts, and the course closes with a small project on reading original texts. Those who finish receive a certificate of completion.",
+    "The course page does not state a fee or say whether any knowledge of Sanskrit or Devanagari is expected, so applicants should ask the learnX office (learnx@uohyd.ac.in) before applying."
+  ],
+  "category": "opportunities",
+  "field": "sanskrit",
+  "also_fields": [
+    "linguistics"
+  ],
+  "published": "2026-12-17",
+  "place": "Online (University of Hyderabad)",
+  "event_start": "2027-01-10",
+  "event_end": "2027-05-15",
+  "deadline": "2026-12-21",
+  "sources": [
+    {
+      "title": "Samsādhanī - Praveśikā: Learning Sanskrit Using Computational Tools (January to May 2027)",
+      "publisher": "learnX, University of Hyderabad",
+      "url": "https://learnx.uohyd.ac.in/courses/course-v1:Uoh+IoE102+2027_Jan-May/about"
+    },
+    {
+      "title": "[INDOLOGY] Samsaadhanii Praveshika: Learning Sanskrit using Computational Tools, Registration is open now",
+      "publisher": "INDOLOGY mailing list",
+      "url": "https://list.indology.info/pipermail/indology/2026-December/062722.html",
+      "date": "2026-12-16"
+    }
+  ],
+  "status": "published"
+}
