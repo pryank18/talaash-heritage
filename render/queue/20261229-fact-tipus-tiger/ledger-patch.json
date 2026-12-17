@@ -1,0 +1,28 @@
+{
+ "_note": "17 Dec 2026 21:43 queue run. Apply after the earlier patches (sorted by 'updated'). Checks: checks.md in this folder.",
+ "updated": "2026-12-17",
+ "adds": [
+  {
+   "add_after": "tl-fact-028-word-cheetah",
+   "item": {
+    "id": "tl-fact-029-tipus-tiger",
+    "brand": "talaash",
+    "series": "fact",
+    "number": 29,
+    "field": "arts",
+    "title": "Fact 029: what broke Tipu's Tiger in the war? The museum's file points to two carpenters",
+    "status": "scheduled",
+    "slot": "2026-12-29T19:30",
+    "platforms": ["instagram", "facebook", "linkedin"],
+    "page": "heritage-walk-in-mysuru",
+    "sources": "render/queue/20261229-fact-tipus-tiger",
+    "notes": "Object Fact. Text slides, no image.",
+    "topic_lock": ["tipus-tiger"]
+   }
+  }
+ ],
+ "set": {
+  "tl-fact-024-mughal-coin-date": {"status": "live"},
+  "tl-since-when-05-samosa": {"slot": "2026-12-29"}
+ }
+}
