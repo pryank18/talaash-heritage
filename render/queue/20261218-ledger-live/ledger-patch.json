@@ -1,0 +1,9 @@
+{
+ "_note": "18 Dec 2026 21:43 queue run. No build. Jaisa Tha #5 Posted 18 Dec 19:36 with IG, FB and LinkedIn ids (sheet row 119). Durlabh #05 teaser released from Mon 21 Dec 19:30: that slot already has the checked, Ready careers row 124 (Charles Wallace), queued 15 Dec, and the teaser was finished 18 Dec, 3 days before its slot (docs/UNIVERSE.md 7-day rule: the slot keeps the normal checked post and the piece moves to the next free slot of its series). The two items clashed and check_universe.py failed.",
+ "updated": "2026-12-18",
+ "adds": [],
+ "set": {
+  "tl-jaisa-tha-05-anthropology": {"status": "live"},
+  "tl-durlabh-05-teaser": {"slot": null, "notes": "Built 18 Dec 2026 by the lecture studio from Part 1 of the checked lecture. Media for Instagram, Facebook and LinkedIn: site/media/ig/durlabh-05-teaser-meta.mp4 (43 s, 1080×1920, silent text-only Meta cut, no cloned voice: column N = Not needed). Caption and LinkedIn text: render/lectures/05-sora-ittal/teaser.md (## Caption, ## LinkedIn text; LinkedIn text has no pages.dev). The voiced durlabh-05-teaser.mp4 is YouTube Short 1 only (shorts.md). No photographs or drawings of the paintings. SLOT RELEASED 18 Dec by the 21:43 queue run: Mon 21 Dec 19:30 keeps the Ready careers row 124 (7-day rule). Next free Monday is 28 Dec 19:30; the queue run that fills Sun 27 Dec may give it that slot after tools/reel_qc.py passes and the caption checks (length under 2,150, Follow block, no link in bio), and must then decide whether 28 Dec still carries a careers post elsewhere in the week."}
+ }
+}
