@@ -18,3 +18,15 @@ Changes made (keep only what both confirm):
 - Respect: no rites in detail, nothing secret, no people or villages named beyond Patel's region name, no photographs (stated on the page).
 
 For the lecture studio: no photographs of ittal/idital or of Saora painting for sale (copyright audit 15 Nov and respect rules). Plain labelled shapes and typeset names only; no drawn imitations of the style.
+
+## Lecture script checks, 18 Dec 2026 (script.md, slide text, youtube.md, teaser.md, shorts.md)
+1. Own check: every spoken and on-screen line traced to the long read and, through it, to Patel 2005 and Rath, Zhimo and Kipgen 2024 (quotations above). No claim added beyond the long read except framing ("Durlabh means rare") and the try-it-yourself suggestion.
+2. Subagent A (with sources; opened Patel 2005, Rath et al. 2024 and the De Gruyter page in full; CUP, PVTG list and OUP pages blocked, checked against this log): all claims confirmed except: WRONG, hook "none of it was made to be admired" (not in the long read; Patel stresses the paintings' aesthetic sense); PROBABLY WRONG, Rath et al. page range 140–160 (first printed header is 140, so the title page is likely 139); the Vitebsky 2017 paraphrase shortened (blurb also has "rejecting the worldview of their ancestors"). 'The Art of the Ikon' p. 182 not reopened (rests on the HU Berlin table of contents above).
+3. Subagent B (no sources; searched independently): nothing disproved. Wording points: Patel's words are "the pets of Goddess earth" (script and long read paraphrase without quotation marks: kept); "barrier" (p. 145) and "confinement" (p. 146) both in Rath et al. (kept "confinement"); the 2024 paper's online copy carries no licence statement, so say "available online", not "free"; walls sometimes bamboo and wood plastered with mud (not needed). Confirmed the HU Berlin table of contents for 'The Art of the Ikon', p. 182, and the UCP description wording.
+
+Changes (also made in content/durlabh/05-sora-ittal.json where the text is shared):
+- Hook now "It was made for the gods and the ancestors. It had work to do."
+- Rath et al. page range dropped everywhere (sources slide, YouTube description, long read source entry) until the journal's contents page confirms it.
+- Vitebsky 2017 line keeps "rejecting the worldview of their ancestors".
+- Rath et al. 2024 "also available online" (script and long read), not "free".
+- Respect: no rite described beyond the purpose names in the long read; no photographs, no drawings of the paintings; the Jananglasum slide uses five blank labelled boxes.
