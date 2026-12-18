@@ -32,3 +32,20 @@ Facebook: facebook.com/109410924674841
 LinkedIn: linkedin.com/company/talaashheritage
 YouTube: @talaashheritage1967
 Website: talaash-heritage.pages.dev
+
+## Chapters as uploaded (18 Dec 2026)
+Part 1 (GxcegB4gn9Q, 3:58):
+0:00 Introduction
+0:26 Chapter 1: An aeroplane on a mud wall
+1:15 Chapter 2: Who the Sora are
+2:16 Chapter 3: What the paintings are called, and what they were for
+3:43 Sources and where to go next
+
+Part 2 (yYT8NnqSZvM, 5:42):
+0:00 Introduction
+0:13 Chapter 4: How we know: the shaman and the reader
+1:23 Chapter 5: Reading a wall
+2:22 Chapter 6: What anthropologists made of it
+3:14 Chapter 7: What is debated
+4:36 Try it yourself and where to go deeper
+5:27 Sources and where to go next

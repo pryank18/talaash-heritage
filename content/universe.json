@@ -1225,8 +1225,8 @@
     "sora-ittal",
     "saora-painting"
    ],
-   "status": "building",
-   "notes": "Brief: render/lectures/05-sora-ittal/brief.md. Respect rules: published ethnography only, no rites, no identifiable people. Long read written and three-checked 1 Dec 2026: content/durlabh/05-sora-ittal.json (title 'A house within a house: the wall paintings of the Sora'; checks: render/lectures/05-sora-ittal/checks.md).",
+   "status": "scheduled",
+   "notes": "Brief: render/lectures/05-sora-ittal/brief.md. Respect rules: published ethnography only, no rites, no identifiable people. Long read written and three-checked 1 Dec 2026: content/durlabh/05-sora-ittal.json (title 'A house within a house: the wall paintings of the Sora'; checks: render/lectures/05-sora-ittal/checks.md). Lecture studio 18 Dec 2026: English narration (F5-TTS v1 Base clone of Pryank's voice from the kit's ref24s.wav, 16 steps; likeness 0.837 / 0.843 on the finished parts against that clip, wespeaker; every slide's narration transcribed back with Whisper small.en, English words match, only Sora names and spellings vary). Parts 3:58 and 5:42 (9:40 in all). Script render/lectures/05-sora-ittal/script.md; YouTube texts youtube.md; script checks appended to checks.md (four fixes, also made in the long read: hook, Rath et al. page range dropped, Vitebsky 2017 wording, 'available online'). Podcast MP3 site/media/podcast/durlabh-05-sora-ittal.mp3 (9:39). Teaser two cuts and Short 2 built (teaser.md, shorts.md). Parts uploaded PRIVATE, embeddable, no publishAt, altered-content declared (read back 16:43 IST 18 Dec): Part 1 GxcegB4gn9Q (3:58, processed), Part 2 yYT8NnqSZvM (5:42, processing). The Sunday review makes them public.",
    "brand": "talaash",
    "series": "talaash-lectures",
    "platforms": [
@@ -1236,7 +1236,11 @@
     "facebook",
     "linkedin"
    ],
-   "durlabh": 5
+   "durlabh": 5,
+   "youtube": [
+    "GxcegB4gn9Q",
+    "yYT8NnqSZvM"
+   ]
   },
   {
    "id": "tl-durlabh-01-carousel",
@@ -1345,6 +1349,24 @@
    "page": "durlabh-04-knights-tour",
    "durlabh": 4,
    "notes": "Built 11 Dec 2026 by the lecture studio from Part 1 of the checked lecture. Media for Instagram, Facebook and LinkedIn: site/media/ig/durlabh-04-teaser-meta.mp4 (46 s, 1080×1920, silent text-only Meta cut, no cloned voice: column N = Not needed). Caption and LinkedIn text: render/lectures/04-knights-tour/teaser.md (## Caption, ## LinkedIn text; LinkedIn text has no pages.dev). The voiced durlabh-04-teaser.mp4 is YouTube Short 1 only (shorts.md)."
+  },
+  {
+   "id": "tl-durlabh-05-teaser",
+   "brand": "talaash",
+   "series": null,
+   "number": null,
+   "field": "anthropology",
+   "title": "Durlabh #05 teaser reel (Monday main post)",
+   "status": "ready",
+   "slot": "2026-12-21T19:30",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+   ],
+   "page": "durlabh-05-sora-ittal",
+   "durlabh": 5,
+   "notes": "Built 18 Dec 2026 by the lecture studio from Part 1 of the checked lecture. Media for Instagram, Facebook and LinkedIn: site/media/ig/durlabh-05-teaser-meta.mp4 (43 s, 1080×1920, silent text-only Meta cut, no cloned voice: column N = Not needed). Caption and LinkedIn text: render/lectures/05-sora-ittal/teaser.md (## Caption, ## LinkedIn text; LinkedIn text has no pages.dev). The voiced durlabh-05-teaser.mp4 is YouTube Short 1 only (shorts.md). No photographs or drawings of the paintings."
   },
   {
    "id": "tl-durlabh-04-carousel",
