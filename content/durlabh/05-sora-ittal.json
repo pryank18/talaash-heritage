@@ -150,5 +150,10 @@
   ],
   "youtube": [],
   "video_public": false,
-  "check_log": "render/lectures/05-sora-ittal/checks.md"
+  "check_log": "render/lectures/05-sora-ittal/checks.md",
+  "audio": {
+    "file": "media/podcast/durlabh-05-sora-ittal.mp3",
+    "bytes": 4055449,
+    "seconds": 579
+  }
 }
