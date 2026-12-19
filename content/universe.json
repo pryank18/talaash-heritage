@@ -705,13 +705,29 @@
    "notes": "YouTube Short 3y6Q9MkLQ_M (public, embeddable, upload processed, no publishAt, category 27; read back through the YouTube API 12 Dec 2026 13:22 IST). Description = the Instagram caption with the programme link tagged utm_campaign=jaisa-tha-04. Uploaded by the 3D studio through a temporary Make scenario; temporary scenarios, data store and data structure deleted; poster 6534359 off only about 13:20-13:22 IST (outside every window), reactivated and confirmed active; 6451677 untouched."
   },
   {
+   "id": "tl-jaisa-tha-05-toda-house-short",
+   "brand": "talaash",
+   "series": null,
+   "number": null,
+   "field": "anthropology",
+   "title": "Jaisa Tha #5 YouTube Short: the Toda house of the Nilgiris",
+   "status": "live",
+   "slot": "2026-12-19T13:10",
+   "platforms": [
+    "youtube"
+   ],
+   "page": "anthropology-and-tribal-india",
+   "sources": "site/media/ig/jaisatha-05-toda-house.mp4; caption from render/jaisatha/05-toda-house.md (## Caption), as posted in queue row 119",
+   "notes": "YouTube Short nHW8q9XxHng (public, embeddable, upload status uploaded, no publishAt, category 27; read back through the YouTube API 19 Dec 2026 13:10 IST). Description = the Instagram caption with the programme link tagged utm_campaign=jaisa-tha-05. Uploaded by the 3D studio through a temporary Make scenario (deleted); poster 6534359 off only about 13:09-13:11 IST (outside every window), reactivated and confirmed active; 6451677 untouched."
+  },
+  {
    "id": "tl-jaisa-tha-05-anthropology",
    "brand": "talaash",
    "series": "jaisa-tha",
    "number": 5,
    "field": "anthropology",
    "title": "Jaisa Tha #5: The Toda house of the Nilgiris, as recorded",
-   "status": "ready",
+   "status": "live",
    "slot": "2026-12-18T19:30",
    "platforms": [
     "instagram",
@@ -726,7 +742,7 @@
     "toda-house"
    ],
    "sources": "render/3d/toda-dwelling-sources.md (three checks done 12 Nov 2026; use only the Kept list)",
-   "notes": "built 2026-12-12; caption in render/jaisatha/05-toda-house.md (## Caption; ## LinkedIn text has no pages.dev); media site/media/ig/jaisatha-05-toda-house.mp4 (58.5 s, 1080x1920, 3.75 MB, sha256 27df70a7703b); tools/reel_qc.py --3d PASS (render/jaisatha/score/jaisatha-05-toda-house.qc.json: -14.1 LUFS, -1.5 dBTP, both logos on all 58 sampled frames); edgecheck 0 of 1,754 frames; one frame per second read back from the final file against the checked text. Three checks 12 Dec: own check with Rivers (Gutenberg 71828) and Breeks 1873 in full text; check A confirmed every claim against Rivers, Breeks and Thurston vol. VII, then re-read the final on-screen text and caption (three attribution fixes applied); check B (independent, also Shortt 1869) found no claim wrong. Social launch of the 3D page 3d-toda-dwelling; end card and caption name it and anthropology-and-tribal-india. No voice, no synthetic voice, non-photorealistic plain shapes, no people other than a plain scale figure, dairies not shown. Earlier: Topic chosen 2026-12-05 by the 3D studio: the barrel-roofed Toda dwelling (ars), dwelling only, no dairies, no people, period stated (Shortt c. 1868 figures, Rivers fieldwork 1901-02; the Todas live in the Nilgiris today). Social launch of the 3D page 3d-toda-dwelling (web-3d-toda-dwelling, slot 14 Dec), so the page is built first and the reel shoots from it, as with Kandariya. No Toda or Nilgiri post on either account in the last 30 days (queue sheet read 5 Dec). Not built on 5 Dec: this run built #4 and the #3 Short; the next 3D studio run (Sat 12 Dec) builds the page and this reel, re-opening Rivers (Gutenberg 71828) and Breeks for the reel text."
+   "notes": "19 Dec 2026: posted on Instagram 18 Dec 19:36 (queue row 119 Posted, per the 18 Dec 21:43 queue run); YouTube Short nHW8q9XxHng (ledger tl-jaisa-tha-05-toda-house-short). built 2026-12-12; caption in render/jaisatha/05-toda-house.md (## Caption; ## LinkedIn text has no pages.dev); media site/media/ig/jaisatha-05-toda-house.mp4 (58.5 s, 1080x1920, 3.75 MB, sha256 27df70a7703b); tools/reel_qc.py --3d PASS (render/jaisatha/score/jaisatha-05-toda-house.qc.json: -14.1 LUFS, -1.5 dBTP, both logos on all 58 sampled frames); edgecheck 0 of 1,754 frames; one frame per second read back from the final file against the checked text. Three checks 12 Dec: own check with Rivers (Gutenberg 71828) and Breeks 1873 in full text; check A confirmed every claim against Rivers, Breeks and Thurston vol. VII, then re-read the final on-screen text and caption (three attribution fixes applied); check B (independent, also Shortt 1869) found no claim wrong. Social launch of the 3D page 3d-toda-dwelling; end card and caption name it and anthropology-and-tribal-india. No voice, no synthetic voice, non-photorealistic plain shapes, no people other than a plain scale figure, dairies not shown. Earlier: Topic chosen 2026-12-05 by the 3D studio: the barrel-roofed Toda dwelling (ars), dwelling only, no dairies, no people, period stated (Shortt c. 1868 figures, Rivers fieldwork 1901-02; the Todas live in the Nilgiris today). Social launch of the 3D page 3d-toda-dwelling (web-3d-toda-dwelling, slot 14 Dec), so the page is built first and the reel shoots from it, as with Kandariya. No Toda or Nilgiri post on either account in the last 30 days (queue sheet read 5 Dec). Not built on 5 Dec: this run built #4 and the #3 Short; the next 3D studio run (Sat 12 Dec) builds the page and this reel, re-opening Rivers (Gutenberg 71828) and Breeks for the reel text."
   },
   {
    "id": "tl-jaisa-tha-06-bhaja",
