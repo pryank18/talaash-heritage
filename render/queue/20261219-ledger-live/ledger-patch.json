@@ -1,0 +1,9 @@
+{
+ "_note": "19 Dec 2026 21:43 queue run. No build. Fact 025 loot Posted 19 Dec 19:35 with IG and FB (sheet row 121; LinkedIn via cover-only row 132, 20 Dec 12:00). Clash fixed: the pending universe-review patch of 13 Dec adds tl-jaisa-tha-10-sisupalgarh as #10 on Fri 22 Jan 19:30, and the 3D studio's direct edit of universe.json on 19 Dec (2c335a3) gave #10 and the same slot to tl-jaisa-tha-10-linguistics (Heliodorus), unaware of the patch. With all patches applied, check_universe.py crashed on the tie. The 3D studio's newer field rotation keeps #10; Sisupalgarh (idea, archaeology) moves to #11, Fri 29 Jan 19:30, after a linguistics episode, so still no two archaeology episodes in a row. The id keeps its old name.",
+ "updated": "2026-12-19",
+ "adds": [],
+ "set": {
+  "tl-fact-025-word-loot": {"status": "live"},
+  "tl-jaisa-tha-10-sisupalgarh": {"number": 11, "slot": "2027-01-29T19:30", "title": "Jaisa Tha #11: Sisupalgarh, the gates of an early historic city (idea)"}
+ }
+}
