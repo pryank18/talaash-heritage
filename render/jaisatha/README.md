@@ -34,3 +34,7 @@ One episode per field of TALAASH (archaeology, linguistics, anthropology, arts, 
 ## Episode 6: Bhaja Cave 12 chaitya (made 12 Dec 2026, archaeology)
 - Script, caption, LinkedIn text, sources, three-check notes: 06-bhaja.md
 - Stills from the site's own model: `python3 bhaja_shoot.py` (into /tmp/claude-0/jt6/frames; the Stupa view is blocked by a pillar in portrait, so the stupa segment uses the Nave view); `python3 bhaja_compose.py`; score 51.8 s as #5; two-pass x264 at 450 kbit/s + 64 kbit/s mono AAC (3.46 MB).
+
+## Episode 7: Nahr-i-Bihisht, Red Fort (made 19 Dec 2026, heritage)
+- Script, caption, LinkedIn text, sources, three-check notes: 07-nahr-i-bihisht.md
+- No site model exists for this subject, so the scene is a standalone three.js r158 page: `python3 nahr_shoot.py` copies nahr_scene.html and the vendored three.min.js to /tmp/claude-0/jt7 and writes the stills; `python3 nahr_compose.py` (same picture-window layout as #4–#6); score score/varnamala_score.py at 56.75 s; acompressor, volume 19 dB, alimiter limit 0.56 level=disabled; two-pass x264 at 430 kbit/s + 64 kbit/s mono AAC (3.64 MB).

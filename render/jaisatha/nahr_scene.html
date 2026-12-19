@@ -1,0 +1,154 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head>
+<body><script src="three.min.js"></script><script>
+// Jaisa Tha #7: Nahr-i-Bihisht, Red Fort, Delhi. Plain shapes only, not to scale.
+// Documented (Hearn 1906; ICOMOS 2007): a row of river-terrace pavilions joined by one water channel; a canal entering
+// by a bastion at an angle of the fort; the Hall of Private Audience with 32 pillars and a marble channel under slabs;
+// a screen across the channel in the Khas Mahal; a lotus over which water fell into a shallow basin in the Rang Mahal;
+// the Hayat Bakhsh garden with the Bhadon pavilion (water over shelving slabs) and the Sawan pavilion (a smaller stream).
+// Estimated: every size, spacing and position; the course of the channel between pavilions; the position of the bastion.
+// Not drawn: carvings, inlay, the screen's motifs, people, furnishings.
+const P = new URLSearchParams(location.search);
+const SCENE = P.get('s') || 'hero';
+const W = 1080, H = 1920;
+const R = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true});
+R.setSize(W, H); R.setPixelRatio(1);
+R.outputColorSpace = THREE.SRGBColorSpace; R.toneMapping = THREE.ACESFilmicToneMapping; R.toneMappingExposure = 1.0;
+document.body.appendChild(R.domElement);
+const S = new THREE.Scene();
+const cam = new THREE.PerspectiveCamera(34, W / H, 0.1, 800);
+
+const sky = document.createElement('canvas'); sky.width = 4; sky.height = 512;
+const g = sky.getContext('2d'); const gr = g.createLinearGradient(0, 0, 0, 512);
+gr.addColorStop(0, '#1f2636'); gr.addColorStop(0.6, '#40404a'); gr.addColorStop(1, '#6d5646');
+g.fillStyle = gr; g.fillRect(0, 0, 4, 512);
+const skyT = new THREE.CanvasTexture(sky); skyT.colorSpace = THREE.SRGBColorSpace; S.background = skyT;
+
+S.add(new THREE.HemisphereLight(0xe2e8f4, 0x55463a, 1.15));
+const sun = new THREE.DirectionalLight(0xffdcb0, 2.1); sun.position.set(-30, 40, 25); S.add(sun);
+const fill = new THREE.DirectionalLight(0x9fb4d8, 0.55); fill.position.set(30, 12, -20); S.add(fill);
+
+const M = (c, o = {}) => new THREE.MeshStandardMaterial(Object.assign({color: c, roughness: 0.85, metalness: 0, side: THREE.DoubleSide}, o));
+const MARBLE = M(0xe9e4da), MARBLE2 = M(0xd8d2c6), STONE = M(0x9b4a3a), GROUND = M(0x6b6355), GRASS = M(0x5c7444);
+const WATER = M(0x3f86b8, {roughness: 0.25, metalness: 0.1, emissive: 0x0d2a40, emissiveIntensity: 0.35});
+const box = (w, h, d, mat, x, y, z) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat); m.position.set(x, y + h / 2, z); S.add(m); return m; };
+
+// x runs along the river terrace (north = -x, south = +x); the river is on +z.
+// ground, terrace and river wall
+box(260, 0.5, 200, GROUND, 0, -0.5, -40);
+box(130, 4, 30, M(0xb7ad9c), -5, 0, 0);            // raised terrace
+box(130, 9, 3, STONE, -5, -5, 16);                    // river wall (below the terrace)
+const river = new THREE.Mesh(new THREE.PlaneGeometry(400, 140), M(0x2f5e78, {roughness: 0.3, emissive: 0x0a1e2c, emissiveIntensity: 0.3}));
+river.rotation.x = -Math.PI / 2; river.position.set(0, -4.6, 88); S.add(river);
+const TY = 4; // terrace top
+
+// the channel: one strip along the terrace
+const CH = 1.4;
+function channel(x0, x1, z = 0) {
+  box(x1 - x0, 0.66, CH + 0.6, MARBLE2, (x0 + x1) / 2, TY, z);
+  box(x1 - x0, 0.06, CH, WATER, (x0 + x1) / 2, TY + 0.64, z);
+}
+
+// pavilion: plain floor, pillars, flat roof
+function pavilion(cx, w, d, h, nx, nz, opts = {}) {
+  box(w, 0.6, d, MARBLE, cx, TY, 0);
+  const pts = [];
+  for (let i = 0; i < nx; i++) for (let j = 0; j < nz; j++) {
+    if (i > 0 && i < nx - 1 && j > 0 && j < nz - 1) continue;
+    pts.push([cx - w / 2 + 0.8 + i * (w - 1.6) / (nx - 1), -d / 2 + 0.8 + j * (d - 1.6) / (nz - 1)]);
+  }
+  if (!opts.noPillars) for (const [x, z] of pts) box(0.7, h, 0.7, MARBLE, x, TY + 0.6, z);
+  if (!opts.noRoof) box(w + 0.8, 0.9, d + 0.8, MARBLE2, cx, TY + 0.6 + h, 0);
+  return pts.length;
+}
+
+// Shah Burj-side corner bastion at the north end (position estimated) and the canal reaching it
+const bast = new THREE.Mesh(new THREE.CylinderGeometry(7, 8, 16, 8), STONE); bast.position.set(-72, 3, 10); S.add(bast);
+box(3, 0.4, 70, M(0x6a6152), -72, -0.3, -40);          // canal bank
+box(2, 0.12, 70, WATER, -72, -0.15, -40);              // canal (from outside, inland side)
+box(2, 0.12, 8, WATER, -72, 11.1, 6);                  // water carried into the bastion top (form estimated)
+channel(-66, 40);
+
+// pavilions along the row (all sizes and spacing estimated)
+pavilion(-52, 14, 16, 6, 4, 4, {});                    // baths (plain block)
+// Hall of Private Audience: 12 pillars round the central room and 20 round the verandah = 32 (layout estimated)
+const DK = -30;
+box(24, 0.6, 16, MARBLE, DK, TY, 0);
+let nP = 0;
+function ring(cx, w, d, nx, nz) {
+  for (let i = 0; i < nx; i++) for (let j = 0; j < nz; j++) {
+    if (i > 0 && i < nx - 1 && j > 0 && j < nz - 1) continue;
+    box(0.75, 7, 0.75, MARBLE, cx - w / 2 + i * w / (nx - 1), TY + 0.6, -d / 2 + j * d / (nz - 1)); nP++;
+  }
+}
+ring(DK, 22, 14, 7, 5);   // verandah: 7+7+3+3 = 20
+ring(DK, 13, 7, 4, 4);    // central room: 4+4+2+2 = 12
+box(25, 1, 17, MARBLE2, DK, TY + 7.6, 0);
+// marble slabs over the channel in the hall, cut away over half its length to show the water beneath
+for (let k = 0; k < 6; k++) box(1.6, 0.14, CH + 0.5, M(0xf2eee6), DK - 11 + k * 1.8, TY + 0.72, 0);
+
+// Khas Mahal with the screen across the channel (no motifs drawn)
+const KM = -6;
+pavilion(KM, 18, 16, 6.5, 5, 4);
+box(0.25, 4.2, CH + 2.2, M(0xf4f1ea, {transparent: true, opacity: 0.92}), KM - 3, TY + 0.6, 0);
+
+// Rang Mahal: shallow basin, a plain lotus shape at its centre (petals as plain lobes; no carving)
+const RM = 18;
+pavilion(RM, 22, 18, 6.5, 6, 4);
+box(6.4, 0.18, 6.4, MARBLE2, RM, TY + 0.6, 0);
+box(5.8, 0.06, 5.8, WATER, RM, TY + 0.72, 0);
+const lotus = new THREE.Group(); lotus.position.set(RM, TY + 0.8, 0); S.add(lotus);
+const disc = new THREE.Mesh(new THREE.CylinderGeometry(0.55, 0.7, 0.35, 24), MARBLE); disc.position.y = 0.18; lotus.add(disc);
+for (let i = 0; i < 8; i++) { const a = i / 8 * Math.PI * 2; const p = new THREE.Mesh(new THREE.SphereGeometry(0.45, 16, 8), MARBLE); p.scale.set(1.2, 0.35, 0.6); p.position.set(Math.cos(a) * 0.95, 0.12, Math.sin(a) * 0.95); p.rotation.y = -a; lotus.add(p); }
+
+// further pavilion to the south (plain block, unnamed)
+pavilion(36, 12, 14, 5.5, 4, 4);
+
+// Hayat Bakhsh garden inland of the northern pavilions (size about 500 ft square, drawn not to scale)
+const GX = -44, GZ = -46, GS = 44;
+box(GS, 0.2, GS, GRASS, GX, -0.1, GZ);
+box(GS, 0.25, 2.4, M(0xb9b0a0), GX, 0.05, GZ); box(2.4, 0.25, GS, M(0xb9b0a0), GX, 0.05, GZ);
+box(GS, 0.12, 1.0, WATER, GX, 0.32, GZ); box(1.0, 0.12, GS, WATER, GX, 0.32, GZ);
+box(GS + 2, 3, 1.2, STONE, GX, 0, GZ - GS / 2 - 0.6); box(GS + 2, 3, 1.2, STONE, GX, 0, GZ + GS / 2 + 0.6);
+box(1.2, 3, GS, STONE, GX - GS / 2 - 0.6, 0, GZ);
+// Bhadon pavilion: basin with shelving slabs, water in sheets (fed from the canal behind)
+const BH = new THREE.Group(); BH.position.set(GX - GS / 2 + 5, 0, GZ); S.add(BH);
+function smallPav(grp) {
+  const add = (w, h, d, mat, x, y, z) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat); m.position.set(x, y + h / 2, z); grp.add(m); };
+  add(8, 0.5, 9, MARBLE, 0, 0, 0);
+  for (const [x, z] of [[-3.4, -4], [3.4, -4], [-3.4, 4], [3.4, 4]]) add(0.6, 5, 0.6, MARBLE, x, 0.5, z);
+  add(8.6, 0.7, 9.6, MARBLE2, 0, 5.5, 0);
+  return add;
+}
+const addB = smallPav(BH);
+const slab = new THREE.Mesh(new THREE.BoxGeometry(3.2, 0.2, 6), MARBLE2); slab.rotation.z = -0.5; slab.position.set(-1.6, 1.8, 0); BH.add(slab);
+const sheet = new THREE.Mesh(new THREE.BoxGeometry(3.2, 0.06, 5.6), WATER); sheet.rotation.z = -0.5; sheet.position.set(-1.5, 1.95, 0); BH.add(sheet);
+addB(4, 0.3, 6.4, MARBLE2, 1.4, 0.5, 0); addB(3.6, 0.08, 6, WATER, 1.4, 0.75, 0);
+// Sawan pavilion on the opposite side: a channel and a smaller stream
+const SW = new THREE.Group(); SW.position.set(GX + GS / 2 - 5, 0, GZ); SW.rotation.y = Math.PI; S.add(SW);
+const addS = smallPav(SW);
+addS(0.9, 0.15, 6, WATER, 0.5, 0.55, 0);
+const stream = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.12, 3.2, 8), WATER); stream.position.set(-1.6, 2.2, 0); SW.add(stream);
+
+// scale figure: a plain 1.7 m post with a disc head
+function figure(x, z) { box(0.45, 1.45, 0.3, M(0x2c2a2e), x, TY + 0.6, z); const hd = new THREE.Mesh(new THREE.SphereGeometry(0.13, 12, 8), M(0x2c2a2e)); hd.position.set(x, TY + 0.6 + 1.58, z); S.add(hd); }
+figure(KM + 4, 3);
+
+// cameras
+const C = {
+  hero:   [[48, 66, 70], [-22, 0, -12], 36],
+  row:    [[-63, 7.2, 0.9], [30, 4.6, 0], 46],
+  canal:  [[-28, 34, -66], [-70, 3, -8], 40],
+  diwan:  [[DK + 24, 21, 30], [DK, TY + 3, 0], 40],
+  screen: [[KM + 10, 9, 6.5], [KM - 3, TY + 1.2, 0], 44],
+  rang:   [[RM + 7, 11, 8], [RM, TY + 0.6, 0], 38],
+  garden: [[GX + 58, 42, GZ + 12], [GX - 2, 0, GZ], 38],
+  plan:   [[-16, 200, -12], [-16, 0, -12], 40],
+};
+const [pos, tgt, fov] = C[SCENE];
+if (SCENE === 'plan') cam.up.set(-1, 0, 0);
+cam.fov = fov; cam.position.set(...pos); cam.lookAt(...tgt); cam.updateProjectionMatrix();
+R.render(S, cam);
+window.PILLARS = nP;
+window.DONE = true;
+</script></body></html>

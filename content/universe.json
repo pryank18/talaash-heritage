@@ -773,7 +773,7 @@
    "number": 7,
    "field": "heritage",
    "title": "Jaisa Tha #7: Nahr-i-Bihisht, the water channel of the Red Fort palaces",
-   "status": "idea",
+   "status": "ready",
    "slot": "2027-01-01T19:30",
    "platforms": [
     "instagram",
@@ -786,8 +786,8 @@
    "topic_lock": [
     "nahr-i-bihisht"
    ],
-   "sources": "To be built from primary and standard scholarly sources only (ASI Red Fort conservation and nomination documents; Shahjahan-period chronicles in standard translation; canal histories). Three checks per docs/3D-SOP.md.",
-   "notes": "Angle and every claim come from our own sources only, found fresh in the three checks; nothing from any other creator's video (docs/SOCIAL.md, rule of 17 Nov). Ties to the 'Water and pavilions' stop already on the red-fort-complex walk page. Non-photorealistic plain-shape 3D from evidence, evidence tags, both logos. How water entered and moved through the palace is stated only as far as a scholarly source documents it; anything else is left out. Slot keeps the 30-day gap from aw-reel-delhi-whs (18 Nov). Field heritage follows #6 archaeology."
+   "sources": "render/jaisatha/07-nahr-i-bihisht.md (G. R. Hearn, The Seven Cities of Delhi, 1906; ICOMOS evaluation, Red Fort Complex, No. 231 rev, 2007). Three checks 19 Dec 2026.",
+   "notes": "built 2026-12-19; caption in render/jaisatha/07-nahr-i-bihisht.md (## Caption, 2,036 characters; ## LinkedIn text has no pages.dev); media site/media/ig/jaisatha-07-nahr-i-bihisht.mp4 (56.7 s, 1080x1920, 3.64 MB, sha256 b3a40de4e2fb); tools/reel_qc.py --3d PASS (render/jaisatha/score/jaisatha-07-nahr-i-bihisht.qc.json: -14.2 LUFS, -1.2 dBTP, both logos on all 57 sampled frames); edgecheck 0 of 1,702 frames; one frame per segment read back from the final file against the checked text. Three checks 19 Dec: own check in Hearn's full text and the ICOMOS evaluation; check A (both sources in full) and check B (independent, also Sanderson's ASI guide): fixes listed in the .md (screen 'showing' the motifs; water over the leaves of the lotus-flower; sheets of water in the Bhadon pavilion only; canal described as an extension of an older canal, not 'made in Shah Jahan's reign'). No voice, no synthetic voice, non-photorealistic plain shapes, no people apart from a plain scale figure, no carvings or motifs drawn: column N can be Not needed. Queue sheet read 19 Dec: no Red Fort or Nahr-i-Bihisht post on either account in the last 30 days (the 20 Dec digest headline on Biennale passes is ticketing news). Earlier: Angle and every claim come from our own sources only, found fresh in the three checks; nothing from any other creator's video (docs/SOCIAL.md, rule of 17 Nov). Ties to the 'Water and pavilions' stop already on the red-fort-complex walk page. Non-photorealistic plain-shape 3D from evidence, evidence tags, both logos. How water entered and moved through the palace is stated only as far as a scholarly source documents it; anything else is left out. Slot keeps the 30-day gap from aw-reel-delhi-whs (18 Nov). Field heritage follows #6 archaeology."
   },
   {
    "id": "tl-jaisa-tha-08-arts",
@@ -813,8 +813,8 @@
    "brand": "talaash",
    "series": "jaisa-tha",
    "number": 9,
-   "field": "linguistics",
-   "title": "Jaisa Tha #9 (Linguistics/Sanskrit: first choice the Brahmi inscription of the Heliodorus pillar, web-3d-heliodorus)",
+   "field": "anthropology",
+   "title": "Jaisa Tha #9 (Anthropology: a dwelling, tool or craft process recorded in published ethnography, shown with respect, period stated)",
    "status": "idea",
    "slot": "2027-01-15T19:30",
    "platforms": [
@@ -825,7 +825,26 @@
    ],
    "page": null,
    "sources": "Talaash 3D studio",
-   "notes": "Added 2026-12-12 to keep four future Jaisa Tha slots after #5 was built. Rotation after #8 (arts): linguistics/Sanskrit. Heliodorus only if its 3D page is live and the letter forms come from the published plate (ASI Annual Report 1908-09) and pass the three checks; otherwise another inscription or manual with a published plate. Note from the Durlabh desk, 15 Dec 2026: Durlabh #08 (Sun 10 Jan) is linguistics and takes Mon 11 and Wed 13 Jan, so this Friday's episode must not be linguistics (UNIVERSE section 10). Use a Sanskrit or other subject, or move the inscription to Fri 22 Jan (that week's Durlabh is arts)."
+   "notes": "19 Dec 2026, 3D studio: field changed from linguistics to anthropology because Durlabh #08 (Sun 10 Jan) is linguistics and takes that week (UNIVERSE section 10, the Durlabh desk's note of 15 Dec); the Heliodorus inscription moves to #10 (Fri 22 Jan). Subject chosen at build from published ethnography only, no sacred or secret rites, no identifiable people, not the Todas (#5, 18 Dec) within 30 days. Earlier: Added 2026-12-12 to keep four future Jaisa Tha slots after #5 was built. Rotation after #8 (arts): linguistics/Sanskrit. Heliodorus only if its 3D page is live and the letter forms come from the published plate (ASI Annual Report 1908-09) and pass the three checks; otherwise another inscription or manual with a published plate. Note from the Durlabh desk, 15 Dec 2026: Durlabh #08 (Sun 10 Jan) is linguistics and takes Mon 11 and Wed 13 Jan, so this Friday's episode must not be linguistics (UNIVERSE section 10). Use a Sanskrit or other subject, or move the inscription to Fri 22 Jan (that week's Durlabh is arts)."
+  },
+  {
+   "id": "tl-jaisa-tha-10-linguistics",
+   "brand": "talaash",
+   "series": "jaisa-tha",
+   "number": 10,
+   "field": "linguistics",
+   "title": "Jaisa Tha #10 (Linguistics/Sanskrit: first choice the Brahmi inscription of the Heliodorus pillar, web-3d-heliodorus)",
+   "status": "idea",
+   "slot": "2027-01-22T19:30",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin",
+    "youtube-short"
+   ],
+   "page": null,
+   "sources": "Talaash 3D studio",
+   "notes": "Added 2026-12-19 by the 3D studio to keep four future Jaisa Tha slots after #7 was built (#8 arts, #9 anthropology, #10 linguistics; that week's Durlabh is arts, per the Durlabh desk's note of 15 Dec). Heliodorus only if its 3D page is live and the letter forms come from the published plate (ASI Annual Report 1908-09) and pass the three checks; otherwise another inscription or manual with a published plate."
   },
   {
    "id": "web-3d-kandariya",
