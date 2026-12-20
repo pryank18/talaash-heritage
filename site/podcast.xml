@@ -16,7 +16,19 @@
   <itunes:category text="Education"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Sun, 13 Dec 2026 11:00:00 +0530</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 11:00:00 +0530</lastBuildDate>
+  <item>
+    <title>A house within a house: the wall paintings of the Sora</title>
+    <description>The Sora (also written Saora, Saura and Savara) of southern Odisha are known for paintings made on the walls of their houses, called ittalan, idital, anital or dital. They were made for the gods and the ancestors, and a shaman was involved in their making and in reading their meaning. Verrier Elwin recorded them in The Religion of an Indian Tribe (1955); later anthropologists have followed how the old religion declined and how the paintings became an art sold far beyond the hills. This long read explains what the paintings were for, how we know, and what is argued about them today. Read the full piece with sources: https://talaash-heritage.pages.dev/durlabh-05-sora-ittal</description>
+    <link>https://talaash-heritage.pages.dev/durlabh-05-sora-ittal</link>
+    <guid isPermaLink="false">talaash-durlabh-05-sora-ittal</guid>
+    <pubDate>Sun, 20 Dec 2026 11:00:00 +0530</pubDate>
+    <enclosure url="https://talaash-heritage.pages.dev/media/podcast/durlabh-05-sora-ittal.mp3" length="4055449" type="audio/mpeg"/>
+    <itunes:duration>0:09:39</itunes:duration>
+    <itunes:episode>5</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>A knight's tour in a Sanskrit verse</title>
     <description>Verse 15 of the fifth chapter of Rudraṭa's Kāvyālaṅkāra, a ninth-century Kashmiri treatise on poetics, is 32 syllables long and uses only four different syllables. Written row by row into a grid of four rows and eight squares, half a chessboard, it can be read again by following a chess knight from square to square, and it comes out as the same verse. Donald Knuth, in his history of the knight's tour, notes that such half-board tours were published by Kashmiri poets even earlier than the earliest known full-board tours, recorded around 842. Euler's classic paper on the problem came more than nine centuries after Rudraṭa. Read the full piece with sources: https://talaash-heritage.pages.dev/durlabh-04-knights-tour</description>

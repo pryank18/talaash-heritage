@@ -1,0 +1,188 @@
+{
+ "_note": "20 Dec 2026 Sunday universe review (11:38 IST). Talaash links for 14 to 20 Dec posts; Gita Jayanti and Durlabh #05 set live (YouTube parts made public); five archaeologywala posts of 13 to 19 Dec added from Instagram; Object Biography #1 set live on 19 Dec; four aw items whose slot passed set to hold; Durlabh #12 idea added from the top aw post (rule: what performs moves up). Applies after the 19 Dec patch.",
+ "updated": "2026-12-20",
+ "adds": [
+  {
+   "add_after": "aw-reel-20261211-attirampakkam",
+   "item": {
+    "id": "aw-reel-20261213-chanhudaro-bead-drilling",
+    "brand": "archaeologywala",
+    "series": null,
+    "number": null,
+    "field": "archaeology",
+    "title": "Chanhudaro: how a long carnelian bead is drilled with a bow drill (reel)",
+    "status": "live",
+    "slot": "2026-12-13T19:00",
+    "collab": null,
+    "platforms": [
+     "instagram"
+    ],
+    "link": "https://www.instagram.com/reel/Dg4_VqCPr0v/",
+    "notes": "Added by the 20 Dec review from Instagram: 1,898 plays, 1 comment, top post of the 28 days. The caption names no series; aw desk to name it. It took the Sunday News slot (aw-news-04 held)."
+   }
+  },
+  {
+   "add_after": "aw-reel-20261211-attirampakkam",
+   "item": {
+    "id": "aw-reel-20261214-lahuradewa-rice",
+    "brand": "archaeologywala",
+    "series": null,
+    "number": null,
+    "field": "archaeology",
+    "title": "Lahuradewa: rice at about 6400 BCE, and how we know (reel)",
+    "status": "live",
+    "slot": "2026-12-14T19:00",
+    "collab": null,
+    "platforms": [
+     "instagram"
+    ],
+    "link": "https://www.instagram.com/reel/Dg7kKdyvKDL/",
+    "notes": "Added by the 20 Dec review from Instagram: 227 plays. No series named; it took the Monday Film ne nahi bataya slot (held)."
+   }
+  },
+  {
+   "add_after": "aw-reel-20261211-attirampakkam",
+   "item": {
+    "id": "aw-notes-20261215-arikamedu",
+    "brand": "archaeologywala",
+    "series": null,
+    "number": null,
+    "field": "archaeology",
+    "title": "Deep Dive notes: Arikamedu in 8 slides (carousel)",
+    "status": "live",
+    "slot": "2026-12-15T19:00",
+    "collab": null,
+    "platforms": [
+     "instagram"
+    ],
+    "link": "https://www.instagram.com/p/Dg-JAzfE-E1/",
+    "notes": "Added by the 20 Dec review from Instagram: notes carousel for Deep Dive #3, the Tuesday after the article. 0 comments."
+   }
+  },
+  {
+   "add_after": "aw-reel-20261211-attirampakkam",
+   "item": {
+    "id": "aw-reel-20261216-farmana-starch",
+    "brand": "archaeologywala",
+    "series": null,
+    "number": null,
+    "field": "archaeology",
+    "title": "Farmana: starch grains in a Harappan cooking pot (reel)",
+    "status": "live",
+    "slot": "2026-12-16T19:00",
+    "collab": null,
+    "platforms": [
+     "instagram"
+    ],
+    "link": "https://www.instagram.com/reel/DhAtw9ZP9ql/",
+    "notes": "Added by the 20 Dec review from Instagram: 267 plays. No series named."
+   }
+  },
+  {
+   "add_after": "aw-reel-20261211-attirampakkam",
+   "item": {
+    "id": "aw-reel-20261218-deccan-ashmounds",
+    "brand": "archaeologywala",
+    "series": null,
+    "number": null,
+    "field": "archaeology",
+    "title": "Deccan ashmounds: burnt cattle dung, Utnur and north Karnataka (reel)",
+    "status": "live",
+    "slot": "2026-12-18T19:00",
+    "collab": null,
+    "platforms": [
+     "instagram"
+    ],
+    "link": "https://www.instagram.com/reel/DhF3XO6PEZn/",
+    "notes": "Added by the 20 Dec review from Instagram: 1,785 plays, second best of the 28 days. No series named."
+   }
+  },
+  {
+   "add_after": "tl-lecture-11-kolam",
+   "item": {
+    "id": "tl-lecture-12-chanhudaro-beads",
+    "brand": "talaash",
+    "series": "talaash-lectures",
+    "number": 12,
+    "field": "archaeology",
+    "title": "Durlabh #12 · How a long carnelian bead is drilled (Chanhudaro, Indus bead-makers) (idea)",
+    "status": "idea",
+    "slot": "2027-02-07T12:00",
+    "platforms": [
+     "youtube",
+     "website",
+     "instagram",
+     "facebook",
+     "linkedin"
+    ],
+    "page": null,
+    "sells": null,
+    "durlabh": 12,
+    "sources": "Universe review 20 Dec 2026, rule 'what performs moves up': archaeologywala reel of 13 Dec on Chanhudaro bead drilling had the most plays of 25 posts in 28 days (1,898 plays, 0.87 per follower).",
+    "notes": "Idea only, not topic-locked. Durlabh desk may change the angle and must check rarity (Rakhigarhi and Indus guides exist on the site) and sources before locking. Archaeology is allowed here: none of #06 to #11 is archaeology, and the Friday 5 Feb Jaisa Tha must not be archaeology. Same review: the other two top-quarter topics, Deccan ashmounds (1,785 plays) and Attirampakkam stone tools (507), wait for the next archaeology Sunday (the cap is one in four); the desk should lock the ashmounds for #16 (Sun 7 Mar 2027) when it gets there. The fourth, the Bhimbetka 'fossil' (440), is already Deep Dive #2 and the Bhimbetka shelter model idea."
+   }
+  }
+ ],
+ "set": {
+  "tl-week-2026-12-13": {
+   "link": "https://www.instagram.com/p/Dg5DYXoDCMn/"
+  },
+  "tl-vivah-panchami-2026": {
+   "link": "https://www.instagram.com/p/Dg6ZwqFjFmw/"
+  },
+  "tl-careers-iih-2026-12-14": {
+   "link": "https://www.instagram.com/p/Dg7oLnkF8k0/"
+  },
+  "tl-fact-023-kanishka-mat": {
+   "link": "https://www.instagram.com/p/Dg-M9PrF1l8/"
+  },
+  "tl-durlabh-04-carousel": {
+   "link": "https://www.instagram.com/p/DhAxxhflzN6/"
+  },
+  "tl-fact-024-mughal-coin-date": {
+   "link": "https://www.instagram.com/p/DhDWjboDNdH/"
+  },
+  "tl-jaisa-tha-05-anthropology": {
+   "link": "https://www.instagram.com/reel/DhF7T7bhsYD/"
+  },
+  "tl-fact-025-word-loot": {
+   "link": "https://www.instagram.com/p/DhIgIXBgBha/"
+  },
+  "tl-gita-jayanti-2026": {
+   "status": "live",
+   "link": "https://www.instagram.com/p/DhJ2iapF8mO/"
+  },
+  "tl-lecture-05-sora-ittal": {
+   "status": "live",
+   "link": "https://www.youtube.com/watch?v=GxcegB4gn9Q",
+   "notes": "Brief: render/lectures/05-sora-ittal/brief.md. Respect rules: published ethnography only, no rites, no identifiable people. Long read written and three-checked 1 Dec 2026: content/durlabh/05-sora-ittal.json (title 'A house within a house: the wall paintings of the Sora'; checks: render/lectures/05-sora-ittal/checks.md). Lecture studio 18 Dec 2026: English narration (F5-TTS v1 Base clone of Pryank's voice from the kit's ref24s.wav, 16 steps; likeness 0.837 / 0.843 on the finished parts against that clip, wespeaker; every slide's narration transcribed back with Whisper small.en, English words match, only Sora names and spellings vary). Parts 3:58 and 5:42 (9:40 in all). Script render/lectures/05-sora-ittal/script.md; YouTube texts youtube.md; script checks appended to checks.md (four fixes, also made in the long read: hook, Rath et al. page range dropped, Vitebsky 2017 wording, 'available online'). Podcast MP3 site/media/podcast/durlabh-05-sora-ittal.mp3 (9:39). Teaser two cuts and Short 2 built (teaser.md, shorts.md). Parts uploaded PRIVATE, embeddable, no publishAt, altered-content declared (read back 16:43 IST 18 Dec): Part 1 GxcegB4gn9Q (3:58, processed), Part 2 yYT8NnqSZvM (5:42, processing). The Sunday review makes them public. Both parts made public by the 20 Dec review (Make 6909284, about 11:45 IST; containsSyntheticMedia kept true so the altered-content declaration stays); read back by oEmbed 200 for both. video_public set in content/durlabh/05-sora-ittal.json and tools/build_durlabh.py run."
+  },
+  "aw-object-biography-01": {
+   "status": "live",
+   "slot": "2026-12-19T19:00",
+   "title": "Object Biography #1: the Hope Diamond, from India to Washington (carousel)",
+   "collab": null,
+   "link": "https://www.instagram.com/p/DhIh5YbkS3j/",
+   "notes": "Saturday flagship, Collab with talaashheritage. Topic set by archaeologywala. Posted Sat 19 Dec (planned 12 Dec; Rate Card #1 took that Saturday). Added by the 20 Dec review: the post shows no co-author, so it is not yet a Collab with Talaash as the flagship rule says."
+  },
+  "aw-asi-watch-02": {
+   "status": "hold",
+   "notes": "Saturday flagship, Collab with talaashheritage. Topic set by archaeologywala. Held by the 20 Dec review: the Sat 19 Dec flagship slot passed and Object Biography #1 took it. Not posted.",
+   "slot": "2026-12-19"
+  },
+  "aw-news-04": {
+   "status": "hold",
+   "notes": "Weekly Sunday news reel; Collab only when Talaash has a page on that site. Topic set by archaeologywala nearer the date. Held by the 20 Dec review: the Sun 13 Dec 19:00 slot passed with a Chanhudaro bead reel instead of the news reel.",
+   "slot": "2026-12-13"
+  },
+  "aw-film-nahi-bataya-02-mughal-e-azam": {
+   "status": "hold",
+   "notes": "Held by the 20 Dec review: the Mon 14 Dec 19:00 slot passed with a Lahuradewa rice reel instead.",
+   "slot": "2026-12-14"
+  },
+  "aw-deep-dive-04-nagardhan": {
+   "status": "hold",
+   "notes": "IG launch reel Thu 19:00 and notes carousel the following Tue 19:00 through Instagram's own scheduler; the article stays at 18:00. The launch reel goes as a Short on @archaeologywala's own YouTube channel only; the Talaash channel gets only the full-length Deep Dive video (18 Nov 2026). Held by the 20 Dec review: the article is live on archaeologywala.pages.dev/deep-dive (17 Dec), but no Instagram post exists for Thu 17 Dec 19:00 (launch reel missing in the 28-day read). aw desk to say whether the reel and the Tue 22 Dec notes carousel are still planned."
+  }
+ }
+}
