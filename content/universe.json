@@ -1009,7 +1009,7 @@
    "number": 6,
    "field": "archaeology",
    "title": "Deep Dive #6: Mehrgarh, the Neolithic teeth that were drilled",
-   "status": "idea",
+   "status": "ready",
    "slot": "2026-12-31T18:00",
    "collab": null,
    "platforms": [
@@ -1095,6 +1095,30 @@
    "sources": "archaeologywala project: claude/deep-dive.md; build packages on Drive › archaeologywala › Deep Dive",
    "topic_lock": [
     "pattanam"
+   ],
+   "notes": "IG launch reel Thu 19:00 and notes carousel the following Tue 19:00 through Instagram's own scheduler; the article stays at 18:00. The launch reel goes as a Short on @archaeologywala's own YouTube channel only; the Talaash channel gets only the full-length Deep Dive video (18 Nov 2026)."
+  },
+  {
+   "id": "aw-deep-dive-10-lothal",
+   "brand": "archaeologywala",
+   "series": "deep-dive",
+   "number": 10,
+   "field": "archaeology",
+   "title": "Deep Dive #10: Lothal, dockyard or reservoir?",
+   "status": "idea",
+   "slot": "2027-01-28T18:00",
+   "collab": null,
+   "platforms": [
+    "website",
+    "youtube",
+    "instagram",
+    "linkedin-talaash",
+    "facebook-talaash"
+   ],
+   "page": null,
+   "sources": "archaeologywala project: claude/deep-dive.md; build packages on Drive › archaeologywala › Deep Dive",
+   "topic_lock": [
+    "lothal"
    ],
    "notes": "IG launch reel Thu 19:00 and notes carousel the following Tue 19:00 through Instagram's own scheduler; the article stays at 18:00. The launch reel goes as a Short on @archaeologywala's own YouTube channel only; the Talaash channel gets only the full-length Deep Dive video (18 Nov 2026)."
   },
