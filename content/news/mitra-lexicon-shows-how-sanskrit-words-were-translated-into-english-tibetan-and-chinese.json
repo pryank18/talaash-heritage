@@ -1,0 +1,38 @@
+{
+  "slug": "mitra-lexicon-shows-how-sanskrit-words-were-translated-into-english-tibetan-and-chinese",
+  "title": "MITRA-lexicon shows how translators rendered Sanskrit words into English, Tibetan and Chinese",
+  "dek": "The Dharmamitra project has released publicly available, machine-built lexica that list, for each Sanskrit word, the renderings translators actually used, counted across more than a million aligned sentence pairs and shown in context.",
+  "body": [
+    "The Dharmamitra project has released MITRA-lexicon, a set of lexica that show how a Sanskrit word was translated into English, Tibetan or Chinese in real passages. It was announced on its blog on 18 December, and by Sebastian Nehrdich on the Indology mailing list the same day. The blog credits a collaboration of the Tsadra Foundation, the Center for Integrated Japanese Studies at Tohoku University and the AI research lab at UC Berkeley.",
+    "A user looks up a word and sees the renderings translators chose, ranked by how often they occur, each with the pair of sentences in which it appears and the matching words highlighted. The announcement's example is kṛpā, with 604 attestations spread over 38 English senses. The lexica also work in reverse, from English, Tibetan or Chinese back to Sanskrit.",
+    "The entries were built automatically. The team aligned about 1.3 million pairs of Sanskrit sentences and their translations word by word, using the ByT5-Sanskrit analyser to split and tag the Sanskrit and a separate model to find matching spans in Tibetan and Chinese, which are written without word breaks. By the project's count the Sanskrit-Tibetan lexicon holds about 4.67 million attestations, the Sanskrit-English one about 3.29 million and the Sanskrit-Chinese one about 2.45 million.",
+    "The project compares the results with printed dictionaries, among them Monier-Williams and Apte. For words with at least 100 attestations, it reports that the top-ranked sense matches a dictionary sense in 75 to 90 per cent of cases, which it treats as a lower bound. The search page warns that nothing has been checked by hand, so a match can be wrong or partial and should be read in its sentence.",
+    "The lexicon can be searched online, and offline versions for StarDict and Apple's Dictionary app, with the data and code, are on GitHub. A paper describing the method has been accepted at the 9th International Sanskrit Computational Linguistics Symposium (ISCLS 2027), according to the announcement."
+  ],
+  "category": "research",
+  "field": "linguistics",
+  "also_fields": [
+    "sanskrit"
+  ],
+  "published": "2026-12-20",
+  "sources": [
+    {
+      "title": "MITRA-lexicon",
+      "publisher": "Dharmamitra blog",
+      "url": "https://dharmamitra.org/blog/2026-12-18-mitra-lexicon",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "MITRA Translation Lexicon (beta)",
+      "publisher": "Dharmamitra",
+      "url": "https://lexicon.dharmamitra.org/"
+    },
+    {
+      "title": "[INDOLOGY] New Resource: MITRA-lexicon, lexica of translation attestations across Sanskrit, Tibetan, Chinese, and English",
+      "publisher": "INDOLOGY mailing list",
+      "url": "https://list.indology.info/pipermail/indology/2026-December/062728.html",
+      "date": "2026-12-18"
+    }
+  ],
+  "status": "published"
+}
