@@ -1,0 +1,29 @@
+diff --git a/content/universe.json b/content/universe.json
+index db6597a..1f6f6ca 100644
+--- a/content/universe.json
++++ b/content/universe.json
+@@ -2662,7 +2662,7 @@
+    "number": 5,
+    "field": "archaeology",
+    "title": "Site File #5: Kalibangan, the ploughed field",
+-   "status": "idea",
++   "status": "building",
+    "slot": "2027-01-10T13:00",
+    "collab": "archaeologywala",
+    "platforms": [
+@@ -2671,12 +2671,12 @@
+     "youtube",
+     "linkedin"
+    ],
+-   "page": null,
++   "page": "heritage-sites-in-rajasthan",
+    "topic_lock": [
+     "kalibangan"
+    ],
+-   "sources": "Lal, Joshi, Thapar and Bala, Excavations at Kalibangan: The Early Harappans (1960-1969), MASI 98, ASI 2003 (downloadable from asi.nic.in)",
+-   "notes": "Excavation. Demand about 36,000 views in 12 months plus a frequent exam question; about 2 reels on the field itself. Kept 30+ days clear of archaeologywala's Harappan diorama (5 Dec). Report facts only; no present-day continuity claims beyond what the report states."
++   "sources": "Indian Archaeology 1968-69: A Review (ASI, 1971), pp. 28-30; Lal, Puratattva 4 (1970-71), pp. 1-3; Thapar, Expedition 17/2 (1975); Petrie and Bates, Journal of World Prehistory 30 (2017); van Willigen et al., Humanities and Social Sciences Communications 11 (2024). MASI 98 (2003) could not be opened",
++   "notes": "desk done 2026-12-21; 15 claims kept, 4 dropped (render/sitefile/05-kalibangan-field/checks.md). Excavation. Demand about 36,000 views in 12 months plus a frequent exam question; about 2 reels on the field itself. Kept 30+ days clear of archaeologywala's Harappan diorama (5 Dec). Report facts only; no present-day continuity claims beyond what the report states."
+   },
+   {
+    "id": "tl-jaisa-tha-01-purana-qila-short",
