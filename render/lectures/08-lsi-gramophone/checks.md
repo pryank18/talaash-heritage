@@ -1,0 +1,15 @@
+# Durlabh #08 · The Linguistic Survey's gramophone records: India's voices, 1913–1929: three checks (22 Dec 2026)
+
+1. Own check (sources opened through a browser fetch tool; plain web fetch was refused by the permission layer and Firecrawl was out of credits). British Library catalogue: series IOR/S/2 (description, 242 records, 1913–1929, user conditions), all nine sub-series IOR/S/2/1–9 (titles, extents, dates; the extents add up to 242), items IOR/S/2/5/1 and /2 (Baqir Ali, 1920, former refs 6825-AK and 6826-AK). Shahid Amin's introduction on the DSAL site (January 2008). DSAL LSI pages: About, Acknowledgements (relaunch 2025–26), volume IX listing (Urdū: parable and story), about-lsi (179 languages, 544 dialects), scanned volumes. The CRL note in the brief (crl.edu/node/6790) returns 404 and is not used. Grierson vol. I pt I pp. 17–18 and the Central Provinces booklet (1920) p. vii were not seen directly; both are quoted through the BL and Amin and the page says so.
+2. Subagent A (with sources): every quotation exact; counts, dates, Delhi discs and Amin's identification (his footnote 8 cites 6826 A.K., the BL's second Baqir Ali disc) confirmed. Required: drop "citing Grierson's correspondence" (Amin's 1917/1920 sentences carry no footnote); "including" for the deposit list; IOR/S/2 is an India Office Records shelfmark, not a Sound Archive one; FAQ and summary overclaimed parable-plus-story on every disc and transcripts for every recording; "Grierson himself had to decide" was editorial; "often" unsourced.
+3. Subagent B (no sources, trying to disprove): nothing contradicted. Found independently: the same footnote, list and shelfmark points; the parable and story are usually on separate discs; the BL contradicts itself on Bihar and Orissa (sub-series extent 29; the series note's batches 14 + 4 + 15 = 33); DSAL's relaunch dated June 2026.
+
+Changes made (kept only what both confirm):
+- Per-government disc counts removed (BL disagrees with itself on Bihar and Orissa); the governments are named, Delhi's six kept (consistent everywhere), total 242 kept.
+- "For most languages the recordings include..." instead of "most discs carry"; transcripts "where they exist".
+- Start date given as a stated disagreement: BL (late 1913 or early 1914; CP 1917, Burma 1918, Bombay 1919) vs Amin (lobbying from 1917, first records 1920); DSAL 1913–1929.
+- Amin's 97 languages and dialects given as his figure. Deposit list marked "including". Originals described as India Office Records IOR/S/2. DSAL "relaunched" in 2026.
+- Not used: the "discovered in 2004" story, the Ganganath Jha anecdote, the English announcer, disc length, the Hussaina song date (magazine only); the MANAS student page (errors, e.g. "collected in 1920").
+- Prisoners passage kept, paraphrased from the BL's quotation, without the booklet's "so shy" and without naming the communities.
+
+For the lecture studio: no claims beyond the JSON. Do not say the recordings began in 1913 without the disagreement. Do not call Baqir Ali related to Maulvi Muhammad Baqir of Durlabh #06 (no source). No speaker's caste or community.

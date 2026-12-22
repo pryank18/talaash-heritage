@@ -2094,7 +2094,7 @@
    "number": null,
    "field": "history",
    "title": "Durlabh #06 carousel (Wednesday Deep Story)",
-   "status": "idea",
+   "status": "ready",
    "slot": "2026-12-30T19:30",
    "platforms": [
     "instagram",
@@ -2103,7 +2103,7 @@
    ],
    "page": "durlabh-06-delhi-urdu-akhbar",
    "durlabh": 6,
-   "notes": "Built by the Durlabh desk from the checked long read; caption ends with the Follow block; links the page as plain text."
+   "notes": "Built 22 Dec 2026 by the Durlabh desk from the checked long read. Slides site/media/ig/20261230-durlabh-06-delhi-urdu-akhbar-1.jpg … -8.jpg (8, in order; Deep Story badge with Durlabh #06 in the top line; logo on 1 and 8; long read address on slide 8). Caption and LinkedIn text: render/lectures/06-delhi-urdu-akhbar/carousel.md (## Caption, ## LinkedIn text; LinkedIn text has no pages.dev). Lecture line left off: no #06 video yet (studio Fri 25 Dec)."
   },
   {
    "id": "tl-durlabh-07-carousel",
@@ -2791,7 +2791,7 @@
     "linguistic-survey-of-india"
    ],
    "durlabh": 8,
-   "notes": "Locked 24 Nov 2026 by the Durlabh desk. Brief: render/lectures/08-lsi-gramophone/brief.md. Linguistics after #07 heritage; that week's Jaisa Tha (Fri 15 Jan) is not yet planned and must not be linguistics."
+   "notes": "Locked 24 Nov 2026 by the Durlabh desk. Brief: render/lectures/08-lsi-gramophone/brief.md. Linguistics after #07 heritage; that week's Jaisa Tha (Fri 15 Jan) is not yet planned and must not be linguistics. Long read written and three-checked 22 Dec 2026: content/durlabh/08-lsi-gramophone.json (checks: render/lectures/08-lsi-gramophone/checks.md). Per-province disc counts left out (BL catalogue disagrees with itself on Bihar and Orissa); start date given as disputed (BL 1913/14 vs Amin 1920)."
   },
   {
    "id": "tl-durlabh-08-carousel",
@@ -2938,6 +2938,50 @@
    ],
    "page": "durlabh-11-kolam",
    "durlabh": 11,
+   "notes": "Built by the Durlabh desk from the checked long read; caption ends with the Follow block; links the page as plain text."
+  },
+  {
+   "id": "tl-lecture-12-sirr-i-akbar",
+   "brand": "talaash",
+   "series": "talaash-lectures",
+   "number": 12,
+   "field": "history",
+   "title": "Durlabh #12 · Sirr-i Akbar: a Mughal prince's Persian Upanishads, and how they reached Europe",
+   "status": "idea",
+   "slot": "2027-02-07T12:00",
+   "platforms": [
+    "youtube",
+    "website",
+    "instagram",
+    "facebook",
+    "linkedin"
+   ],
+   "page": "durlabh-12-sirr-i-akbar",
+   "sells": "humayuns-tomb",
+   "topic_lock": [
+    "sirr-i-akbar",
+    "dara-shikoh",
+    "oupnekhat"
+   ],
+   "durlabh": 12,
+   "notes": "Locked 22 Dec 2026 by the Durlabh desk. Brief: render/lectures/12-sirr-i-akbar/brief.md. History after #11 anthropology (last history #06); not archaeology (Deep Dive run). That week's Jaisa Tha (Fri 12 Feb) and Since When (Tue 9 Feb) are not yet planned and must not be history. Sources found: Schimmel, Encyclopaedia Iranica (1994); App, Schopenhauer-Jahrbuch (2012)."
+  },
+  {
+   "id": "tl-durlabh-12-carousel",
+   "brand": "talaash",
+   "series": null,
+   "number": null,
+   "field": "history",
+   "title": "Durlabh #12 carousel (Wednesday Deep Story)",
+   "status": "idea",
+   "slot": "2027-02-10T19:30",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+   ],
+   "page": "durlabh-12-sirr-i-akbar",
+   "durlabh": 12,
    "notes": "Built by the Durlabh desk from the checked long read; caption ends with the Follow block; links the page as plain text."
   }
  ]
