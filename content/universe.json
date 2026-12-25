@@ -1428,6 +1428,24 @@
    "notes": "Built 18 Dec 2026 by the lecture studio from Part 1 of the checked lecture. Media for Instagram, Facebook and LinkedIn: site/media/ig/durlabh-05-teaser-meta.mp4 (43 s, 1080×1920, silent text-only Meta cut, no cloned voice: column N = Not needed). Caption and LinkedIn text: render/lectures/05-sora-ittal/teaser.md (## Caption, ## LinkedIn text; LinkedIn text has no pages.dev). The voiced durlabh-05-teaser.mp4 is YouTube Short 1 only (shorts.md). No photographs or drawings of the paintings."
   },
   {
+   "id": "tl-durlabh-06-teaser",
+   "brand": "talaash",
+   "series": null,
+   "number": null,
+   "field": "history",
+   "title": "Durlabh #06 teaser reel (Monday main post)",
+   "status": "ready",
+   "slot": "2026-12-28T19:30",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+   ],
+   "page": "durlabh-06-delhi-urdu-akhbar",
+   "durlabh": 6,
+   "notes": "Built 25 Dec 2026 by the lecture studio from Part 1 of the checked lecture. Media for Instagram, Facebook and LinkedIn: site/media/ig/durlabh-06-teaser-meta.mp4 (44 s, 1080×1920, silent text-only Meta cut, no cloned voice: column N = Not needed). Caption and LinkedIn text: render/lectures/06-delhi-urdu-akhbar/teaser.md (## Caption, ## LinkedIn text; LinkedIn text has no pages.dev). The voiced durlabh-06-teaser.mp4 is YouTube Short 1 only (shorts.md)."
+  },
+  {
    "id": "tl-durlabh-04-carousel",
    "brand": "talaash",
    "series": null,
@@ -1877,7 +1895,7 @@
    "number": 6,
    "field": "history",
    "title": "Durlabh #06 · The Delhi Urdu Akhbar: a newspaper inside the siege of 1857 (Maulvi Muhammad Baqir)",
-   "status": "idea",
+   "status": "scheduled",
    "slot": "2026-12-27T12:00",
    "platforms": [
     "youtube",
@@ -1888,13 +1906,17 @@
    ],
    "page": "durlabh-06-delhi-urdu-akhbar",
    "sources": "Durlabh desk, 17 Nov 2026 (rarity and field rotation). Earlier idea from the universe review of 15 Nov (site museums) dropped as not rare.",
-   "notes": "Locked 17 Nov 2026 by the Durlabh desk. Brief: render/lectures/06-delhi-urdu-akhbar/brief.md. Replaces the site-museums idea (not rare: site museums are covered in the best-archaeology-museums-in-india and archaeological-survey-of-india guides) and moves the field to history, because Friday 1 Jan's Jaisa Tha #7 is heritage. Rarity checked: no Talaash page, ledger item or queue row on the subject; no 1857 post in the queue sheet. Long read written and three-checked 8 Dec 2026: content/durlabh/06-delhi-urdu-akhbar.json (1,247 words; checks: render/lectures/06-delhi-urdu-akhbar/checks.md).",
+   "notes": "Locked 17 Nov 2026 by the Durlabh desk. Brief: render/lectures/06-delhi-urdu-akhbar/brief.md. Replaces the site-museums idea (not rare: site museums are covered in the best-archaeology-museums-in-india and archaeological-survey-of-india guides) and moves the field to history, because Friday 1 Jan's Jaisa Tha #7 is heritage. Rarity checked: no Talaash page, ledger item or queue row on the subject; no 1857 post in the queue sheet. Long read written and three-checked 8 Dec 2026: content/durlabh/06-delhi-urdu-akhbar.json (1,247 words; checks: render/lectures/06-delhi-urdu-akhbar/checks.md). Lecture studio 25 Dec 2026: English narration (F5-TTS v1 Base clone of Pryank's voice from the kit's ref24s.wav, 16 steps; every line transcribed back with Whisper small.en, English words match, only names and number formats vary; three lines reworded and regenerated; likeness per line 0.71–0.85, finished files 0.848 and see lecture-studio log). Parts 4:00 and 6:54 (10:54 in all). Script render/lectures/06-delhi-urdu-akhbar/script.md; YouTube texts youtube.md; script checks appended to checks.md (fixes also made in the long read: 'By September' dropped, Zafar line, last-issue line, not yet traced, Hyderabad runs, Baqir's end, walk line, lithography in summary). Teaser and Short 2 built (teaser.md, shorts.md). Parts uploaded PRIVATE, embeddable, no publishAt, altered-content declared (read back 25 Dec): Part 1 r5nfbQGj1YY, Part 2 d0tEctq4E3w. Titles shortened to 'Durlabh #06 · Delhi Urdu Akhbar: …' (YouTube's 100-character limit). The Sunday review makes them public.",
    "sells": "kashmere-gate-1857",
    "topic_lock": [
     "delhi-urdu-akhbar",
     "muhammad-baqir"
    ],
-   "durlabh": 6
+   "durlabh": 6,
+   "youtube": [
+    "r5nfbQGj1YY",
+    "d0tEctq4E3w"
+   ]
   },
   {
    "id": "tl-gurpurab-2026",
