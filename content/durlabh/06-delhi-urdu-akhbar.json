@@ -131,5 +131,10 @@
     "d0tEctq4E3w"
   ],
   "video_public": false,
-  "check_log": "render/lectures/06-delhi-urdu-akhbar/checks.md"
+  "check_log": "render/lectures/06-delhi-urdu-akhbar/checks.md",
+  "audio": {
+    "file": "media/podcast/durlabh-06-delhi-urdu-akhbar.mp3",
+    "bytes": 4578238,
+    "seconds": 654
+  }
 }
