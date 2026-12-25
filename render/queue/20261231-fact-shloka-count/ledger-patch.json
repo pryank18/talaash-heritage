@@ -1,0 +1,42 @@
+{
+ "_note": "25 Dec 2026 21:43 queue run. Adds Fact 030 (scheduled 31 Dec 19:30); Jaisa Tha #6 live (Posted 25 Dec 19:35 with IG, FB, LinkedIn); Jaisa Tha #7 scheduled (row queued in the same batch). Releases the Durlabh #06 teaser's slot: it was set ready on 25 Dec for Mon 28 Dec 19:30, where the checked careers post (row 136, Ready since 21 Dec) already sits; by the UNIVERSE.md 7-day rule the careers post keeps the slot (same as the #05 teaser on 18 Dec). Status stays ready.",
+ "updated": "2026-12-25",
+ "adds": [
+  {
+   "add_after": "tl-fact-029-tipus-tiger",
+   "item": {
+    "id": "tl-fact-030-shloka-count",
+    "brand": "talaash",
+    "series": "fact",
+    "number": 30,
+    "field": "sanskrit",
+    "title": "Fact 030: 8 × 4 = 32: count the syllables of Valmiki's first shloka",
+    "status": "scheduled",
+    "slot": "2026-12-31T19:30",
+    "platforms": [
+     "instagram",
+     "facebook",
+     "linkedin"
+    ],
+    "page": "learn-sanskrit-for-beginners",
+    "sources": "render/queue/20261231-fact-shloka-count (Valmiki Ramayana, Balakanda sarga 2; Macdonell, A Sanskrit Grammar for Students, Appendix II)",
+    "notes": "Teach-a-skill Fact. Text slides, no image. Three checks in render/queue/20261231-fact-shloka-count/checks.md.",
+    "topic_lock": [
+     "shloka-metre",
+     "ma-nishada"
+    ]
+   }
+  }
+ ],
+ "set": {
+  "tl-jaisa-tha-06-bhaja": {
+   "status": "live"
+  },
+  "tl-jaisa-tha-07-nahr-i-bihisht": {
+   "status": "scheduled"
+  },
+  "tl-durlabh-06-teaser": {
+   "slot": null
+  }
+ }
+}
