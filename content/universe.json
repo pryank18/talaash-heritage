@@ -811,8 +811,8 @@
    "series": "jaisa-tha",
    "number": 8,
    "field": "arts",
-   "title": "Jaisa Tha #8 (Arts: a painted surface with its documented colours; first choice the Bhimbetka shelter of web-3d-bhimbetka-shelter)",
-   "status": "idea",
+   "title": "Jaisa Tha #8: Ajanta, layer by layer (how a painted wall was made)",
+   "status": "ready",
    "slot": "2027-01-08T19:30",
    "platforms": [
     "instagram",
@@ -820,9 +820,14 @@
     "linkedin",
     "youtube-short"
    ],
-   "page": null,
-   "sources": "Talaash 3D studio",
-   "notes": "Added 2026-12-05 to keep four future Jaisa Tha slots. Rotation after #7 (heritage): arts. Bhimbetka only if its 3D page is live and the colours pass the three checks; otherwise another arts subject with a published pigment or conservation study."
+   "page": "buddhist-caves-in-india",
+   "sources": "render/jaisatha/08-ajanta-layers.md (Sharma and Singh, Heritage 4, 2021; Singh and Arbad, IJCS 5, 2014; Tortorici, AAV 38, 2025; UNESCO WHC 242). Three checks 26 Dec 2026.",
+   "notes": "built 2026-12-26; caption in render/jaisatha/08-ajanta-layers.md (## Caption, 2,149 characters; ## LinkedIn text has no pages.dev); media site/media/ig/jaisatha-08-ajanta-layers.mp4 (59.5 s, 1080x1920, 3.61 MB, sha256 07a9418f2c41); tools/reel_qc.py --3d PASS (render/jaisatha/score/jaisatha-08-ajanta-layers.qc.json: -14.7 LUFS, -3.1 dBTP, both logos on all 60 sampled frames); edgecheck 0 of 1,785 frames; one frame per segment read back from the final file against the checked text. Three checks 26 Dec: own check (Sharma and Singh 2021 in full); check A (all sources opened, plus a final pass on the finished text and the UNESCO page); check B (independent: UNESCO, Sheth 2023, Shimadzu et al. 2021). Fixes and dropped claims listed in the .md (binder, lapis origin and celadonite left out because the sources disagree or one source only). Subject: Bhimbetka was first choice only if its 3D page were live; it is not, so the fallback rule applied (arts subject with a published pigment study). Queue sheet read 26 Dec: no Ajanta post on either account since Durlabh #02 carousel (2 Dec, 37 days before the slot). No voice, no synthetic voice, non-photorealistic plain shapes, no painting, figure or people drawn: column N can be Not needed. Earlier: Added 2026-12-05 to keep four future Jaisa Tha slots. Rotation after #7 (heritage): arts. Bhimbetka only if its 3D page is live and the colours pass the three checks; otherwise another arts subject with a published pigment or conservation study.",
+   "sells": "buddhist-caves-in-india",
+   "topic_lock": [
+    "ajanta-materials",
+    "ajanta-pigments"
+   ]
   },
   {
    "id": "tl-jaisa-tha-09-linguistics",
@@ -861,6 +866,25 @@
    "page": null,
    "sources": "Talaash 3D studio",
    "notes": "Added 2026-12-19 by the 3D studio to keep four future Jaisa Tha slots after #7 was built (#8 arts, #9 anthropology, #10 linguistics; that week's Durlabh is arts, per the Durlabh desk's note of 15 Dec). Heliodorus only if its 3D page is live and the letter forms come from the published plate (ASI Annual Report 1908-09) and pass the three checks; otherwise another inscription or manual with a published plate."
+  },
+  {
+   "id": "tl-jaisa-tha-11-history",
+   "brand": "talaash",
+   "series": "jaisa-tha",
+   "number": 11,
+   "field": "history",
+   "title": "Jaisa Tha #11 (History/heritage: a building or place rebuilt from a published survey or excavation report)",
+   "status": "idea",
+   "slot": "2027-01-29T19:30",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin",
+    "youtube-short"
+   ],
+   "page": null,
+   "sources": "Talaash 3D studio",
+   "notes": "Added 2026-12-26 by the 3D studio to keep four future Jaisa Tha slots after #8 was built (#9 anthropology, #10 linguistics, #11 history). Subject chosen at build: not archaeology-led (after #10), a Talaash programme or guide page, no topic on either account within 30 days, and check that week's Durlabh field (UNIVERSE section 10) so the field does not repeat that week."
   },
   {
    "id": "web-3d-kandariya",

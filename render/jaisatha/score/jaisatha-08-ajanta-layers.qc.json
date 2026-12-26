@@ -1,0 +1,39 @@
+{
+ "file": "jaisatha-08-ajanta-layers.mp4",
+ "result": "PASS",
+ "checks": {
+  "format": {
+   "pass": true,
+   "video": "h264 1080x1920 30.00fps",
+   "audio": "aac 48000Hz 1ch",
+   "duration": 59.5
+  },
+  "size": {
+   "pass": true,
+   "bytes": 3607104
+  },
+  "loudness": {
+   "pass": true,
+   "lufs": -14.7,
+   "true_peak": -3.1
+  },
+  "music": {
+   "pass": true,
+   "onsets_per_s": 2.87,
+   "longest_silence_s": 0.0,
+   "steadiness": 0.585
+  },
+  "bass": {
+   "pass": true,
+   "share_below_100hz": 0.07
+  },
+  "logos": {
+   "frames": 60,
+   "talaash_min": 0.73,
+   "aw_min": 0.86,
+   "fail_at": [],
+   "pass": true
+  }
+ },
+ "contact_sheet": "render/jaisatha/score/jaisatha-08-ajanta-layers.qc.sheet.png"
+}

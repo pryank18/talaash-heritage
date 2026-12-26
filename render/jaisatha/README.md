@@ -38,3 +38,7 @@ One episode per field of TALAASH (archaeology, linguistics, anthropology, arts, 
 ## Episode 7: Nahr-i-Bihisht, Red Fort (made 19 Dec 2026, heritage)
 - Script, caption, LinkedIn text, sources, three-check notes: 07-nahr-i-bihisht.md
 - No site model exists for this subject, so the scene is a standalone three.js r158 page: `python3 nahr_shoot.py` copies nahr_scene.html and the vendored three.min.js to /tmp/claude-0/jt7 and writes the stills; `python3 nahr_compose.py` (same picture-window layout as #4–#6); score score/varnamala_score.py at 56.75 s; acompressor, volume 19 dB, alimiter limit 0.56 level=disabled; two-pass x264 at 430 kbit/s + 64 kbit/s mono AAC (3.64 MB).
+
+## Episode 8: Ajanta, layer by layer (made 26 Dec 2026, arts)
+- Script, caption, LinkedIn text, sources, three-check notes: 08-ajanta-layers.md
+- No site model for this subject: standalone three.js r158 scene ajanta_scene.html; `python3 ajanta_shoot.py` (into /tmp/claude-0/jt8/frames); `python3 ajanta_compose.py` (picture-window layout as #4–#7). Score: score/varnamala_score.py at 59.5 s; acompressor, volume 22 dB, alimiter limit 0.40 level=disabled attack 1 release 20 (keeps the true peak below -1 dBTP after AAC); two-pass x264 at 400 kbit/s + 64 kbit/s mono AAC (3.61 MB). Fonts: brotli is needed to convert the @fontsource woff2 files.

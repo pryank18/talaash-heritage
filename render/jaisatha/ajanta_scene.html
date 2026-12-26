@@ -1,0 +1,95 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head>
+<body><script src="three.min.js"></script><script>
+// Jaisa Tha #8: Ajanta, layer by layer. Plain shapes only, not to scale. No painting, figure or motif is drawn.
+// Documented (Sharma and Singh 2021; Singh and Arbad 2014; Tortorici 2025): basalt support; a rough plaster of
+// ferruginous earth and clay with plant fibre and paddy husk; a finer levelling layer; in most places a thin white
+// ground; the colours red ochre, yellow ochre, green earth, lapis lazuli, carbon black and white.
+// Illustrative: every thickness and size; the swatch shades (approximate; pigments as analysed, colours not measured);
+// the scatter of fibre and husk; the cut-back steps that show each layer.
+const P = new URLSearchParams(location.search);
+const SCENE = P.get('s') || 'hero';
+const W = 1080, H = 1920;
+const R = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true});
+R.setSize(W, H); R.setPixelRatio(1);
+R.outputColorSpace = THREE.SRGBColorSpace; R.toneMapping = THREE.ACESFilmicToneMapping; R.toneMappingExposure = 1.0;
+document.body.appendChild(R.domElement);
+const S = new THREE.Scene();
+const cam = new THREE.PerspectiveCamera(34, W / H, 0.1, 2000);
+
+const sky = document.createElement('canvas'); sky.width = 4; sky.height = 512;
+const g = sky.getContext('2d'); const gr = g.createLinearGradient(0, 0, 0, 512);
+gr.addColorStop(0, '#1c1f27'); gr.addColorStop(0.6, '#2e2c30'); gr.addColorStop(1, '#4a3d33');
+g.fillStyle = gr; g.fillRect(0, 0, 4, 512);
+const skyT = new THREE.CanvasTexture(sky); skyT.colorSpace = THREE.SRGBColorSpace; S.background = skyT;
+
+S.add(new THREE.HemisphereLight(0xe8e4dc, 0x4a3e34, 1.2));
+const key = new THREE.DirectionalLight(0xffe2bc, 2.2); key.position.set(-60, 80, 120); S.add(key);
+const fill = new THREE.DirectionalLight(0xa9bad8, 0.6); fill.position.set(90, 20, 60); S.add(fill);
+
+const M = (c, o = {}) => new THREE.MeshStandardMaterial(Object.assign({color: c, roughness: 0.9, metalness: 0}, o));
+const box = (w, h, d, mat, x, y, z, grp = S) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat); m.position.set(x, y, z); grp.add(m); return m; };
+
+// random but repeatable
+let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+
+const STAGE = {rock: 0, l1: 1, l2: 2, l3: 3, palette: 4, green: 4, blue: 4, hero: 4, section: 4, dates: 4}[SCENE];
+
+// the rock: a block of basalt; front face at z = 0
+const BAS = M(0x4d4c52, {roughness: 0.95});
+box(160, 110, 50, BAS, 0, 0, -25);
+// a few low bumps on the rock face where it is left bare (illustrative)
+for (let i = 0; i < 60; i++) { const r = 2 + rnd() * 4; const b = new THREE.Mesh(new THREE.SphereGeometry(r, 10, 8), BAS); b.scale.z = 0.35; b.position.set(-78 + rnd() * 154, -50 + rnd() * 100, 0); S.add(b); }
+
+// layer 1: rough plaster of iron-rich earth and clay with plant fibre and paddy husk (from x = -42 to the right edge)
+const T1 = 5, T2 = 1.6, T3 = 0.7;  // illustrative thicknesses
+if (STAGE >= 1) {
+  box(122, 110, T1, M(0x7b5638), 19, 0, T1 / 2);
+  const FIB = M(0xc9ad6a), HUSK = M(0xd9c48a);
+  for (let i = 0; i < 160; i++) {
+    const x = -40 + rnd() * 120, y = -53 + rnd() * 106;
+    if (STAGE >= 2 && x > -12) continue;   // hidden under the next layer
+    if (rnd() < 0.55) { const f = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.22, 3 + rnd() * 5, 5), FIB); f.position.set(x, y, T1 + 0.1); f.rotation.z = rnd() * Math.PI; f.rotation.x = Math.PI / 2 * 0.1; f.rotation.y = 0; f.lookAt(x + Math.cos(rnd()*6.28), y + Math.sin(rnd()*6.28), T1 + 0.1); f.rotateX(Math.PI / 2); S.add(f); }
+    else { const h = new THREE.Mesh(new THREE.SphereGeometry(0.9, 8, 6), HUSK); h.scale.set(1.6, 0.6, 0.35); h.rotation.z = rnd() * Math.PI; h.position.set(x, y, T1 + 0.1); S.add(h); }
+  }
+}
+// layer 2: a finer levelling layer (from x = -12)
+if (STAGE >= 2) box(92, 110, T2, M(0xa98a68), 34, 0, T1 + T2 / 2);
+// layer 3: a thin white ground (from x = 16)
+if (STAGE >= 3) box(64, 110, T3, M(0xece6da), 48, 0, T1 + T2 + T3 / 2);
+// the colours: six flat swatches on the white ground (shades approximate)
+const Z0 = T1 + T2 + T3;
+const SW = [
+  ['red', 0x9a3b27], ['yellow', 0xc89a3c], ['green', 0x6e7c58],
+  ['blue', 0x2b4c9c], ['black', 0x1d1d1f], ['white', 0xf4f1ea],
+];
+const swatch = {};
+if (STAGE >= 4) SW.forEach(([n, c], i) => {
+  const col = i % 3, row = Math.floor(i / 3);
+  const x = 30 + col * 18, y = 18 - row * 26;
+  const lift = (SCENE === 'blue' && n === 'blue') ? 3.2 : 0;
+  if (n === 'white') box(15, 21, 0.25, M(0x8c8780), x, y, Z0 + 0.12);   // grey rim so the white tile reads
+  swatch[n] = box(n === 'white' ? 13.6 : 15, n === 'white' ? 19.6 : 21, 0.5 + lift, M(c, {roughness: 0.8}), x, y, Z0 + 0.26 + lift / 2);
+});
+if (SCENE === 'blue') for (const n in swatch) if (n !== 'blue') { swatch[n].material = swatch[n].material.clone(); swatch[n].material.transparent = true; swatch[n].material.opacity = 0.35; }
+
+// floor under the block
+box(400, 1, 300, M(0x2b2622), 0, -56, 40);
+
+const C = {
+  rock:    [[-120, 40, 250], [-5, 0, 0], 40],
+  l1:      [[-120, 40, 250], [-5, 0, 0], 40],
+  l2:      [[-120, 40, 250], [-5, 0, 0], 40],
+  l3:      [[-120, 40, 250], [-5, 0, 0], 40],
+  palette: [[-40, 20, 210], [40, 5, 0], 36],
+  hero:    [[-150, 70, 240], [5, 0, 0], 42],
+  dates:   [[150, 50, 250], [0, 0, 0], 40],
+  green:   [[78, 30, 72], [66, 18, 6], 40],
+  blue:    [[-20, -10, 90], [30, -8, 6], 42],
+  section: [[150, 20, 70], [78, 0, 3], 34],
+};
+const [pos, tgt, fov] = C[SCENE];
+cam.fov = fov; cam.position.set(...pos); cam.lookAt(...tgt); cam.updateProjectionMatrix();
+R.render(S, cam);
+window.DONE = true;
+</script></body></html>
