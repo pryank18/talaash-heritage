@@ -751,7 +751,7 @@
    "number": 6,
    "field": "archaeology",
    "title": "Jaisa Tha #6: Bhaja Cave 12 chaitya",
-   "status": "ready",
+   "status": "live",
    "slot": "2026-12-25T19:30",
    "platforms": [
     "instagram",
@@ -761,10 +761,26 @@
    ],
    "page": "buddhist-caves-in-india",
    "sources": "render/3d/bhaja-sources.md (canvas 478bfafe-eaef-4987-bd7d-5d54414d37e2)",
-   "notes": "built 2026-12-12; caption in render/jaisatha/06-bhaja.md (## Caption; ## LinkedIn text has no pages.dev); media site/media/ig/jaisatha-06-bhaja.mp4 (51.8 s, 1080x1920, 3.46 MB, sha256 daaf8051a069); tools/reel_qc.py --3d PASS (render/jaisatha/score/jaisatha-06-bhaja.qc.json: -14.1 LUFS, both logos on all 52 sampled frames); edgecheck 0 of 1,554 frames; frames read back per segment against the checked text. Three checks 12 Dec: own check and check A with Fergusson and Burgess 1880 and the 1885 Poona Gazetteer in full text; check B independent; fixes listed in the .md. Social launch of the live 3D page 3d-bhaja-chaitya; caption and end card name it and buddhist-caves-in-india. No voice, no synthetic voice, non-photorealistic plain shapes, no Buddha figure. Earlier: Social launch of the live 3D page 3d-bhaja-chaitya (no separate post before this episode: one topic, one reel, and the 30-day topic rule). Caption and end card name both the 3D page (3d-bhaja-chaitya) and the programme page; LinkedIn text names the 3D model in words, no pages.dev. Both logos on every frame. Planned 15 Nov 2026.",
+   "notes": "26 Dec 2026: posted on Instagram 25 Dec 19:35 (queue row 128 Posted, post id 18111153716356643; LinkedIn urn:li:ugcPost:7542229293779619840); YouTube Short x5-cjB4XcfA (ledger tl-jaisa-tha-06-bhaja-short). built 2026-12-12; caption in render/jaisatha/06-bhaja.md (## Caption; ## LinkedIn text has no pages.dev); media site/media/ig/jaisatha-06-bhaja.mp4 (51.8 s, 1080x1920, 3.46 MB, sha256 daaf8051a069); tools/reel_qc.py --3d PASS (render/jaisatha/score/jaisatha-06-bhaja.qc.json: -14.1 LUFS, both logos on all 52 sampled frames); edgecheck 0 of 1,554 frames; frames read back per segment against the checked text. Three checks 12 Dec: own check and check A with Fergusson and Burgess 1880 and the 1885 Poona Gazetteer in full text; check B independent; fixes listed in the .md. Social launch of the live 3D page 3d-bhaja-chaitya; caption and end card name it and buddhist-caves-in-india. No voice, no synthetic voice, non-photorealistic plain shapes, no Buddha figure. Earlier: Social launch of the live 3D page 3d-bhaja-chaitya (no separate post before this episode: one topic, one reel, and the 30-day topic rule). Caption and end card name both the 3D page (3d-bhaja-chaitya) and the programme page; LinkedIn text names the 3D model in words, no pages.dev. Both logos on every frame. Planned 15 Nov 2026.",
    "topic_lock": [
     "bhaja"
    ]
+  },
+  {
+   "id": "tl-jaisa-tha-06-bhaja-short",
+   "brand": "talaash",
+   "series": null,
+   "number": null,
+   "field": "archaeology",
+   "title": "Jaisa Tha #6 YouTube Short: Bhaja Cave 12 chaitya",
+   "status": "live",
+   "slot": "2026-12-26T13:09",
+   "platforms": [
+    "youtube"
+   ],
+   "page": "buddhist-caves-in-india",
+   "sources": "site/media/ig/jaisatha-06-bhaja.mp4; caption from render/jaisatha/06-bhaja.md (## Caption), as posted in queue row 128",
+   "notes": "YouTube Short x5-cjB4XcfA (public, embeddable, upload status uploaded, no publishAt, category 27; read back from the YouTube API response 26 Dec 2026 13:09 IST). Description = the Instagram caption with the programme link tagged utm_campaign=jaisa-tha-06. Uploaded by the 3D studio through a temporary Make scenario (deleted); poster 6534359 off only about 13:08-13:10 IST (outside every window), reactivated and confirmed active; 6451677 untouched."
   },
   {
    "id": "tl-jaisa-tha-07-nahr-i-bihisht",
