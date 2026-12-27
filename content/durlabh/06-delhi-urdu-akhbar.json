@@ -130,7 +130,7 @@
     "r5nfbQGj1YY",
     "d0tEctq4E3w"
   ],
-  "video_public": false,
+  "video_public": true,
   "check_log": "render/lectures/06-delhi-urdu-akhbar/checks.md",
   "audio": {
     "file": "media/podcast/durlabh-06-delhi-urdu-akhbar.mp3",

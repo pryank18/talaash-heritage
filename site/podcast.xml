@@ -16,7 +16,19 @@
   <itunes:category text="Education"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Sun, 20 Dec 2026 11:00:00 +0530</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 11:00:00 +0530</lastBuildDate>
+  <item>
+    <title>The Delhi Urdu Akhbar: a newspaper inside the siege of 1857</title>
+    <description>The Dehli Urdu Akhbar, a weekly Urdu newspaper edited by Maulvi Muhammad Baqir and printed in his own house, kept appearing every Sunday while rebel sepoys held Delhi in 1857. Thirteen issues survive from 17 May to 13 September; five have not been traced. They show a paper that moved from wonder at the rising to open sympathy with the sepoys, and they are now a source for the rebel months in the city. Its editor was executed after the British retook Delhi. Read the full piece with sources: https://talaash-heritage.pages.dev/durlabh-06-delhi-urdu-akhbar</description>
+    <link>https://talaash-heritage.pages.dev/durlabh-06-delhi-urdu-akhbar</link>
+    <guid isPermaLink="false">talaash-durlabh-06-delhi-urdu-akhbar</guid>
+    <pubDate>Sun, 27 Dec 2026 11:00:00 +0530</pubDate>
+    <enclosure url="https://talaash-heritage.pages.dev/media/podcast/durlabh-06-delhi-urdu-akhbar.mp3" length="4578238" type="audio/mpeg"/>
+    <itunes:duration>0:10:54</itunes:duration>
+    <itunes:episode>6</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>A house within a house: the wall paintings of the Sora</title>
     <description>The Sora (also written Saora, Saura and Savara) of southern Odisha are known for paintings made on the walls of their houses, called ittalan, idital, anital or dital. They were made for the gods and the ancestors, and a shaman was involved in their making and in reading their meaning. Verrier Elwin recorded them in The Religion of an Indian Tribe (1955); later anthropologists have followed how the old religion declined and how the paintings became an art sold far beyond the hills. This long read explains what the paintings were for, how we know, and what is argued about them today. Read the full piece with sources: https://talaash-heritage.pages.dev/durlabh-05-sora-ittal</description>
