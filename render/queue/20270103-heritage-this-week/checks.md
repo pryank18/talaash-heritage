@@ -14,3 +14,6 @@ All claims CONFIRMED, none wrong. Fixes applied before push: eligibility widened
 
 ## Check 3: independent checker (subagent, no source list)
 No claim refuted; nothing after 21 Dec makes a slide stale (no new Tentative List addition, no radiocarbon result, no new court order). Fixes applied: "the first count" changed to "the plan will first cover 240" (AIR: "will initially cover"); fellowship named and eligibility given. Its suggestion "PhD and five years" not taken: the CRASSH 2027 page (read by check 1 and check 2) says "a PhD or at least five years".
+
+## Render
+Render 47fdac5: slides 1, 3, 4, 5 read and clear (badge clear of top line and headline; logo on 1 and 5 clear of text). Slide 2 overflowed (three-line heading touched the top line, sources touched the divider): replaced by 6.html (shorter heading, nomination sentence and submission date cut; no claim added). Post order: 1, 6, 3, 4, 5.
