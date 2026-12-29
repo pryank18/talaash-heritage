@@ -1,4 +1,4 @@
-# Licence audit (2026-12-28 17:23 UTC)
+# Licence audit (2026-12-29 10:04 UTC)
 
 Slides checked: 39 image uses. Site photos checked: 303.
 
