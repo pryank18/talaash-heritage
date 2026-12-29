@@ -1,0 +1,41 @@
+{
+  "slug": "only-270-of-13-74-lakh-digitised-manuscripts-have-machine-readable-text-rajya-sabha-told",
+  "title": "Only 270 of 13.74 lakh digitised manuscripts have machine-readable text, Rajya Sabha told",
+  "dek": "A written reply on 24 December puts the Gyan Bharatam National Digital Repository at more than 13.74 lakh manuscripts, almost all of them still images rather than searchable text. The ministry says no separate public portal for transcription is being considered.",
+  "body": [
+    "India's National Digital Repository (NDR), built under the Ministry of Culture's Gyan Bharatam Mission, held more than 13.74 lakh digitised manuscripts on 18 December 2026, but only 270 of them had text produced by optical character recognition (OCR). The figures come from a written reply by Union Minister for Culture and Tourism Gajendra Singh Shekhawat in the Rajya Sabha on Thursday 24 December, published by the Press Information Bureau the same afternoon.",
+    "In practical terms, the rest of the collection can be viewed page by page as photographs but cannot yet be searched for a word, a name or a verse. The reply says digitisation of identified manuscripts is still going on.",
+    "The ministry describes the route from palm leaf or paper to verified text in stages. Manuscripts are first identified and checked for conservation needs, then photographed at high resolution, with each image checked before it is catalogued under a standard set of metadata fields. The script is identified, the images are processed, and AI-assisted OCR or handwritten text recognition (HTR) produces a draft. Language and subject experts then review and correct that draft, and the validated text is linked to the page images in the NDR. AI and machine-learning tools already built into the mission let experts compare the machine reading with the image, flag uncertain readings and log corrections for authorised scholars to review, and the ministry says it wants to extend them.",
+    "On public help, the reply points to the existing Gyan Bharatam portal, which gives the public access to digitised manuscripts and where individuals and institutions can report manuscripts they hold. It says the ministry has no plans for a separate portal to involve the public. The reply does not name the languages or scripts of the 270 texts.",
+    "The ministry's year-end note of 23 December gives the wider picture: the National Manuscript Survey, launched on 16 March 2026, had recorded more than 1.26 crore manuscripts by 22 November, and 12.10 lakh had been digitised and published on the NDR by November. Set against the 24 December figures, the digitised collection equals roughly one in nine of the manuscripts reported to the survey, and about two in every 10,000 digitised manuscripts have machine-readable text."
+  ],
+  "category": "policy",
+  "field": "linguistics",
+  "also_fields": [
+    "heritage",
+    "sanskrit"
+  ],
+  "published": "2026-12-29",
+  "place": "New Delhi",
+  "sources": [
+    {
+      "title": "Machine-Readable and Verified Text of Manuscripts",
+      "publisher": "Press Information Bureau (Ministry of Culture)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354572",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Heritage, Arts and Tourism in 2026",
+      "publisher": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=161175&ModuleId=3&reg=3&lang=1",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Gyan Bharatam Mission: Over 13.74 Lakh Manuscripts Digitised, 270 Converted Into Machine-Readable Text",
+      "publisher": "Swarajya",
+      "url": "https://swarajyamag.com/culture/gyan-bharatam-mission-over-1374-lakh-manuscripts-digitised-270-converted-into-machine-readable-text",
+      "date": "2026-12-24"
+    }
+  ],
+  "status": "published"
+}
