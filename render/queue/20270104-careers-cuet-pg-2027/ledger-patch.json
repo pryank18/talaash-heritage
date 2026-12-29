@@ -1,0 +1,26 @@
+{
+ "_note": "29 Dec 2026 21:43 queue run. Adds Monday careers 4 Jan 2027 (CUET-PG 2027) as scheduled; sets Fact 029 live (Posted 29 Dec 19:35 IG+FB; LinkedIn backfill row 149, 30 Dec 12:00). Fixes lecture clash: main's tl-lecture-13-attirampakkam (commit 4d297ee) keeps #13 and Sun 14 Feb 12:00; tl-lecture-12-chanhudaro-beads (idea) moves to #14, Sun 21 Feb 12:00.",
+ "updated": "2026-12-29",
+ "adds": [
+  {
+   "add_after": "tl-week-2027-01-03",
+   "item": {
+    "id": "tl-careers-cuet-pg-2027-01-04",
+    "brand": "talaash",
+    "series": null,
+    "number": null,
+    "field": "archaeology",
+    "title": "7 days left: CUET-PG 2027 closes at 11:50 PM on 11 January (dates, paper codes, eligibility)",
+    "status": "scheduled",
+    "slot": "2027-01-04T19:30",
+    "platforms": ["instagram", "facebook", "linkedin"],
+    "sources": "render/queue/20270104-careers-cuet-pg-2027",
+    "notes": "Text slides, Careers badge. Three checks in checks.md. Re-check for a deadline extension before 4 Jan."
+   }
+  }
+ ],
+ "set": {
+  "tl-fact-029-tipus-tiger": {"status": "live"},
+  "tl-lecture-12-chanhudaro-beads": {"number": 14, "slot": "2027-02-21T12:00", "durlabh": 14}
+ }
+}
