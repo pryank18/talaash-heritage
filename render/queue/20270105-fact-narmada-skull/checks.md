@@ -5,3 +5,5 @@ Own check (A): Deccan Herald 20 May 2018 (found 5 Dec 1982, Hathnora, regular GS
 Check B (subagent, sources given): all claims confirmed or confirmed from secondary sources. Fixes applied before push: "gravel" changed to "the layer that yielded the fossils" (source says conglomerate); Tribune added to the source line for Sehore and the skull-cap wording. Kennedy attribution kept: Sonakia and de Lumley 2006 say "Kennedy et al.", and Kennedy, Sonakia, Chiment and Verma 1991 (AJPA 86) is the joint paper (check C).
 
 Check C (subagent, no sources, adversarial): nothing wrong. Fixes applied: the find is dated as found on 5 Dec 1982 (Hitavada 2025 says first seen at dusk on 4 Dec, collected next morning), not "was surveying ... saw" on the 5th; 0.78 Ma now stated as a lower bound ("younger than that"); the "only early hominin fossil" line is kept attributed to Chauhan and Patnaik, 2008. Spelling narmadensis kept (standard form; narmadiensis is a variant).
+
+Render: the first push (e31f281, 17:17 UTC) had not rendered by 17:36 UTC; this commit re-triggers the slide Action.
