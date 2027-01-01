@@ -160,7 +160,9 @@
     "archaeological-survey-of-india",
     "what-is-cultural-heritage"
   ],
-  "youtube": [],
+  "youtube": [
+    "-3glRqZSFls"
+  ],
   "video_public": false,
   "check_log": "render/lectures/07-bengal-regulation-1810/checks.md"
 }
