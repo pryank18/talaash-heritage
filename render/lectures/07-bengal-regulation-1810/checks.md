@@ -15,3 +15,17 @@ Changes made (kept only what both confirm):
 - #06's closing line now names this title.
 
 For the lecture studio: no claims beyond the JSON. Do not say "India's first heritage law" without "the ASI calls it" or a question mark. No legal advice; no living temple or mosque named.
+
+## Lecture script checks, 1 Jan 2027 (lecture studio)
+Checked: script.md (both parts, spoken lines, slide text, timeline labels), youtube.md, teaser.md and shorts.md texts, all drawn from the long read.
+1. Own check against the long read JSON and this log: every spoken and on-screen line traced to a sentence of the long read; quotations compared letter by letter with the long read; hedges kept ("in the copies we read", "we have not seen the 1816 text", "on our reading").
+2. Subagent A (with sources; India Code PDFs blocked by the proxy, read through indiankanoon, theindianlaw.in and search excerpts of the same PDFs; the ASI page through search-index excerpts): every quotation and section number confirmed. Fixes: the hook had dropped the "copies we read" hedge; Cunningham's start is December 1861 in the ASI's account but 1862 in Curzon's 1900 speech (both in our sources), so the date is now "the early 1860s"; Sutton's abstract says reverence for antiquity blurred with Hindu divinity, not officials with devotees, and "aesthetics" not "beauty"; s. 10 asks agents to report misuse.
+3. Subagent B (no sources, tried to disprove): nothing disproved. Found independently (C. D. Field, The Regulations of the Bengal Code, 1875, pp. 384–5) that the original 1810 text vests superintendence in the Board of Revenue and the Board of Commissioners; "the Board of Revenue" alone is the amended wording. Field's note describes the 1816 repeal as covering the repair of public edifices "such as bridges, sarais, kattras" and points to ss. 17–19 of the 1816 Regulation, so the line "the note does not say that it ended for other public buildings" is not safe. Curzon's claim was made "in the Legislative Council" (Sutton). B could not trace Prabhakar's text or the 1903 Act; A read both (INFLIBNET page; notes 2, 3 and 5 of the Indian text: Act 1 of 1903), so they stay.
+Changes, made in the script and in content/durlabh/07-bengal-regulation-1810.json:
+- Hook: "a law for the Bengal Presidency put buildings like these under official supervision"; "in the copies we read" added.
+- Section 2 now "in the amended (Indian) text" gives the Board of Revenue superintendence.
+- ss. 8–10: "report any misuse" (was "report on them").
+- 1816: "the Board's duty to repair bridges, sarais and kattras lasted about six years"; the sentence about other public buildings removed.
+- Cunningham: "in the early 1860s" (sources disagree on December 1861 / 1862).
+- Sutton: "claimed in the Legislative Council"; "religion, aesthetics, time and history … reverence for antiquity could also blur with Hindu divinity".
+- YouTube title shortened to "Durlabh #07 · Regulation XIX of 1810: a law that never says monument · Part k/2 | Talaash Lectures" (100-character limit).
