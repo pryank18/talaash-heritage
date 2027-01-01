@@ -161,8 +161,14 @@
     "what-is-cultural-heritage"
   ],
   "youtube": [
-    "-3glRqZSFls"
+    "-3glRqZSFls",
+    "vqM9EAJo9-I"
   ],
   "video_public": false,
+  "audio": {
+    "file": "media/podcast/durlabh-07-bengal-regulation-1810.mp3",
+    "bytes": 6007371,
+    "seconds": 751
+  },
   "check_log": "render/lectures/07-bengal-regulation-1810/checks.md"
 }

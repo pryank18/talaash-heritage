@@ -2155,7 +2155,7 @@
    "number": 7,
    "field": "heritage",
    "title": "Durlabh #07 · Regulation XIX of 1810: the heritage law that never says 'monument'",
-   "status": "building",
+   "status": "scheduled",
    "slot": "2027-01-03T12:00",
    "platforms": [
     "youtube",
@@ -2171,7 +2171,29 @@
     "regulation-xix-1810"
    ],
    "durlabh": 7,
-   "notes": "Locked 17 Nov 2026 by the Durlabh desk. Brief: render/lectures/07-bengal-regulation-1810/brief.md. Heritage after #06 history; that week's Jaisa Tha (Fri 8 Jan) is not yet planned and must not be heritage. Long read written and three-checked 15 Dec 2026: content/durlabh/07-bengal-regulation-1810.json (checks: render/lectures/07-bengal-regulation-1810/checks.md). Title changed from 'India's first law to protect old buildings': the text does not support that as a plain claim."
+   "notes": "Locked 17 Nov 2026 by the Durlabh desk. Brief: render/lectures/07-bengal-regulation-1810/brief.md. Heritage after #06 history; that week's Jaisa Tha (Fri 8 Jan) is not yet planned and must not be heritage. Long read written and three-checked 15 Dec 2026: content/durlabh/07-bengal-regulation-1810.json (checks: render/lectures/07-bengal-regulation-1810/checks.md). Title changed from 'India's first law to protect old buildings': the text does not support that as a plain claim. Lecture studio 1 Jan 2027: English narration (F5-TTS v1 Base clone of Pryank's voice from the kit's ref24s.wav, 16 steps; every line transcribed back with Whisper small.en and both finished parts transcribed end to end: words match, only names and number formats vary; ten lines regenerated and four reworded without changing meaning; likeness per line 0.73 to 0.85 against ref24s.wav). Script checks (render/lectures/07-bengal-regulation-1810/checks.md) changed six lines of the long read (hook hedge, amended-text Board of Revenue, report misuse, 1816 line, Cunningham early 1860s, Sutton). Parts 5:16 and 7:46. Uploaded PRIVATE, embeddable, no publishAt, altered content declared (read back 1 Jan): Part 1 -3glRqZSFls, Part 2 vqM9EAJo9-I. Title shortened on YouTube to 'Durlabh #07 · Regulation XIX of 1810: a law that never says monument · Part k/2 | Talaash Lectures' (100-character limit). Podcast MP3 12:31. Teaser two cuts (tl-durlabh-07-teaser, Mon 4 Jan) and Short 2 built (teaser.md, shorts.md). The Sunday review makes the parts public.",
+   "youtube": [
+    "-3glRqZSFls",
+    "vqM9EAJo9-I"
+   ]
+  },
+  {
+   "id": "tl-durlabh-07-teaser",
+   "brand": "talaash",
+   "series": null,
+   "number": null,
+   "field": "heritage",
+   "title": "Durlabh #07 teaser reel (Monday main post)",
+   "status": "ready",
+   "slot": "2027-01-04T19:30",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin"
+   ],
+   "page": "durlabh-07-bengal-regulation-1810",
+   "durlabh": 7,
+   "notes": "Built 1 Jan 2027 by the lecture studio from Part 1 of the checked lecture. Media for Instagram, Facebook and LinkedIn: site/media/ig/durlabh-07-teaser-meta.mp4 (45 s, 1080×1920, text-only Meta cut with an original score written in code, no cloned voice: column N = Not needed; reel_qc PASS). Caption and LinkedIn text: render/lectures/07-bengal-regulation-1810/teaser.md (## Caption, ## LinkedIn text; LinkedIn text has no pages.dev). The voiced durlabh-07-teaser.mp4 (reel_qc PASS) is YouTube Short 1 only (shorts.md)."
   },
   {
    "id": "tl-durlabh-06-carousel",
