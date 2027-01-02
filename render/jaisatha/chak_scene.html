@@ -1,0 +1,177 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head>
+<body><script src="three.min.js"></script><script>
+// Jaisa Tha #9: the potter's wheel (chāk) of the North-Western Provinces and Oudh, as recorded by H. R. C. Dobbs (1895), pp. 7-9.
+// Plain shapes only. No people apart from a plain 1.7 m scale figure. No lettering.
+// Documented (Dobbs 1895): single wheel turned by hand, mostly of clay; about 3 ft across, 3 in thick; a stone slab with a hole in the
+// centre of the underside takes the axle, a wooden or iron pin fixed in the ground; a baked clay or stone slab let into the centre of the top;
+// a turning stick about 3 ft long fitted into a hole near the rim; the rough shape thrown on a pillar of clay and cut off with a string;
+// a big pot beaten out with an earthenware pestle inside and a flat ladle-like mallet outside; a double wooden wheel in a pit about 3 ft deep.
+// Estimated: every colour; the height of the wheel above the ground; the shape and size of the pin, block, slabs, stick, pestle and mallet;
+// the pot's proportions; the pit wheel's disc sizes and spacing (shown only as plain discs); the spacing of the holes.
+const P = new URLSearchParams(location.search);
+const SCENE = P.get('s') || 'hero';
+const W = 1080, H = 1920;
+const R = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true});
+R.setSize(W, H); R.setPixelRatio(1);
+R.outputColorSpace = THREE.SRGBColorSpace; R.toneMapping = THREE.ACESFilmicToneMapping; R.toneMappingExposure = 1.05;
+R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap;
+document.body.appendChild(R.domElement);
+const S = new THREE.Scene();
+const cam = new THREE.PerspectiveCamera(30, W / H, 0.01, 100);
+
+const sky = document.createElement('canvas'); sky.width = 4; sky.height = 512;
+const g = sky.getContext('2d'); const gr = g.createLinearGradient(0, 0, 0, 512);
+gr.addColorStop(0, '#1d2028'); gr.addColorStop(0.55, '#34302f'); gr.addColorStop(1, '#5a4636');
+g.fillStyle = gr; g.fillRect(0, 0, 4, 512);
+const skyT = new THREE.CanvasTexture(sky); skyT.colorSpace = THREE.SRGBColorSpace; S.background = skyT;
+
+S.add(new THREE.HemisphereLight(0xefe8dc, 0x4b3f34, 1.15));
+const key = new THREE.DirectionalLight(0xffe4c0, 2.4); key.position.set(-2.5, 4, 2.8); key.castShadow = true;
+key.shadow.mapSize.set(2048, 2048); Object.assign(key.shadow.camera, {left: -3, right: 3, top: 3, bottom: -3, near: 0.1, far: 12}); S.add(key);
+const fill = new THREE.DirectionalLight(0xa8b8d6, 0.55); fill.position.set(3, 1.5, 2); S.add(fill);
+
+const M = (c, o = {}) => new THREE.MeshStandardMaterial(Object.assign({color: c, roughness: 0.92, metalness: 0}, o));
+const GOLD = M(0xdda638, {roughness: 0.5, emissive: 0x3a2806});
+const add = (geo, mat, x = 0, y = 0, z = 0, grp = S) => { const m = new THREE.Mesh(geo, mat); m.position.set(x, y, z); m.castShadow = true; m.receiveShadow = true; grp.add(m); return m; };
+const tag = SCENE === 'tagged';
+const EST = (m) => tag ? GOLD : m;
+
+const CLAY = M(0x4a3f36), CLAY_TOP = M(0x574a3f), STONE = M(0x8d8a82), BAKED = M(0x9c5a3a), WOOD = M(0x7a5a3a), IRON = M(0x4b4d52, {metalness: 0.5, roughness: 0.5});
+const WET = M(0x8a6a50, {roughness: 0.6}), GROUND = M(0x6b5844);
+
+const R0 = 0.4572, T = 0.0762;   // 3 ft across, 3 in thick (Dobbs)
+const HUB = 0.16;                // height of the wheel's underside above the ground: estimated
+
+function ground(pit) {
+  if (!pit) { const gnd = add(new THREE.BoxGeometry(6, 0.1, 6), GROUND, 0, -0.05, 0); gnd.castShadow = false; gnd.userData.nofit = true; return; }
+  // ground with a square pit 0.9 m deep (about 3 ft, Dobbs); the pit's width is estimated
+  const w = 0.9, d = 0.9;
+  for (const [sx, sz, px, pz] of [[6, (6 - w) / 2, 0, (w + (6 - w) / 2) / 2], [6, (6 - w) / 2, 0, -(w + (6 - w) / 2) / 2], [(6 - w) / 2, w, (w + (6 - w) / 2) / 2, 0], [(6 - w) / 2, w, -(w + (6 - w) / 2) / 2, 0]]) {
+    const b = add(new THREE.BoxGeometry(sx, d + 0.1, sz), GROUND, px, -(d + 0.1) / 2, pz); b.castShadow = false; b.userData.nofit = true;
+  }
+  const f = add(new THREE.BoxGeometry(w, 0.1, w), M(0x5a4838), 0, -d - 0.05, 0); f.castShadow = false;
+}
+
+// the single wheel (chāk): a clay disc with four holes near the rim, a top slab and an underside socket slab
+function chak(y, opt = {}) {
+  const grp = new THREE.Group(); grp.position.y = y; S.add(grp);
+  const disc = new THREE.CylinderGeometry(R0, R0, T, 96, 1);
+  add(disc, opt.cut ? M(0x4a3f36, {transparent: true, opacity: 0.35}) : CLAY, 0, T / 2, 0, grp);
+  add(new THREE.CylinderGeometry(0.075, 0.075, 0.012, 40), EST(BAKED), 0, T + 0.004, 0, grp);          // top slab (size estimated)
+  add(new THREE.CylinderGeometry(0.07, 0.07, 0.02, 40), EST(STONE), 0, -0.006, 0, grp);                 // socket slab on the underside
+  for (let k = 0; k < 4; k++) {                                                                        // four holes near the rim (spacing estimated)
+    const a = k * Math.PI / 2 + Math.PI / 4;
+    add(new THREE.CylinderGeometry(0.016, 0.016, 0.004, 20), M(0x1a1512), Math.cos(a) * (R0 - 0.06), T + 0.0015, Math.sin(a) * (R0 - 0.06), grp);
+  }
+  if (opt.hair) {   // goat's hair in the clay: a few short strands shown on a cut face (illustrative)
+    const H2 = M(0xd8ccb4); let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+    for (let i = 0; i < 110; i++) {
+      const a = -0.6 + rnd() * 1.2, r = 0.1 + rnd() * (R0 - 0.14);
+      const h = add(new THREE.CylinderGeometry(0.0012, 0.0012, 0.008 + rnd() * 0.012, 4), H2, Math.cos(a) * r, T + 0.002, Math.sin(a) * r, grp);
+      h.rotation.z = Math.PI / 2; h.rotation.y = rnd() * Math.PI;
+    }
+  }
+  return grp;
+}
+function pinAndBlock(showBlock = true) {
+  add(new THREE.CylinderGeometry(0.012, 0.018, HUB + 0.05, 20), EST(IRON), 0, (HUB + 0.05) / 2 - 0.02, 0);   // the pin (shape estimated)
+  if (showBlock) add(new THREE.BoxGeometry(0.16, 0.06, 0.16), EST(WOOD), 0, 0.03, 0);                       // block (size estimated)
+}
+function stick(inHole = true) {
+  const a = Math.PI / 4, r = R0 - 0.06;
+  const L = 0.9144;   // about 3 ft (Dobbs)
+  const s = add(new THREE.CylinderGeometry(0.014, 0.014, L, 16), EST(WOOD), 0, 0, 0);
+  const hx = Math.cos(a) * r, hz = Math.sin(a) * r, hy = HUB + T;
+  const dir = new THREE.Vector3(0.45, 1, 0.35).normalize();
+  s.position.set(hx + dir.x * L / 2, hy + dir.y * L / 2, hz + dir.z * L / 2);
+  s.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir);
+}
+function scaleFigure(x, z) {   // plain 1.7 m figure, no features
+  const F = M(0xb9b2a6);
+  add(new THREE.CylinderGeometry(0.17, 0.2, 1.42, 24), F, x, 0.71, z);
+  add(new THREE.SphereGeometry(0.13, 24, 18), F, x, 1.57, z);
+}
+function arc(y, r, a0, a1, mat) {   // motion arc with a cone head
+  const t = new THREE.Mesh(new THREE.TorusGeometry(r, 0.008, 8, 64, a1 - a0), mat); t.rotation.x = Math.PI / 2; t.rotation.z = a0; t.position.y = y; S.add(t);
+  const c = new THREE.Mesh(new THREE.ConeGeometry(0.025, 0.06, 16), mat);
+  const a = a1 + a0; c.position.set(Math.cos(a1) * r, y, -Math.sin(a1) * r);
+  c.rotation.x = Math.PI / 2; c.rotation.z = -a1; S.add(c);
+}
+function dimLine(p0, p1, mat) {
+  const v = new THREE.Vector3().subVectors(p1, p0); const L = v.length();
+  const m = add(new THREE.CylinderGeometry(0.006, 0.006, L, 8), mat, (p0.x + p1.x) / 2, (p0.y + p1.y) / 2, (p0.z + p1.z) / 2);
+  m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), v.normalize());
+  for (const p of [p0, p1]) add(new THREE.SphereGeometry(0.014, 12, 10), mat, p.x, p.y, p.z);
+}
+function gharraProfile(scale = 1) {   // a plain round-bodied pot: proportions estimated
+  const pts = [[0.0, 0], [0.12, 0.01], [0.2, 0.08], [0.23, 0.18], [0.21, 0.28], [0.13, 0.35], [0.09, 0.38], [0.1, 0.41], [0.115, 0.42]];
+  const cv = new THREE.SplineCurve(pts.map(([x, y]) => new THREE.Vector2(x * scale, y * scale))); return cv.getPoints(60);
+}
+
+let C;
+switch (SCENE) {
+  case 'hero': case 'tagged': {
+    ground(); chak(HUB); pinAndBlock(); stick(); if (tag) scaleFigure(-0.7, -0.35);
+    C = [[1.9, 1.35, 2.5], [-0.15, 0.45, 0], 30]; break; }
+  case 'chak': {
+    ground(); chak(HUB); pinAndBlock();
+    C = [[0.9, 0.85, 1.15], [0, 0.12, 0], 30]; break; }
+  case 'earth': {
+    ground(); chak(HUB, {hair: true}); pinAndBlock();
+    C = [[0.35, 0.75, 0.55], [0.02, 0.2, 0], 30]; break; }
+  case 'size': {
+    ground(); chak(HUB); pinAndBlock(); scaleFigure(-0.68, -0.1);
+    const y = HUB + T + 0.06; dimLine(new THREE.Vector3(-R0, y, 0.0), new THREE.Vector3(R0, y, 0.0), GOLD);
+    dimLine(new THREE.Vector3(R0 + 0.06, HUB, 0), new THREE.Vector3(R0 + 0.06, HUB + T, 0), GOLD);
+    C = [[0.35, 1.05, 3.1], [-0.3, 0.62, 0], 30]; break; }
+  case 'pivot': {
+    ground(); chak(HUB + 0.2, {cut: false}); pinAndBlock();
+    C = [[1.2, 0.42, 1.2], [0, 0.34, 0], 30]; break; }
+  case 'spin': {
+    ground(); chak(HUB); pinAndBlock(); stick();
+    arc(HUB + T + 0.03, R0 + 0.06, 0.3, 2.6, GOLD);
+    C = [[1.6, 1.5, 1.9], [0.05, 0.42, 0], 30]; break; }
+  case 'throw': {
+    ground(); chak(HUB); pinAndBlock();
+    const y0 = HUB + T + 0.012;
+    add(new THREE.CylinderGeometry(0.06, 0.1, 0.16, 40), WET, 0, y0 + 0.08, 0);                       // pillar of clay
+    const rough = new THREE.LatheGeometry([[0.07, 0], [0.1, 0.06], [0.115, 0.13], [0.1, 0.2], [0.085, 0.24], [0.078, 0.24], [0.093, 0.2], [0.107, 0.13], [0.093, 0.06], [0.062, 0.005]].map(([x, y]) => new THREE.Vector2(x, y)), 64);
+    add(rough, WET, 0, y0 + 0.165, 0);                                                                  // bottomless rough cylinder, slightly bulging
+    dimLine(new THREE.Vector3(-0.2, y0 + 0.163, 0.02), new THREE.Vector3(0.2, y0 + 0.163, 0.02), M(0xf1ead8));   // the cutting string
+    C = [[0.75, 0.75, 0.95], [0, 0.42, 0], 30]; break; }
+  case 'beat': {
+    ground();
+    const pot = new THREE.LatheGeometry(gharraProfile(1.25), 80, Math.PI * 0.6, Math.PI * 1.3);
+    const pm = M(0x8a6a50, {side: THREE.DoubleSide}); add(pot, pm, 0, 0.0, 0);
+    // pestle (earthenware disc with a round handle) inside, mallet (thick flat ladle shape) outside: sizes estimated
+    const pest = new THREE.Group(); pest.position.set(-0.1, 0.24, 0.02); S.add(pest);
+    add(new THREE.SphereGeometry(0.06, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2), EST(BAKED), 0, 0, 0, pest).rotation.z = Math.PI / 2;
+    add(new THREE.CylinderGeometry(0.018, 0.018, 0.09, 16), EST(BAKED), -0.06, 0, 0, pest).rotation.z = Math.PI / 2;
+    const mal = new THREE.Group(); mal.position.set(-0.43, 0.26, 0.05); mal.rotation.z = -0.35; S.add(mal);
+    add(new THREE.BoxGeometry(0.03, 0.16, 0.11), EST(WOOD), 0, 0, 0, mal);
+    add(new THREE.CylinderGeometry(0.016, 0.016, 0.22, 12), EST(WOOD), -0.02, -0.18, 0, mal);
+    C = [[0.5, 0.75, 1.25], [-0.12, 0.25, 0], 30]; break; }
+  case 'pit': {
+    ground(true);
+    add(new THREE.CylinderGeometry(0.015, 0.015, 0.76, 16), EST(WOOD), 0, -0.9 + 0.38, 0);            // axle (length estimated)
+    add(new THREE.CylinderGeometry(0.13, 0.13, 0.03, 48), EST(WOOD), 0, -0.02, 0);                     // small upper disc at ground level
+    add(new THREE.CylinderGeometry(0.3, 0.3, 0.04, 64), EST(WOOD), 0, -0.62, 0);                       // larger lower disc
+    add(new THREE.BoxGeometry(0.2, 0.05, 0.2), EST(STONE), 0, -0.875, 0);                             // slab at the bottom (estimated)
+    arc(-0.56, 0.36, 0.2, 2.4, GOLD);
+    C = [[1.1, 1.45, 1.4], [0, -0.45, 0], 30]; break; }
+}
+// auto-fit: the whole subject inside the central window the reel uses (about 1080 x 1230 px of the 1080 x 1920 still)
+const [pos, tgt, fov] = C;
+cam.fov = fov; cam.updateProjectionMatrix();
+const box3 = new THREE.Box3(); S.traverse(o => { if (o.isMesh && !o.userData.nofit) box3.expandByObject(o); });
+const ctr = box3.getCenter(new THREE.Vector3()); const sph = box3.getBoundingSphere(new THREE.Sphere());
+const dir = new THREE.Vector3(...pos).sub(new THREE.Vector3(...tgt)).normalize();
+const hf = 2 * Math.atan(Math.tan(THREE.MathUtils.degToRad(fov) / 2) * W / H);
+const vfWin = 2 * Math.atan(Math.tan(THREE.MathUtils.degToRad(fov) / 2) * 1230 / H);
+const half = Math.min(hf, vfWin) / 2;
+const dist = sph.radius * (P.get('m') ? +P.get('m') : 1.18) / Math.sin(half);
+cam.position.copy(ctr).addScaledVector(dir, dist); cam.lookAt(ctr);
+R.render(S, cam);
+window.DONE = true;
+</script></body></html>

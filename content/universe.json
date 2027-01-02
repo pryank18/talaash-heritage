@@ -851,8 +851,8 @@
    "series": "jaisa-tha",
    "number": 9,
    "field": "anthropology",
-   "title": "Jaisa Tha #9 (Anthropology: a dwelling, tool or craft process recorded in published ethnography, shown with respect, period stated)",
-   "status": "idea",
+   "title": "Jaisa Tha #9: The potter's wheel, as recorded in 1895",
+   "status": "ready",
    "slot": "2027-01-15T19:30",
    "platforms": [
     "instagram",
@@ -860,9 +860,14 @@
     "linkedin",
     "youtube-short"
    ],
-   "page": null,
-   "sources": "Talaash 3D studio",
-   "notes": "19 Dec 2026, 3D studio: field changed from linguistics to anthropology because Durlabh #08 (Sun 10 Jan) is linguistics and takes that week (UNIVERSE section 10, the Durlabh desk's note of 15 Dec); the Heliodorus inscription moves to #10 (Fri 22 Jan). Subject chosen at build from published ethnography only, no sacred or secret rites, no identifiable people, not the Todas (#5, 18 Dec) within 30 days. Earlier: Added 2026-12-12 to keep four future Jaisa Tha slots after #5 was built. Rotation after #8 (arts): linguistics/Sanskrit. Heliodorus only if its 3D page is live and the letter forms come from the published plate (ASI Annual Report 1908-09) and pass the three checks; otherwise another inscription or manual with a published plate. Note from the Durlabh desk, 15 Dec 2026: Durlabh #08 (Sun 10 Jan) is linguistics and takes Mon 11 and Wed 13 Jan, so this Friday's episode must not be linguistics (UNIVERSE section 10). Use a Sanskrit or other subject, or move the inscription to Fri 22 Jan (that week's Durlabh is arts)."
+   "page": "clay-and-the-past-a-pottery-workshop",
+   "sells": "clay-and-the-past-a-pottery-workshop",
+   "topic_lock": [
+    "potters-wheel",
+    "pottery-making"
+   ],
+   "sources": "render/jaisatha/09-potters-wheel.md (H. R. C. Dobbs, A Monograph on the Pottery and Glass Industries of the North-Western Provinces and Oudh, Allahabad 1895, pp. 7-9). Three checks 2 Jan 2027.",
+   "notes": "built 2027-01-02; caption in render/jaisatha/09-potters-wheel.md (## Caption, 2,175 characters; ## LinkedIn text has no pages.dev); media site/media/ig/jaisatha-09-potters-wheel.mp4 (59.9 s, 1080x1920, 3.66 MB, sha256 58fa74cd8891); tools/reel_qc.py --3d PASS (render/jaisatha/score/jaisatha-09-potters-wheel.qc.json: -14.8 LUFS, -2.9 dBTP, both logos on all 60 sampled frames); edgecheck 0 of 1,797 frames; one frame per segment read back from the final file against the checked text. Three checks 2 Jan: own check and check A from the page images of the 1895 scan (archive.org in.gov.ignca.23113); check B independent (Saraswati and Behura 1966; Hallifax 1892; Crooke 1888); claims only Dobbs gives were dropped (listed in the .md); check A final pass on the finished text. Field anthropology: a craft tool from a published 1895 record, period stated, no rite (the wheel-worship pages are left out), no identifiable person (plain 1.7 m scale figure only). Queue sheet read 2 Jan: no pottery or craft-process post on either account in the last 30 days. No voice, non-photorealistic plain shapes, no lettering: column N can be Not needed. Also links the guide traditional-crafts-of-india. Earlier: 19 Dec 2026, 3D studio: field changed from linguistics to anthropology because Durlabh #08 (Sun 10 Jan) is linguistics and takes that week (UNIVERSE section 10, the Durlabh desk's note of 15 Dec); the Heliodorus inscription moves to #10 (Fri 22 Jan). Subject chosen at build from published ethnography only, no sacred or secret rites, no identifiable people, not the Todas (#5, 18 Dec) within 30 days. Earlier: Added 2026-12-12 to keep four future Jaisa Tha slots after #5 was built. Rotation after #8 (arts): linguistics/Sanskrit. Heliodorus only if its 3D page is live and the letter forms come from the published plate (ASI Annual Report 1908-09) and pass the three checks; otherwise another inscription or manual with a published plate. Note from the Durlabh desk, 15 Dec 2026: Durlabh #08 (Sun 10 Jan) is linguistics and takes Mon 11 and Wed 13 Jan, so this Friday's episode must not be linguistics (UNIVERSE section 10). Use a Sanskrit or other subject, or move the inscription to Fri 22 Jan (that week's Durlabh is arts)."
   },
   {
    "id": "tl-jaisa-tha-10-linguistics",
@@ -901,6 +906,25 @@
    "page": null,
    "sources": "Talaash 3D studio",
    "notes": "Added 2026-12-26 by the 3D studio to keep four future Jaisa Tha slots after #8 was built (#9 anthropology, #10 linguistics, #11 history). Subject chosen at build: not archaeology-led (after #10), a Talaash programme or guide page, no topic on either account within 30 days, and check that week's Durlabh field (UNIVERSE section 10) so the field does not repeat that week."
+  },
+  {
+   "id": "tl-jaisa-tha-12-arts",
+   "brand": "talaash",
+   "series": "jaisa-tha",
+   "number": 12,
+   "field": "arts",
+   "title": "Jaisa Tha #12 (Arts: a painted or carved surface with original colours or making documented in a published conservation or pigment study)",
+   "status": "idea",
+   "slot": "2027-02-05T19:30",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "linkedin",
+    "youtube-short"
+   ],
+   "page": null,
+   "sources": "Talaash 3D studio",
+   "notes": "Added 2027-01-02 by the 3D studio to keep four future Jaisa Tha slots after #9 was built (#10 linguistics, #11 history, #12 arts). Not anthropology: Durlabh #11 (Sun 31 Jan) is anthropology and takes that week (UNIVERSE section 10). First choice Bhimbetka only if web-3d-bhimbetka-shelter is live and its colours pass the three checks; not Ajanta (#8, 8 Jan) within 30 days. Subject chosen at build: a Talaash programme or guide page, no topic on either account within 30 days."
   },
   {
    "id": "web-3d-kandariya",

@@ -42,3 +42,7 @@ One episode per field of TALAASH (archaeology, linguistics, anthropology, arts, 
 ## Episode 8: Ajanta, layer by layer (made 26 Dec 2026, arts)
 - Script, caption, LinkedIn text, sources, three-check notes: 08-ajanta-layers.md
 - No site model for this subject: standalone three.js r158 scene ajanta_scene.html; `python3 ajanta_shoot.py` (into /tmp/claude-0/jt8/frames); `python3 ajanta_compose.py` (picture-window layout as #4–#7). Score: score/varnamala_score.py at 59.5 s; acompressor, volume 22 dB, alimiter limit 0.40 level=disabled attack 1 release 20 (keeps the true peak below -1 dBTP after AAC); two-pass x264 at 400 kbit/s + 64 kbit/s mono AAC (3.61 MB). Fonts: brotli is needed to convert the @fontsource woff2 files.
+
+## Episode 9: the potter's wheel, as recorded in 1895 (made 2 Jan 2027, anthropology)
+- Script, caption, LinkedIn text, sources, three-check notes: 09-potters-wheel.md
+- No site model: standalone three.js r158 scene chak_scene.html, with the camera fitted to each subject's bounding sphere inside the reel's central window; `python3 chak_shoot.py` (into /tmp/claude-0/jt9/frames); `python3 chak_compose.py` (picture-window layout as #4–#8). Score: score/varnamala_score.py at 59.9 s; acompressor, volume 23 dB, alimiter limit 0.40 level=disabled attack 1 release 20; two-pass x264 at 400 kbit/s + 64 kbit/s mono AAC (3.66 MB). Fonts as #8 (pip install fonttools brotli).
