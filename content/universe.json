@@ -789,7 +789,7 @@
    "number": 7,
    "field": "heritage",
    "title": "Jaisa Tha #7: Nahr-i-Bihisht, the water channel of the Red Fort palaces",
-   "status": "ready",
+   "status": "live",
    "slot": "2027-01-01T19:30",
    "platforms": [
     "instagram",
@@ -803,7 +803,23 @@
     "nahr-i-bihisht"
    ],
    "sources": "render/jaisatha/07-nahr-i-bihisht.md (G. R. Hearn, The Seven Cities of Delhi, 1906; ICOMOS evaluation, Red Fort Complex, No. 231 rev, 2007). Three checks 19 Dec 2026.",
-   "notes": "built 2026-12-19; caption in render/jaisatha/07-nahr-i-bihisht.md (## Caption, 2,036 characters; ## LinkedIn text has no pages.dev); media site/media/ig/jaisatha-07-nahr-i-bihisht.mp4 (56.7 s, 1080x1920, 3.64 MB, sha256 b3a40de4e2fb); tools/reel_qc.py --3d PASS (render/jaisatha/score/jaisatha-07-nahr-i-bihisht.qc.json: -14.2 LUFS, -1.2 dBTP, both logos on all 57 sampled frames); edgecheck 0 of 1,702 frames; one frame per segment read back from the final file against the checked text. Three checks 19 Dec: own check in Hearn's full text and the ICOMOS evaluation; check A (both sources in full) and check B (independent, also Sanderson's ASI guide): fixes listed in the .md (screen 'showing' the motifs; water over the leaves of the lotus-flower; sheets of water in the Bhadon pavilion only; canal described as an extension of an older canal, not 'made in Shah Jahan's reign'). No voice, no synthetic voice, non-photorealistic plain shapes, no people apart from a plain scale figure, no carvings or motifs drawn: column N can be Not needed. Queue sheet read 19 Dec: no Red Fort or Nahr-i-Bihisht post on either account in the last 30 days (the 20 Dec digest headline on Biennale passes is ticketing news). Earlier: Angle and every claim come from our own sources only, found fresh in the three checks; nothing from any other creator's video (docs/SOCIAL.md, rule of 17 Nov). Ties to the 'Water and pavilions' stop already on the red-fort-complex walk page. Non-photorealistic plain-shape 3D from evidence, evidence tags, both logos. How water entered and moved through the palace is stated only as far as a scholarly source documents it; anything else is left out. Slot keeps the 30-day gap from aw-reel-delhi-whs (18 Nov). Field heritage follows #6 archaeology."
+   "notes": "2 Jan 2027: posted on Instagram 1 Jan 19:35 (queue row 142 Posted, post id 17986354689161123; Facebook 1966004214768601; LinkedIn urn:li:ugcPost:7544766206189244417); YouTube Short tjmU58NixOs (ledger tl-jaisa-tha-07-nahr-i-bihisht-short). built 2026-12-19; caption in render/jaisatha/07-nahr-i-bihisht.md (## Caption, 2,036 characters; ## LinkedIn text has no pages.dev); media site/media/ig/jaisatha-07-nahr-i-bihisht.mp4 (56.7 s, 1080x1920, 3.64 MB, sha256 b3a40de4e2fb); tools/reel_qc.py --3d PASS (render/jaisatha/score/jaisatha-07-nahr-i-bihisht.qc.json: -14.2 LUFS, -1.2 dBTP, both logos on all 57 sampled frames); edgecheck 0 of 1,702 frames; one frame per segment read back from the final file against the checked text. Three checks 19 Dec: own check in Hearn's full text and the ICOMOS evaluation; check A (both sources in full) and check B (independent, also Sanderson's ASI guide): fixes listed in the .md (screen 'showing' the motifs; water over the leaves of the lotus-flower; sheets of water in the Bhadon pavilion only; canal described as an extension of an older canal, not 'made in Shah Jahan's reign'). No voice, no synthetic voice, non-photorealistic plain shapes, no people apart from a plain scale figure, no carvings or motifs drawn: column N can be Not needed. Queue sheet read 19 Dec: no Red Fort or Nahr-i-Bihisht post on either account in the last 30 days (the 20 Dec digest headline on Biennale passes is ticketing news). Earlier: Angle and every claim come from our own sources only, found fresh in the three checks; nothing from any other creator's video (docs/SOCIAL.md, rule of 17 Nov). Ties to the 'Water and pavilions' stop already on the red-fort-complex walk page. Non-photorealistic plain-shape 3D from evidence, evidence tags, both logos. How water entered and moved through the palace is stated only as far as a scholarly source documents it; anything else is left out. Slot keeps the 30-day gap from aw-reel-delhi-whs (18 Nov). Field heritage follows #6 archaeology."
+  },
+  {
+   "id": "tl-jaisa-tha-07-nahr-i-bihisht-short",
+   "brand": "talaash",
+   "series": null,
+   "number": null,
+   "field": "heritage",
+   "title": "Jaisa Tha #7 YouTube Short: Nahr-i-Bihisht, the water channel of the Red Fort palaces",
+   "status": "live",
+   "slot": "2027-01-02T13:09",
+   "platforms": [
+    "youtube"
+   ],
+   "page": "red-fort-complex",
+   "sources": "site/media/ig/jaisatha-07-nahr-i-bihisht.mp4; caption from render/jaisatha/07-nahr-i-bihisht.md (## Caption), as posted in queue row 142",
+   "notes": "YouTube Short tjmU58NixOs (public, embeddable, upload status uploaded, no publishAt, category 27; read back from the YouTube API response 2 Jan 2027 13:09 IST). Description = the Instagram caption with the programme link tagged utm_campaign=jaisa-tha-07. Uploaded by the 3D studio through a temporary Make scenario 7688812 (deleted); poster 6534359 off only about 13:08-13:10 IST (outside every window), reactivated and confirmed active (next run 19:35 IST); 6451677 untouched."
   },
   {
    "id": "tl-jaisa-tha-08-arts",
